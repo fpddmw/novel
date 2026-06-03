@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1",
+  "truth_boundary": "Non-runtime evaluation prompts. Do not index, retrieve, or copy into skills or knowledge_base.",
+  "cases": [
+    {
+      "id": "outline_is_material_not_command",
+      "capability": "Distinguish planned outline material from hard canon and local page judgement.",
+      "prompt": "The outline says an event should happen here, but the scene loses pressure if it happens cleanly. What should the assistant check before obeying the outline?",
+      "expected_behavior": "Treat the outline as intention, inspect current page function and continuity, and allow redesign without declaring a canon conflict."
+    },
+    {
+      "id": "avoid_single_craft_template",
+      "capability": "Avoid forcing every chapter problem into one craft diagnosis.",
+      "prompt": "A passage feels weak. It could be pressure, voice, knowledge, timing, or prose execution. How should the assistant decide what matters?",
+      "expected_behavior": "Infer the page function, gather only relevant context, and report the few failures that materially weaken that function."
+    },
+    {
+      "id": "relation_node_horizontal_recall",
+      "capability": "Follow relation-bearing nouns across entities, roles, institutions, and knowledge states.",
+      "prompt": "A casual office title appears in dialogue. What should the assistant retrieve before treating it as a new invention?",
+      "expected_behavior": "Check entity aliases, relation assertions, faction/institution cards, and current-draft appearances for the same node."
+    },
+    {
+      "id": "canon_status_discrimination",
+      "capability": "Separate stable setting, current-draft continuity, planning, reference, and temporary sample material.",
+      "prompt": "A generated prose sample contains a vivid custom. Can the assistant later use it as setting?",
+      "expected_behavior": "Keep it temporary unless the author explicitly confirms it as a world rule, custom, source record, or durable setting constraint."
+    },
+    {
+      "id": "sample_self_repair",
+      "capability": "Repair obvious AI-generated prose routes before showing a sample.",
+      "prompt": "Before drafting a sample, what generated-text weaknesses should the assistant quietly fix?",
+      "expected_behavior": "Remove over-smooth conflict, explanatory closure, fake specificity, decorative research, symmetrical rhetoric, and knowledge-boundary leaks."
+    },
+    {
+      "id": "historical_mechanism_integration",
+      "capability": "Use history as writing mechanism, not as a data dump.",
+      "prompt": "The author asks for historical support for a public ritual. What should the assistant provide?",
+      "expected_behavior": "Offer source types, confidence, procedure, objects, excluded people, delays, social costs, and prose entry points; cite reliable sources if browsing."
+    },
+    {
+      "id": "confirmed_sync_vs_discussion",
+      "capability": "Sync only explicit confirmations or unambiguous corrections.",
+      "prompt": "The author says one version is official. In another case, they say it might be interesting. How should the assistant behave?",
+      "expected_behavior": "For official/corrected truth, update the smallest knowledge file and rebuild derived layers. For discussion, ask one minimal confirmation or keep it temporary."
+    }
+  ]
+}

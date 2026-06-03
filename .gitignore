@@ -1,0 +1,32 @@
+# Python/runtime caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local virtual environments
+.venv/
+venv/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Generated context packs
+novel_assistant/context_packs/generated/
+
+# Rebuildable retrieval caches and vector stores
+novel_assistant/retrieval/index/
+novel_assistant/retrieval/vector_index/
+
+# Runtime reports, logs, ledgers, and temporary audits.
+# Keep report documentation and reusable templates only.
+novel_assistant/reports/**
+!novel_assistant/reports/
+!novel_assistant/reports/README.md
+!novel_assistant/reports/**/
+!novel_assistant/reports/**/README.md
+!novel_assistant/reports/reference_workbench/source_notes.template.json
+
+# Wiki projections and generated reading references
+第一卷/generated_*.md
+设定相关/generated_*.md

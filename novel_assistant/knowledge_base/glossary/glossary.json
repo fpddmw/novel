@@ -1,0 +1,62 @@
+{
+  "schema_version": "0.2",
+  "canon_layer": "terminology",
+  "canon_status": "stable",
+  "status_note": "Definitions and usage rules are terminology boundaries; plot-device or future-artifact terms are emitted to the relation layer as planned rather than current-draft fact.",
+  "terms": [
+    {
+      "term": "施泰因布鲁克（石桥镇）",
+      "category": "location",
+      "definition": "莱恩成长地。施泰因布鲁克是正式地名，石桥镇是中文通称。",
+      "usage_rule": "叙述可用石桥镇保留日常感；设定口径统一说明正式地名。"
+    },
+    {
+      "term": "不归线",
+      "category": "symbol",
+      "definition": "阿纳斯塔西奥斯与维克多旧学术通信中的私人记号，表现为深蓝火漆边缘刻下的小斜痕，代表选择一条路就不回头。",
+      "usage_rule": "第一章只呈现斜痕异常；第二章由维克多解释。它不是公开教会制度。"
+    },
+    {
+      "term": "深蓝火漆",
+      "category": "object",
+      "definition": "阿纳斯塔西奥斯最后信件上的高保密牧杖火漆，第一章钩子之一。",
+      "usage_rule": "和异常重量一起构成包裹危险感，不要让它变成直接说明书；它应区别于普通教会信件和普通药材包裹。"
+    },
+    {
+      "term": "以太诅咒",
+      "category": "secret",
+      "definition": "莱恩被外界理解为罕见以太诅咒病人；真实层面与体内封印的四大权柄辐射有关。",
+      "usage_rule": "第一卷内多数人物不知道真实机制，必须按信息边界写。"
+    },
+    {
+      "term": "抑制药剂",
+      "category": "object",
+      "definition": "阿纳斯塔西奥斯通过私人封包链交给维克多、用于维持莱恩身上异常边界的稳定剂；核心基质来自第五次远征降神仪式后秘密封存的极少量圣躯残灰。第二章后确认剩余二十一瓶。",
+      "usage_rule": "它是行动压力，不是每章倒计时标牌。圣躯残灰和降神容器真相不向维克多、莱恩、托比或普通邮差公开。"
+    },
+    {
+      "term": "圣躯残灰",
+      "category": "secret_object",
+      "definition": "第五次远征降神仪式后秘密封存的极少量教皇彼得二世仪式残灰，是抑制药剂有效的核心基质。",
+      "usage_rule": "属于极窄高层机密；第一卷开局只通过药剂不可复制和最后封包异常体现，不提前向莱恩或维克多揭示。"
+    },
+    {
+      "term": "维利亚大学",
+      "category": "institution",
+      "definition": "南方学术护城河，以太研究与医学应用先进；莱恩后续目标，不是第一卷开局既成身份。",
+      "usage_rule": "第一卷中作为目标和避难制度，不让莱恩提前拥有学生身份。"
+    },
+    {
+      "term": "灰烬史书",
+      "category": "artifact",
+      "definition": "莱恩旧日记本在第一卷末灰烬婚礼后出现四色纹章，成为见证性以太造物。",
+      "usage_rule": "第一卷只揭示诞生，不扩展成奖励道具。"
+    },
+    {
+      "term": "真假强盗",
+      "category": "plot_device",
+      "definition": "埃蒙德的假袭击被二皇子外围债务代理人利用，混入职业武装者制造真实杀伤。",
+      "usage_rule": "必须同时服务莱恩实用判断、艾琳娜关系线、西尔维娅登场和经济政治线。"
+    }
+  ]
+}

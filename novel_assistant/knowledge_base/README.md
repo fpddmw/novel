@@ -1,0 +1,116 @@
+﻿# 知识库说明
+
+本目录是novel_assistant的可信知识层。它不替代原始正文和设定文档，而是把高频写作问题需要的资料拆成可检索、可引用、可维护的材料。
+
+`canon_layers.json` 和 `sources.json` 说明这些材料的正典地位。Markdown/JSON/YAML 是可信正本；`retrieval/index/` 里的关系断言、搜索索引和未来向量缓存都是派生层，可以删除后重建。
+
+`wiki/` 是新增的 Wiki-first 正本层：复杂人物、地点、世界机制、剧情线和方法论记忆优先写成 Markdown 页面。旧 JSON 卡片继续作为兼容层和迁移来源；图谱、搜索索引和向量缓存会从 Wiki 与旧卡片共同重建。
+
+Wiki 之外还有两个辅助层：
+
+- `novel_assistant/reports/persistence_inbox/`：低权威持久化候选收件箱，只用于批量审阅，不进检索，不是正典。
+- `设定相关/generated_*.md` 与 `第一卷/generated_*.md`：从 Wiki 导出的作者阅读视图，已从检索源排除，不是正本。
+
+## 目录职责
+
+- `characters/`：人物卡，记录当前卷状态、关系、秘密、说话方式和禁写规则。
+- `factions/`：势力与组织卡，记录利益、行动逻辑和第一卷在场方式。
+- `timelines/`：事件顺序，服务连续性审查和场景定位。
+- `timeline_positions/`：按章节记录人物位置、接触对象和关系变化。
+- `foreshadowing/`：已埋伏笔、兑现位置、写作风险。
+- `info_debts/`：信息债务表，记录伏笔埋点、读者所知、角色所知和预计兑现。
+- `knowledge_boundaries/`：角色知识边界表，按章节记录知道、不知道、误以为。
+- `voice_library/`：人物声口库，记录说话倾向、典型反应、禁用表达和互动边界。
+- `glossary/`：专名、别名、口径统一。
+- `chapter_plans/`：章节功能、地点、钩子和关键人物。
+- `style_samples/`：风格纪律、样本引用和生成时的硬约束。
+- `wiki/`：作者可读的 Markdown Wiki，承载复杂设定、世界质感、剧情线和 agent 方法论记忆。
+- `sources.json`：原始材料与知识卡的引用关系。
+- `manuscript_status.json`：正文文件状态，区分已接受正文、工作草稿、规划材料和废稿。
+- `entities.json`：检索层使用的人名、地名、势力、术语词典。
+- `canon_layers.json`：正典分层、状态含义、同步边界和派生层规则。
+
+## 正典分层
+
+- `stable`：稳定设定、人物基准、势力定义、术语、世界规则和经确认的关系边界。
+- `current_draft`：当前稿已经发生或由正文直接支撑的连续性事实，可随正文修订而更新。
+- `outline_draft` / `planned`：细纲、规划、预计伏笔兑现和章节功能，只是创作判断材料，不是硬规则。
+- `reference`：文风样本、历史机制或审稿原则，用来帮助判断，不直接生成设定事实。
+- `pending_confirmation`：对话中可能要入库但仍不明确的信息，默认留在对话里。
+- `temporary`：剧情探索、样张、工具报告、上下文包、审稿判断和一次性研究讨论，不进入知识库和关系层。
+
+卡片顶部的 `canon_layer` / `canon_status` 是文件级默认值；文件内部的记录级 `status` 会由关系层重建脚本继续细分。例如时间线、位置表和知识边界可同时包含当前稿事实与规划材料。
+
+关系图谱还会记录 `source_authority`，用于区分“这条关系来自哪里”：
+
+- `hard_canon`：硬设定、人物基准、势力定义和术语。
+- `accepted_manuscript`：作者确认已经成立的正文。
+- `working_draft`：正文工作稿，只能进入候选缓存，不能进入主关系图。
+- `derived_candidate`：从规划、草稿或自动抽取得到的候选。
+- `reference`：文风、史料或审稿参考。
+- `superseded`：废稿或被覆盖材料，默认不进入图谱。
+
+## 维护规则
+
+1. 正文、大纲、设定原稿仍放在原目录，知识库只做引用和提炼。
+2. 新增复杂人物、地点、机制、剧情线或方法论记忆时，优先补充 `wiki/`；需要兼容旧工具的实体名、别名或精确表格，再补充对应 JSON。
+3. 不确定的信息用 `pending_confirmation` 或留在对话中，不要写成既定事实。
+4. 第一卷当前稿连续性以最新正文为准；大纲和后续规划提供方向，但不替代局部页面判断。
+5. 所有索引文件都可以重建，不把手写设定只放在 `novel_assistant/retrieval/index/` 中。
+6. AI 样张里的临时人物、地点、物件、习俗、称谓或台词不得自动写入人物卡、时间线、术语表或关系层。
+7. 正文工作稿的自动抽取结果只写入 `novel_assistant/retrieval/index/manuscript_relation_candidates.jsonl`，用于提示可能值得审阅的关系；主关系图不直接使用这些候选。
+
+## 作者确认与主动同步
+
+作者可以用自然语言确认或纠正设定，例如“这个版本作为正式设定”“把这个写进知识库”“刚才你理解错了，某人的稳定性格其实是……”。agent 应主动判断最小正确正本层，而不是要求作者手动改文件。
+
+清楚确认时，agent 先定位目标：人物卡、声口库、势力卡、术语表、知识边界、时间线、位置表、信息债、来源登记或实体词典。然后只改必要字段，运行重建，并说明改了哪里、为什么改、哪些讨论内容仍未入库。
+
+如果表达仍像探索，例如“这个方向也许不错”“可以先这样试试”，默认不入库。agent 只问一个极简确认，或把内容留在对话中。
+
+可用辅助工具：
+
+```powershell
+python .\novel_assistant\tools\novel_assistant\canon_sync.py route "作者确认或纠正文本" --confirmed
+python .\novel_assistant\tools\novel_assistant\canon_sync.py apply --path "novel_assistant/knowledge_base/characters/ryan.json" --field "scene_rules" --mode append --value "确认后的稳定边界" --confirmed --reason "作者明确修正人物基准"
+```
+
+`route` 只给同步位置建议；真正写入仍由 agent 选择最小正确文件。`apply` 只编辑 `knowledge_base/` 下 JSON，并在写入后默认运行派生层重建。
+
+## 重建命令
+
+从仓库根目录运行：
+
+```powershell
+python .\novel_assistant\tools\novel_assistant\rebuild_all.py
+```
+
+该命令会从可信正本重建：
+
+- `novel_assistant/retrieval/index/wiki_pages.jsonl`
+- `novel_assistant/retrieval/index/wiki_links.jsonl`
+- `novel_assistant/retrieval/index/canon_assertions.jsonl`
+- `novel_assistant/retrieval/index/canon_assertions.json`
+- `novel_assistant/retrieval/index/story_graph_nodes.jsonl`
+- `novel_assistant/retrieval/index/story_graph_edges.jsonl`
+- `novel_assistant/retrieval/index/manuscript_relation_candidates.jsonl`
+- `novel_assistant/retrieval/index/search_index.json`
+- `novel_assistant/retrieval/index/vector_manifest.json`
+- `novel_assistant/retrieval/vector_index/local_hash_index.json`（本地向量缓存，可删除重建）
+
+## Wiki 辅助命令
+
+```powershell
+python .\novel_assistant\tools\novel_assistant\persistence_inbox.py render
+python .\novel_assistant\tools\novel_assistant\wiki_maintenance.py
+python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-all
+```
+
+- `persistence_inbox.py` 用于低打断地积累“可能要入库”的候选，等待批量审阅。
+- `wiki_maintenance.py` 输出 Wiki 断链、孤页、别名冲突、JSON/Wiki 漂移和正文候选关系报告。正文候选来自单独候选缓存，不代表主关系图可用事实。
+- `wiki_projection.py` 把 Wiki 导出为创作文件夹里的阅读视图；这些导出文件不是正本。
+
+## 不入库材料
+
+剧情探索、方向比较、历史研究工作台、联网查证摘记、连续性候选报告、样张、审稿判断、测试题、上下文包和工具输出默认都不进入本目录。历史机制只有在作者明确确认它成为世界规则、长期习俗、制度设定或来源记录后，才通过正典同步进入相应正本层。
+

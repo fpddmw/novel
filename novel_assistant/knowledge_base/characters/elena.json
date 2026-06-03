@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.2",
+  "canon_layer": "character_baseline",
+  "canon_status": "stable",
+  "status_note": "role/core_traits/voice/scene_rules are stable character boundaries; volume_01_state may include planned first-volume route and is emitted to the relation layer by field status.",
+  "id": "char_elena",
+  "name": "艾琳娜·科尔维诺",
+  "aliases": ["艾琳娜", "Elena", "科尔维诺商会会长的女儿"],
+  "role": "科尔维诺商队核心成员；第三章在教会盘问中解围莱恩，并把谎言转化为治疗安德烈的可验证价值。",
+  "volume_01_state": {
+    "entry": "第三章施塔恩海姆，先在金狮酒馆和驿站区被莱恩观察到。",
+    "first_choice": "在莱恩被便装教会人员盘问时插手，称他已帮商队看护伤员。",
+    "logic": "帮莱恩不是善良，而是发现他有语言、医术和局势价值。",
+    "later_arc": "第五至六章持续评估莱恩，并在真假强盗事件中看清埃蒙德的幼稚和婚约背后的危险。"
+  },
+  "core_traits": [
+    "反应快，有判断力，懂得在规则边缘替自己人解围。",
+    "商人式清醒，重视价值、风险和可兑现承诺。",
+    "可以狡黠，但不能闹剧化。"
+  ],
+  "voice": {
+    "dialogue": "轻快、精明、带交易边界；能开玩笑，但句子背后有算计。",
+    "questions": "问语言、账目、路线、能力，不轻易问过去。"
+  },
+  "scene_rules": [
+    "不要把艾琳娜写成无条件帮助莱恩的善良路人。",
+    "她的每次帮助都应带有商队利益、临场价值或风险控制。",
+    "与莱恩对话要体现双方都接受交易关系的透明。"
+  ],
+  "source_refs": [
+    "设定相关/02_A_Key_Characters.md",
+    "第一卷/正文/03_施塔恩海姆.md",
+    "第一卷/后续章节规划.md"
+  ]
+}

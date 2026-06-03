@@ -1,0 +1,26 @@
+﻿{
+  "schema_version": "0.5",
+  "question": "第一章石桥镇：乡镇医生、铁匠铺器械、邮差日与秘密封包的历史质感审查",
+  "sources": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "date": "",
+      "source_type": "official|academic|university|museum|archive|library|primary|encyclopedia|paper|standard|professional|news|specialist|other",
+      "support_role": "external_reference|project_canon|project_draft|design_premise",
+      "path": "",
+      "reliability": "high|medium|low",
+      "notes": [
+        "用自己的话记录这个来源实际支持了什么。",
+        "尽量转述并保留 URL；如需引用，保持短引文。"
+      ],
+      "mechanisms": [
+        "这个来源支持的、可用于场景的机制、习惯、物件、流程、限制、失败模式或社会行为。"
+      ],
+      "limits": [
+        "这个来源不能证明什么，或它与当前小说设定之间的适配边界在哪里。"
+      ]
+    }
+  ]
+}

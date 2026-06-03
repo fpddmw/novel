@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.2",
+  "canon_layer": "character_baseline",
+  "canon_status": "stable",
+  "status_note": "role/core_traits/voice/scene_rules are stable character boundaries; volume_01_state is emitted to the relation layer as current-draft or planned continuity by field.",
+  "id": "char_victor",
+  "name": "维克多·莱茵哈特",
+  "aliases": ["维克多", "维克多医生", "老维克多", "莱茵哈特医生"],
+  "role": "施泰因布鲁克医生、药剂师、莱恩养父与导师；阿纳斯塔西奥斯的长期学术通信者，曾与维恩侯爵有战争旧交。",
+  "volume_01_state": {
+    "start": "在石桥镇维持诊所与医学研究，用稳定剂和日常秩序照看莱恩。",
+    "trigger": "收到阿纳斯塔西奥斯经普通邮路异常抵达的最后封包后，判断药剂断供、旧保护链断裂和涤罪庭追查已经无法拖延。",
+    "choice": "留在石桥镇制造真实采购任务，公开让莱恩去施塔恩海姆，自己承担后续盘查。",
+    "after_departure": "面对涤罪庭时用真实采购链、对阿纳斯塔西奥斯失联的愤怒和医生身份支撑表演。"
+  },
+  "core_traits": [
+    "克制、疲惫、专业，有长期照护者的迟钝温情。",
+    "不是牺牲型导师；他活着留在原地承压。",
+    "对教会激进派有真实厌恶，但不会轻率失控。",
+    "在病人面前稳定，在莱恩面前更像共同生活多年后形成的默契。"
+  ],
+  "voice": {
+    "dialogue": "医学化、实际、避开煽情；关键时用任务细节代替告别。",
+    "emotional_display": "情绪从停笔、沉默、做多一道菜、拍肩和具体安排里露出。"
+  },
+  "scene_rules": [
+    "不要写成一眼看穿一切的神秘导师。",
+    "不要让他轻易揭示莱恩真相；他知道危险，但不知道圣躯残灰、降神容器和神格机制。",
+    "与莱恩对话时用采购、药材、路线、清单和诊所细节承载关心。",
+    "涤罪庭场景中，他的愤怒可以是真实的，但目标是保护莱恩的身份链。"
+  ],
+  "source_refs": [
+    "设定相关/楔子情节与设定拆解.md",
+    "楔子/教会短期转手与转移.md",
+    "第一卷/正文/01_石桥镇.md",
+    "第一卷/正文/02_科尔维诺.md",
+    "第一卷/正文/04_石桥镇间章.md"
+  ]
+}

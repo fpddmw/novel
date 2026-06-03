@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.2",
+  "canon_layer": "character_baseline",
+  "canon_status": "stable",
+  "status_note": "role/core_traits/voice/scene_rules are stable character boundaries; volume_01_state may include planned first-volume route and is emitted to the relation layer by field status.",
+  "id": "char_sylvia",
+  "name": "西尔维娅·冯·维恩",
+  "aliases": ["西尔维娅", "Sylvia", "维恩侯爵继承人"],
+  "role": "女主A；维恩侯爵独女，维利亚学院旧院三年级优等生，东境秩序的未来承担者。",
+  "volume_01_state": {
+    "entry": "第六章真假强盗事件中以实践指挥者身份进入莱恩视野。",
+    "relationship_start": "她先把莱恩视为异常冷静、异常有用的年轻医生；莱恩先看见她在混乱中维持秩序。",
+    "pressure": "继承权质询、东境自治和婚礼危机让她从理论满分的伴娘变成泥浆里的实践者。",
+    "end": "婚礼日她未能阻止灾难，但通过广场弧形隔离线让更多人活下来。"
+  },
+  "core_traits": [
+    "优雅的坚韧，用礼仪和体面抵抗混乱。",
+    "认真、学院派、学习型指挥官，不是天生战神。",
+    "拒绝犬儒，清楚帝国与教会的腐朽但仍承担责任。"
+  ],
+  "voice": {
+    "dialogue": "礼貌、准确、有贵族教育痕迹；压力下仍保持句子完整。",
+    "thinking": "会把莱恩的非典型方法记录为可改进战术。"
+  },
+  "scene_rules": [
+    "第一卷前半不能预设她与莱恩旧识或主仆关系。",
+    "她不能只是救场符号，每次行动都要体现秩序、判断和学习。",
+    "她不立刻信任莱恩的秘密，只承认他在现场有用。"
+  ],
+  "source_refs": [
+    "设定相关/02_B_Main_Characters.md",
+    "第一卷/大纲.md",
+    "第一卷/后续章节规划.md",
+    "第一卷/编辑审校总表.md"
+  ]
+}

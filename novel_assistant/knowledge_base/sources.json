@@ -1,0 +1,503 @@
+{
+  "schema_version": "0.2",
+  "principle": "原始正文、大纲、设定和创作指令是可信来源；知识库卡片是为检索和写作服务的提炼层；关系断言、检索索引和向量缓存都是派生层。",
+  "field_notes": {
+    "canon_layer": "材料主要服务的正典层。单个文件内仍可有更细的记录级状态，关系层重建脚本会继续区分。",
+    "canon_status": "该文件作为整体进入检索时的默认状态。stable/current_draft 可作为较强边界；outline_draft/planned 只作为规划材料；reference 只作为风格或机制参考。",
+    "index_policy": "trusted_source 表示可进入 JSON 检索；derived_cache 表示可重建缓存，不应作为唯一真相。"
+  },
+  "canonical_sources": [
+    {
+      "path": "创作指令.md",
+      "type": "style_rule",
+      "trust": "high",
+      "canon_layer": "style_reference",
+      "canon_status": "reference",
+      "index_policy": "trusted_source",
+      "notes": "文风、叙事纪律和禁用句柄的最高优先级来源。"
+    },
+    {
+      "path": "第一卷/正文/01_石桥镇.md",
+      "type": "draft",
+      "trust": "high",
+      "canon_layer": "draft_continuity",
+      "canon_status": "current_draft",
+      "index_policy": "trusted_source",
+      "notes": "第一章正文工作稿，保留原位，不迁移。"
+    },
+    {
+      "path": "第一卷/正文/02_科尔维诺.md",
+      "type": "draft_outline",
+      "trust": "medium",
+      "canon_layer": "plot_planning",
+      "canon_status": "outline_draft",
+      "index_policy": "trusted_source",
+      "notes": "第二章细纲与关键段落草稿。"
+    },
+    {
+      "path": "第一卷/正文/03_施塔恩海姆.md",
+      "type": "draft_outline",
+      "trust": "medium",
+      "canon_layer": "plot_planning",
+      "canon_status": "outline_draft",
+      "index_policy": "trusted_source",
+      "notes": "第三章细纲与关键段落草稿。"
+    },
+    {
+      "path": "第一卷/正文/04_石桥镇间章.md",
+      "type": "draft",
+      "trust": "high",
+      "canon_layer": "draft_continuity",
+      "canon_status": "current_draft",
+      "index_policy": "trusted_source",
+      "notes": "第四章间章草稿，维克多与涤罪庭压力线。"
+    },
+    {
+      "path": "第一卷/正文/05_驿道商队.md",
+      "type": "placeholder_draft",
+      "trust": "medium",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "第五章占位稿或规划材料，未写成当前稿事实前不作为硬连续性。"
+    },
+    {
+      "path": "第一卷/正文/06_真假强盗.md",
+      "type": "placeholder_draft",
+      "trust": "medium",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "第六章占位稿或规划材料，未写成当前稿事实前不作为硬连续性。"
+    },
+    {
+      "path": "第一卷/正文/07_醇谷.md",
+      "type": "placeholder_draft",
+      "trust": "medium",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "第七章占位稿或规划材料，未写成当前稿事实前不作为硬连续性。"
+    },
+    {
+      "path": "第一卷/正文/08_清算前夜.md",
+      "type": "placeholder_draft",
+      "trust": "medium",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "第八章占位稿或规划材料，未写成当前稿事实前不作为硬连续性。"
+    },
+    {
+      "path": "第一卷/正文/09_婚礼前夜.md",
+      "type": "placeholder_draft",
+      "trust": "medium",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "第九章占位稿或规划材料，未写成当前稿事实前不作为硬连续性。"
+    },
+    {
+      "path": "第一卷/正文/10_婚礼日.md",
+      "type": "placeholder_draft",
+      "trust": "medium",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "第十章占位稿或规划材料，未写成当前稿事实前不作为硬连续性。"
+    },
+    {
+      "path": "第一卷/正文/11_灰烬婚礼.md",
+      "type": "placeholder_draft",
+      "trust": "medium",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "第十一章占位稿或规划材料，未写成当前稿事实前不作为硬连续性。"
+    },
+    {
+      "path": "第一卷/大纲.md",
+      "type": "volume_outline",
+      "trust": "high",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "第一卷章节功能、主线和关键口径；支持判断但不冻结局部执行。"
+    },
+    {
+      "path": "第一卷/后续章节规划.md",
+      "type": "chapter_plan",
+      "trust": "high",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "第五至十一章推进细化；未写成正文前保持规划状态。"
+    },
+    {
+      "path": "第一卷/大纲经济施压增补方案.md",
+      "type": "chapter_plan",
+      "trust": "high",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "经济施压线增补方案；作为规划和机制材料使用。"
+    },
+    {
+      "path": "第一卷/编辑审校总表.md",
+      "type": "editorial_rule",
+      "trust": "high",
+      "canon_layer": "style_reference",
+      "canon_status": "reference",
+      "index_policy": "trusted_source",
+      "notes": "第一卷修正口径、节奏和执行原则；用于审查与风格判断。"
+    },
+    {
+      "path": "设定相关/00_A_World_Magic_Physics.md",
+      "type": "world_rule",
+      "trust": "high",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "世界、魔法和物理规则。"
+    },
+    {
+      "path": "设定相关/00_B_Divine_Magic.md",
+      "type": "world_rule",
+      "trust": "high",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "神术和信仰相关规则。"
+    },
+    {
+      "path": "设定相关/00_C_Civilization_Authority.md",
+      "type": "world_rule",
+      "trust": "high",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "文明、权威和制度规则。"
+    },
+    {
+      "path": "设定相关/01_A_Geopolitics.md",
+      "type": "world_rule",
+      "trust": "high",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "地缘政治与世界结构。"
+    },
+    {
+      "path": "设定相关/01_B_The_Church.md",
+      "type": "faction_source",
+      "trust": "high",
+      "canon_layer": "faction_definition",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "教会基础定义。"
+    },
+    {
+      "path": "设定相关/01_C_Vilia_University.md",
+      "type": "institution_source",
+      "trust": "high",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "维利亚大学制度与学术环境。"
+    },
+    {
+      "path": "设定相关/01_D_Threats.md",
+      "type": "world_rule",
+      "trust": "high",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "威胁体系与风险来源。"
+    },
+    {
+      "path": "设定相关/02_A_Key_Characters.md",
+      "type": "character_source",
+      "trust": "high",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "关键人物、盟友、反派和婚礼在场势力口径。"
+    },
+    {
+      "path": "设定相关/02_B_Main_Characters.md",
+      "type": "character_source",
+      "trust": "high",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "主要角色口径。"
+    },
+    {
+      "path": "设定相关/03_A_Eastern_Politics.md",
+      "type": "faction_source",
+      "trust": "high",
+      "canon_layer": "faction_definition",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "东境政治生态。"
+    },
+    {
+      "path": "设定相关/03_B_Economic_Pressure.md",
+      "type": "faction_source",
+      "trust": "high",
+      "canon_layer": "faction_definition",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "中央经济施压与二皇子路线。"
+    },
+    {
+      "path": "设定相关/03_C_Eastern_Economy_and_Response.md",
+      "type": "faction_source",
+      "trust": "high",
+      "canon_layer": "faction_definition",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "东境经济反应。"
+    },
+    {
+      "path": "设定相关/04_A_Imperial_Politics.md",
+      "type": "faction_source",
+      "trust": "high",
+      "canon_layer": "faction_definition",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "帝国政治、皇室两派和科尔维诺政治坐标。"
+    },
+    {
+      "path": "设定相关/04_B_Church_Politics.md",
+      "type": "faction_source",
+      "trust": "high",
+      "canon_layer": "faction_definition",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "教会、涤罪庭、南方教区和东境教会。"
+    },
+    {
+      "path": "设定相关/楔子情节与设定拆解.md",
+      "type": "prehistory",
+      "trust": "high",
+      "canon_layer": "draft_continuity",
+      "canon_status": "current_draft",
+      "index_policy": "trusted_source",
+      "notes": "前史、动身逻辑和保护链材料。"
+    },
+    {
+      "path": "楔子/教会短期转手与转移.md",
+      "type": "prehistory",
+      "trust": "high",
+      "canon_layer": "draft_continuity",
+      "canon_status": "current_draft",
+      "index_policy": "trusted_source",
+      "notes": "教会短期转手、身份遮蔽与转移给维克多的前史材料。"
+    },
+    {
+      "path": "楔子/施泰因布鲁克（12-17岁）.md",
+      "type": "prehistory",
+      "trust": "high",
+      "canon_layer": "draft_continuity",
+      "canon_status": "current_draft",
+      "index_policy": "trusted_source",
+      "notes": "施泰因布鲁克时期前史材料。"
+    }
+  ],
+  "knowledge_cards": [
+    {
+      "path": "novel_assistant/knowledge_base/canon_layers.json",
+      "type": "canon_policy",
+      "canon_layer": "canon_governance",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "正典层级、同步边界和派生层规则。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/sources.json",
+      "type": "source_registry",
+      "canon_layer": "canon_governance",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "来源文件和知识卡的默认层级。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/manuscript_status.json",
+      "type": "manuscript_status_registry",
+      "canon_layer": "canon_governance",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "正文状态与关系图谱抽取权威层级；不存储剧情结论。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/entities.json",
+      "type": "entity_dictionary",
+      "canon_layer": "terminology",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "检索使用的人名、地名、势力、术语词典。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/characters/ryan.json",
+      "type": "character_card",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/characters/victor.json",
+      "type": "character_card",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/characters/toby.json",
+      "type": "character_card",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/characters/sylvia.json",
+      "type": "character_card",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "卡内未来状态由关系层按字段继续区分为 planned。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/characters/elena.json",
+      "type": "character_card",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "卡内未来状态由关系层按字段继续区分为 planned。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/factions/factions.json",
+      "type": "faction_card",
+      "canon_layer": "faction_definition",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "势力定义为稳定层；第一卷使用方式按 planned 断言输出。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/timelines/volume_01.json",
+      "type": "timeline",
+      "canon_layer": "draft_continuity",
+      "canon_status": "current_draft",
+      "index_policy": "trusted_source",
+      "notes": "记录级 status 区分正文已写、细纲草稿和规划。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/foreshadowing/volume_01.json",
+      "type": "foreshadowing",
+      "canon_layer": "information_boundary",
+      "canon_status": "current_draft",
+      "index_policy": "trusted_source",
+      "notes": "伏笔和兑现风险是边界提醒，不把未来兑现硬化为既成事实。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/info_debts/volume_01.json",
+      "type": "info_debt",
+      "canon_layer": "information_boundary",
+      "canon_status": "current_draft",
+      "index_policy": "trusted_source",
+      "notes": "信息债务用于防止误触和遗忘，不强迫兑现路线。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/knowledge_boundaries/volume_01.json",
+      "type": "knowledge_boundary",
+      "canon_layer": "knowledge_boundary",
+      "canon_status": "current_draft",
+      "index_policy": "trusted_source",
+      "notes": "记录级 status 区分已写、细纲和规划位置。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/glossary/glossary.json",
+      "type": "glossary",
+      "canon_layer": "terminology",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "术语定义与使用规则；剧情装置类条目由关系层标为 planned。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/chapter_plans/volume_01.json",
+      "type": "chapter_plan",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "章节功能和钩子是规划材料，不是硬设定。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/style_samples/style_guide.md",
+      "type": "style_reference",
+      "canon_layer": "style_reference",
+      "canon_status": "reference",
+      "index_policy": "trusted_source"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/timeline_positions/volume_01.json",
+      "type": "timeline_position",
+      "canon_layer": "draft_continuity",
+      "canon_status": "current_draft",
+      "index_policy": "trusted_source",
+      "notes": "记录级 status 区分已写、细纲和规划位置。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/voice_library/characters.json",
+      "type": "voice_library",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "人物声口倾向和互动边界；样句不自动变成台词规则。"
+    }
+  ],
+  "derived_outputs": [
+    {
+      "path": "novel_assistant/retrieval/index/search_index.json",
+      "type": "json_search_index",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_index.py"
+    },
+    {
+      "path": "novel_assistant/retrieval/index/canon_assertions.jsonl",
+      "type": "canon_relation_jsonl",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_canon_relations.py"
+    },
+    {
+      "path": "novel_assistant/retrieval/index/story_graph_nodes.jsonl",
+      "type": "story_graph_nodes_jsonl",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_story_graph.py"
+    },
+    {
+      "path": "novel_assistant/retrieval/index/story_graph_edges.jsonl",
+      "type": "story_graph_edges_jsonl",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_story_graph.py"
+    },
+    {
+      "path": "novel_assistant/retrieval/index/manuscript_relation_candidates.jsonl",
+      "type": "manuscript_relation_candidate_jsonl",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_story_graph.py",
+      "notes": "正文工作稿自动抽取候选；用于维护审阅，不进入主关系图。"
+    },
+    {
+      "path": "novel_assistant/retrieval/index/vector_manifest.json",
+      "type": "vector_manifest",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_vector_manifest.py"
+    },
+    {
+      "path": "novel_assistant/retrieval/vector_index/local_hash_index.json",
+      "type": "vector_index",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_vector_index.py"
+    }
+  ]
+}

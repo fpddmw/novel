@@ -1,0 +1,64 @@
+{
+  "schema_version": "0.2",
+  "canon_layer": "information_boundary",
+  "canon_status": "current_draft",
+  "status_note": "Foreshadowing records protect reveal timing and reader/character knowledge. Future payoffs remain planning material until confirmed by manuscript or explicit author sync.",
+  "volume": "第一卷",
+  "threads": [
+    {
+      "id": "foreshadow_no_return_package",
+      "name": "深蓝火漆与不归线",
+      "introduced": "第一章结尾，托比送来的异常封包和信。",
+      "meaning_known_to_reader": "异常封包意味着阿纳斯塔西奥斯保护链出事；它不应是常规药剂邮寄。",
+      "meaning_known_to_characters": "莱恩只知道重量不对、火漆斜痕陌生；维克多在第二章解释不归线含义。",
+      "payoff": "第二章绝笔信与动身计划。",
+      "risk": "不要让托比解释它；不要让莱恩当场知道完整真相。",
+      "source_refs": ["第一卷/正文/01_石桥镇.md", "第一卷/正文/02_科尔维诺.md"]
+    },
+    {
+      "id": "foreshadow_packet_chain_collapse",
+      "name": "旧封包链断裂",
+      "introduced": "第一章最后封包经普通邮路异常抵达。",
+      "meaning_known_to_reader": "阿纳斯塔西奥斯的私人封包链已经失效，旧保护无法继续维持莱恩日常。",
+      "meaning_known_to_characters": "莱恩只知道递送方式、重量和火漆异常；维克多能判断旧通信与药剂供给链出了事，但不知道完整真相。",
+      "payoff": "第二章绝笔信与动身计划；第三章施塔恩海姆核验；第四章石桥镇盘查。",
+      "risk": "不要让涤罪庭在第一章直接进镇或无因锁定莱恩；追压来自封包、圣物调拨、病患档案和身份链核验。"
+    },
+    {
+      "id": "foreshadow_medicine_countdown",
+      "name": "抑制药剂断供",
+      "introduced": "第一章邮差日应急封包异常抵达。",
+      "meaning_known_to_reader": "莱恩稳定生活的物质条件被切断。",
+      "meaning_known_to_characters": "第二章打开信后确认：剩余二十一瓶，约十个月零两周。",
+      "payoff": "迫使莱恩离开石桥镇，后续进入维利亚大学目标。",
+      "risk": "不要把药剂倒计时写成机械计时器；它应当压在行动选择上。"
+    },
+    {
+      "id": "foreshadow_victor_letter_wayne",
+      "name": "维克多给维恩侯爵的信",
+      "introduced": "第二章离镇前。",
+      "meaning_known_to_reader": "莱恩进入东境秩序的关键凭证。",
+      "meaning_known_to_characters": "莱恩知道这封信重要，但不确定侯爵家现在是否可靠。",
+      "payoff": "第九章婚礼前夜递给西尔维娅。",
+      "risk": "不能在见到西尔维娅后立刻递信。"
+    },
+    {
+      "id": "foreshadow_false_bandits",
+      "name": "异常路障与真假强盗",
+      "introduced": "第五章章末规划。",
+      "meaning_known_to_reader": "假强盗背后混入真实杀伤，连接经济施压线。",
+      "meaning_known_to_characters": "莱恩只判断有两套行为逻辑：有人表演，有人制造结果。",
+      "payoff": "第六章西尔维娅登场、艾琳娜看清埃蒙德。",
+      "risk": "动作戏不能脱离东境经济与婚礼政治。"
+    },
+    {
+      "id": "foreshadow_aether_anchor",
+      "name": "预埋以太锚点",
+      "introduced": "第八章清算前夜规划。",
+      "meaning_known_to_reader": "混沌熊不是偶发残留，而是有人预设。",
+      "meaning_known_to_characters": "阿尔德里克发现并私密记录；莱恩不掌握完整报告。",
+      "payoff": "第一卷末触发格里高利对东境的后续关注。",
+      "risk": "第一卷不公开完整机制，只埋危险报告。"
+    }
+  ]
+}

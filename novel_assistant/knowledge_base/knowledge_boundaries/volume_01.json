@@ -1,0 +1,403 @@
+{
+  "schema_version": "0.2",
+  "canon_layer": "knowledge_boundary",
+  "canon_status": "current_draft",
+  "status_note": "Each chapter boundary carries its own status. Draft chapters constrain current continuity; outline/planned chapters are planning evidence.",
+  "scope": "volume_01",
+  "principle": "This table tracks knowledge boundaries after each chapter. It is a reminder layer, not a plot order.",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "石桥镇",
+      "status": "draft",
+      "boundary": [
+        {
+          "character": "莱恩",
+          "knows": [
+            "石桥镇日常仍在运转。",
+            "封包重量异常，深蓝火漆有陌生斜痕。",
+            "这次封包递送方式不同于普通信件和日常补给。"
+          ],
+          "does_not_know": [
+            "不归线含义。",
+            "阿纳斯塔西奥斯失联细节。",
+            "药剂供给可能彻底断绝。",
+            "圣躯残灰与降神容器真相。"
+          ],
+          "misbelieves_or_underestimates": [
+            "仍可能把封包异常先理解为邮路或旧友通信的偶发问题。"
+          ]
+        },
+        {
+          "character": "维克多",
+          "knows": [
+            "莱恩身上异常危险且需要长期抑制。",
+            "看到最后封包经普通邮路异常抵达后可意识到保护链出事。"
+          ],
+          "does_not_know": [
+            "阿纳斯塔西奥斯完整处境。",
+            "涤罪庭掌握的线索程度。",
+            "圣躯残灰和降神容器真相。"
+          ],
+          "misbelieves_or_underestimates": [
+            "在第一章前仍希望日常秩序能继续撑一段时间。"
+          ]
+        },
+        {
+          "character": "托比",
+          "knows": [
+            "自己给维克多家送了布袋和信。",
+            "莱恩通常会给他铜板。"
+          ],
+          "does_not_know": [
+            "封包含义和内容。",
+            "莱恩秘密。",
+            "涤罪庭正在逼近。"
+          ],
+          "misbelieves_or_underestimates": []
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "科尔维诺",
+      "status": "outline_draft",
+      "boundary": [
+        {
+          "character": "莱恩",
+          "knows": [
+            "后续药剂可能永远断供。",
+            "剩余药剂为二十一瓶。",
+            "必须以采购为掩护先去施塔恩海姆，再寻找东境路线。",
+            "身上有给维恩侯爵和维利亚教授的信。"
+          ],
+          "does_not_know": [
+            "涤罪庭是否已在施塔恩海姆布点。",
+            "维恩侯爵家是否可靠。",
+            "圣躯残灰、降神容器和真实神格机制。"
+          ],
+          "misbelieves_or_underestimates": [
+            "仍可能低估涤罪庭反应速度。"
+          ]
+        },
+        {
+          "character": "维克多",
+          "knows": [
+            "自己不能同行。",
+            "真实采购链是莱恩最好的表面身份。",
+            "东境侯爵是当前可用破局点。"
+          ],
+          "does_not_know": [
+            "莱恩能否找到科尔维诺商队。",
+            "自己能拖住涤罪庭多久。"
+          ],
+          "misbelieves_or_underestimates": []
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "施塔恩海姆",
+      "status": "outline_draft",
+      "boundary": [
+        {
+          "character": "莱恩",
+          "knows": [
+            "采购身份能经得起药行核验。",
+            "科尔维诺商队将往东境婚礼方向走。",
+            "艾琳娜发现他有秘密，但愿意以价值交换解围。",
+            "自己已获得临时随队医师身份。"
+          ],
+          "does_not_know": [
+            "科尔维诺家族对东境下注的完整商业判断。",
+            "艾琳娜后续会如何评估他。",
+            "涤罪庭是否会继续追查商队。"
+          ],
+          "misbelieves_or_underestimates": [
+            "可能低估艾琳娜对风险收益的敏锐。"
+          ]
+        },
+        {
+          "character": "艾琳娜",
+          "knows": [
+            "莱恩会以撒亚语。",
+            "莱恩是医生学徒且有实用医术。",
+            "莱恩在躲避教会盘问。"
+          ],
+          "does_not_know": [
+            "莱恩的诅咒、封印、药剂、维克多给侯爵的信。",
+            "石桥镇涤罪庭压力全貌。"
+          ],
+          "misbelieves_or_underestimates": [
+            "可能把莱恩秘密暂时理解成普通逃避教会麻烦。"
+          ]
+        },
+        {
+          "character": "贝内迪托",
+          "knows": [
+            "莱恩有医术和语言价值。",
+            "商队可用食宿与诊费换临时服务。"
+          ],
+          "does_not_know": [
+            "莱恩真正目的地和东境求援目标。"
+          ],
+          "misbelieves_or_underestimates": []
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "石桥镇间章",
+      "status": "draft",
+      "boundary": [
+        {
+          "character": "维克多",
+          "knows": [
+            "涤罪庭已经进入石桥镇。",
+            "审判官能推断采购可能是脱身计划。",
+            "莱恩不能回来。"
+          ],
+          "does_not_know": [
+            "莱恩是否已经成功随商队离开施塔恩海姆。",
+            "涤罪庭是否会立刻派人去施塔恩海姆。"
+          ],
+          "misbelieves_or_underestimates": []
+        },
+        {
+          "character": "涤罪庭审判官",
+          "knows": [
+            "维克多有一个黑发学徒。",
+            "采购任务真实，但可能是脱身方案。"
+          ],
+          "does_not_know": [
+            "莱恩具体位置。",
+            "莱恩体内真实机制。"
+          ],
+          "misbelieves_or_underestimates": [
+            "自认职责是防危险失控，不认为自身程序化暴力存在问题。"
+          ]
+        },
+        {
+          "character": "托比",
+          "knows": [
+            "涤罪庭在广场施压民兵的恐怖场面。"
+          ],
+          "does_not_know": [
+            "莱恩当前处境。",
+            "维克多的掩护计划。"
+          ],
+          "misbelieves_or_underestimates": []
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "驿道商队",
+      "status": "planned",
+      "boundary": [
+        {
+          "character": "莱恩",
+          "knows": [
+            "商队内部信任仍需用工作换取。",
+            "东境债务、换币、商路收缩正在浮出水面。"
+          ],
+          "does_not_know": [
+            "异常路障背后两套计划的完整关系。"
+          ],
+          "misbelieves_or_underestimates": []
+        },
+        {
+          "character": "艾琳娜",
+          "knows": [
+            "莱恩持续有用，但仍藏着过去。",
+            "婚约有信用、债务和东境入口意义。"
+          ],
+          "does_not_know": [
+            "第六章真袭击者来源。"
+          ],
+          "misbelieves_or_underestimates": []
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "真假强盗",
+      "status": "planned",
+      "boundary": [
+        {
+          "character": "莱恩",
+          "knows": [
+            "假强盗在表演，真袭击者在制造结果。",
+            "西尔维娅是能在混乱中维持秩序的人。"
+          ],
+          "does_not_know": [
+            "二皇子债务代理人和后续婚礼危机完整布局。",
+            "西尔维娅是否可靠到可以托付信件。"
+          ],
+          "misbelieves_or_underestimates": []
+        },
+        {
+          "character": "西尔维娅",
+          "knows": [
+            "莱恩异常冷静、判断准确、有用且藏着事。"
+          ],
+          "does_not_know": [
+            "维克多信件、莱恩诅咒、阿纳斯塔西奥斯旧保护链。"
+          ],
+          "misbelieves_or_underestimates": []
+        },
+        {
+          "character": "艾琳娜",
+          "knows": [
+            "埃蒙德的幼稚假袭击与真实危险交错。",
+            "莱恩能在混乱中识别行为逻辑。"
+          ],
+          "does_not_know": [
+            "幕后政治线全貌。"
+          ],
+          "misbelieves_or_underestimates": []
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "醇谷",
+      "status": "planned",
+      "boundary": [
+        {
+          "character": "莱恩",
+          "knows": [
+            "侯爵不在醇谷。",
+            "药剂暂够，求生压力短暂缓和。",
+            "西尔维娅值得继续观察。"
+          ],
+          "does_not_know": [
+            "醇谷婚礼危机将如何爆发。",
+            "侯爵家完整立场。"
+          ],
+          "misbelieves_or_underestimates": [
+            "可能误以为暂缓就是安全窗口。"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "清算前夜",
+      "status": "planned",
+      "boundary": [
+        {
+          "character": "莱恩",
+          "knows": [
+            "市集价格、涤罪庭入城和以太诅咒关键词让局势变坏。"
+          ],
+          "does_not_know": [
+            "阿尔德里克私密记录内容。",
+            "北墙爆破和铁穆耳路线。"
+          ],
+          "misbelieves_or_underestimates": [
+            "可能因自身秘密误判涤罪庭当前目标。"
+          ]
+        },
+        {
+          "character": "西尔维娅",
+          "knows": [
+            "继承权和东境自治正在被法律语言压迫。"
+          ],
+          "does_not_know": [
+            "婚礼日双线危机完整结构。"
+          ],
+          "misbelieves_or_underestimates": []
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "婚礼前夜",
+      "status": "planned",
+      "boundary": [
+        {
+          "character": "莱恩",
+          "knows": [
+            "北墙存在材料、巡逻或火药异常。",
+            "继续隐藏会拖累商队和西尔维娅。"
+          ],
+          "does_not_know": [
+            "所有内应和灰隼行动细节。"
+          ],
+          "misbelieves_or_underestimates": []
+        },
+        {
+          "character": "西尔维娅",
+          "knows": [
+            "莱恩来东境不是偶然，并接收维克多给侯爵的信。"
+          ],
+          "does_not_know": [
+            "莱恩封印真实机制。"
+          ],
+          "misbelieves_or_underestimates": [
+            "不会立刻信任莱恩，只把他纳入危机处置名单。"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "婚礼日",
+      "status": "planned",
+      "boundary": [
+        {
+          "character": "莱恩",
+          "knows": [
+            "北墙线和广场线同时失控。",
+            "自己只能提供判断、临时工事、急救和关键破局。"
+          ],
+          "does_not_know": [
+            "奥瑞利亚完整身份和动机。",
+            "大皇子相关力量完整介入方式。"
+          ],
+          "misbelieves_or_underestimates": []
+        },
+        {
+          "character": "西尔维娅",
+          "knows": [
+            "必须以弧形隔离线保住人，而不是赢得漂亮战役。"
+          ],
+          "does_not_know": [
+            "所有幕后线索。"
+          ],
+          "misbelieves_or_underestimates": []
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "灰烬婚礼",
+      "status": "planned",
+      "boundary": [
+        {
+          "character": "莱恩",
+          "knows": [
+            "这些人的命运不应只变成数字。",
+            "记录行为触发旧日记本异常。"
+          ],
+          "does_not_know": [
+            "灰烬史书完整功能。",
+            "阿尔德里克私密报告后续影响。"
+          ],
+          "misbelieves_or_underestimates": []
+        },
+        {
+          "character": "侯爵",
+          "knows": [
+            "莱恩是谁需处理，但不当众揭穿。"
+          ],
+          "does_not_know": [
+            "后续教廷追踪速度。"
+          ],
+          "misbelieves_or_underestimates": []
+        }
+      ]
+    }
+  ]
+}
