@@ -138,7 +138,7 @@ def export_all() -> dict[str, str]:
         ),
         "world_reference": (
             "Wiki 世界与机制参考",
-            [page for page in pages if page.get("kind") in {"location", "mechanism", "world_reference", "practice", "institution", "term"}],
+            [page for page in pages if page.get("kind") in {"location", "mechanism", "world_reference", "practice", "institution", "social_role", "term"}],
             True,
         ),
         "volume_01_reference": (

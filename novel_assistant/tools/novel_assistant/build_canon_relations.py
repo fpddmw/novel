@@ -7,9 +7,11 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+import tool_utils
 
-ROOT = Path(__file__).resolve().parents[3]
-CONFIG_PATH = Path(__file__).with_name("config.json")
+
+ROOT = tool_utils.ROOT
+CONFIG_PATH = tool_utils.CONFIG_PATH
 
 DEFAULT_JSONL_OUTPUT = "novel_assistant/retrieval/index/canon_assertions.jsonl"
 DEFAULT_JSON_OUTPUT = "novel_assistant/retrieval/index/canon_assertions.json"
@@ -22,20 +24,23 @@ PLANNED_STATUSES = {"planned", "规划", "占位稿"}
 
 
 def load_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8-sig"))
+    return tool_utils.load_json(path)
 
 
 def rel(path: Path) -> str:
-    return path.relative_to(ROOT).as_posix()
+    return tool_utils.rel(path)
 
 
 def normalize_path(value: str) -> str:
-    return value.replace("\\", "/").strip("/")
+    return tool_utils.normalize_path(value)
 
 
 def write_json(path: Path, value: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8-sig")
+    tool_utils.write_json(path, value)
+
+
+def relation_source_files(config: dict[str, Any]) -> list[Path]:
+    return tool_utils.iter_config_source_files(config)
 
 
 def stable_hash(*parts: Any) -> str:
@@ -178,6 +183,7 @@ def load_source_registry() -> dict[str, dict[str, Any]]:
                 "canon_layer": item.get("canon_layer"),
                 "canon_status": item.get("canon_status"),
                 "index_policy": item.get("index_policy"),
+                "record_status_policy": item.get("record_status_policy"),
             }
     return registry
 
@@ -270,6 +276,11 @@ class AssertionBuilder:
         if object_value is None or object_value == "":
             return
         source_rel = rel(source_path)
+        source_meta = self.source_registry.get(source_rel)
+        original_status = status
+        original_layer = canon_layer
+        status = tool_utils.cap_status_by_source(status, source_meta)
+        canon_layer = tool_utils.layer_for_capped_status(canon_layer, status)
         detection_text = "\n".join(
             part
             for part in (assertion, predicate, stringify_for_detection(object_value))
@@ -311,9 +322,16 @@ class AssertionBuilder:
                 )
         if object_entities:
             item["object_entities"] = object_entities
-        source_meta = self.source_registry.get(source_rel)
         if source_meta:
             item["source_metadata"] = source_meta
+        if status != original_status or canon_layer != original_layer:
+            item["source_status_adjustment"] = {
+                "from_status": original_status,
+                "from_layer": original_layer,
+                "to_status": status,
+                "to_layer": canon_layer,
+                "reason": "source_metadata_caps_strong_record_status",
+            }
         if notes:
             item["notes"] = notes
         self.items.append(item)
@@ -565,7 +583,7 @@ def build_timeline_assertions(builder: AssertionBuilder) -> None:
         return
     data = load_json(path)
     volume = data.get("volume", "第一卷")
-    for item in data.get("timeline", []):
+    for item_index, item in enumerate(data.get("timeline", [])):
         status = canon_status(item.get("status"), "current_draft")
         layer = layer_for_status(status)
         label = item.get("label", "")
@@ -579,7 +597,7 @@ def build_timeline_assertions(builder: AssertionBuilder) -> None:
             status=status,
             scope={"work": "西幻史诗", "volume": volume, "order": item.get("order"), "label": label},
             source_path=path,
-            source_field=f"timeline[{item.get('order')}]",
+            source_field=f"timeline[{item_index}]",
             source_refs=item.get("source_refs", []),
         )
 
@@ -590,7 +608,7 @@ def build_chapter_plan_assertions(builder: AssertionBuilder) -> None:
         return
     data = load_json(path)
     volume = data.get("volume", "第一卷")
-    for chapter in data.get("chapters", []):
+    for chapter_index, chapter in enumerate(data.get("chapters", [])):
         status = canon_status(chapter.get("status"), "planned")
         layer = layer_for_status(status, "draft_continuity")
         chapter_id = f"chapter_{chapter.get('number')}"
@@ -610,7 +628,7 @@ def build_chapter_plan_assertions(builder: AssertionBuilder) -> None:
                 status=status,
                 scope=scope,
                 source_path=path,
-                source_field=f"chapters[{chapter.get('number')}].{field}",
+                source_field=f"chapters[{chapter_index}].{field}",
                 source_refs=[chapter.get("path")] if chapter.get("path") else [],
             )
 
@@ -621,10 +639,10 @@ def build_knowledge_boundary_assertions(builder: AssertionBuilder, by_name: dict
         return
     data = load_json(path)
     volume = data.get("scope", "volume_01")
-    for chapter in data.get("chapters", []):
+    for chapter_index, chapter in enumerate(data.get("chapters", [])):
         status = canon_status(chapter.get("status"), "current_draft")
         layer = layer_for_status(status, "knowledge_boundary")
-        for boundary in chapter.get("boundary", []):
+        for boundary_index, boundary in enumerate(chapter.get("boundary", [])):
             subject = subject_from_name(by_name, boundary.get("character", ""), "character")
             scope = {"work": "西幻史诗", "volume": volume, "chapter": chapter.get("chapter"), "title": chapter.get("title")}
             for field, predicate, label in (
@@ -642,7 +660,7 @@ def build_knowledge_boundary_assertions(builder: AssertionBuilder, by_name: dict
                         status=status,
                         scope=scope,
                         source_path=path,
-                        source_field=f"chapters[{chapter.get('chapter')}].boundary.{subject['name']}.{field}[{index}]",
+                        source_field=f"chapters[{chapter_index}].boundary[{boundary_index}].{field}[{index}]",
                         source_refs=[],
                     )
 
@@ -653,10 +671,10 @@ def build_timeline_position_assertions(builder: AssertionBuilder, by_name: dict[
         return
     data = load_json(path)
     volume = data.get("scope", "volume_01")
-    for chapter in data.get("chapters", []):
+    for chapter_index, chapter in enumerate(data.get("chapters", [])):
         status = canon_status(chapter.get("status"), "current_draft")
         layer = layer_for_status(status, "draft_continuity")
-        for position in chapter.get("positions", []):
+        for position_index, position in enumerate(chapter.get("positions", [])):
             subject = subject_from_name(by_name, position.get("character", ""), "character")
             scope = {"work": "西幻史诗", "volume": volume, "chapter": chapter.get("chapter"), "title": chapter.get("title")}
             builder.add(
@@ -668,7 +686,7 @@ def build_timeline_position_assertions(builder: AssertionBuilder, by_name: dict[
                 status=status,
                 scope=scope,
                 source_path=path,
-                source_field=f"chapters[{chapter.get('chapter')}].positions.{subject['name']}.where",
+                source_field=f"chapters[{chapter_index}].positions[{position_index}].where",
                 source_refs=[],
             )
             for index, value in enumerate(position.get("relation_changes", [])):
@@ -681,7 +699,7 @@ def build_timeline_position_assertions(builder: AssertionBuilder, by_name: dict[
                     status=status,
                     scope=scope,
                     source_path=path,
-                    source_field=f"chapters[{chapter.get('chapter')}].positions.{subject['name']}.relation_changes[{index}]",
+                    source_field=f"chapters[{chapter_index}].positions[{position_index}].relation_changes[{index}]",
                     source_refs=[],
                 )
 
@@ -860,6 +878,7 @@ def build_source_section_assertions(builder: AssertionBuilder) -> None:
 
 def build() -> dict[str, Any]:
     config = load_json(CONFIG_PATH)
+    source_paths = relation_source_files(config)
     by_id, by_name, flat_entities = load_entity_lookup()
     source_registry = load_source_registry()
     builder = AssertionBuilder(flat_entities=flat_entities, source_registry=source_registry)
@@ -891,6 +910,8 @@ def build() -> dict[str, Any]:
         "built_at": datetime.now().isoformat(timespec="seconds"),
         "root": str(ROOT),
         "truth_boundary": "Derived relation layer. Rebuild from trusted Markdown/JSON/YAML sources; do not edit this file by hand.",
+        "source_fingerprint": tool_utils.source_fingerprint(source_paths),
+        "tool_fingerprint": tool_utils.tool_fingerprint(),
         "assertions": assertions,
         "stats": {
             "assertions": len(assertions),
@@ -910,7 +931,23 @@ def build() -> dict[str, Any]:
         encoding="utf-8-sig",
     )
     write_json(json_output, built)
+    tool_utils.write_cache_meta(
+        jsonl_output,
+        source_paths=source_paths,
+        tool_paths=tool_utils.iter_tool_files(),
+        extra={"secondary_outputs": [rel(json_output)]},
+    )
     return built
+
+
+def load_or_build(config: dict[str, Any] | None = None) -> dict[str, Any]:
+    config = config or load_json(CONFIG_PATH)
+    output = ROOT / config.get("canon_relations_json_output", DEFAULT_JSON_OUTPUT)
+    if output.exists():
+        built = load_json(output)
+        if tool_utils.cache_is_fresh(built, relation_source_files(config), tool_paths=tool_utils.iter_tool_files()):
+            return built
+    return build()
 
 
 if __name__ == "__main__":

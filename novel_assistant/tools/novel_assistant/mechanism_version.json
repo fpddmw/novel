@@ -1,0 +1,23 @@
+{
+  "schema_version": "0.1",
+  "id": "tool_mechanism_2026_06_03",
+  "scope": "novel_assistant/tools",
+  "boundary": "This mechanism version covers the writing-assistant tool layer only. It does not include manuscript, AGENTS.md, or skill prose changes unless those are explicitly requested separately.",
+  "delivered_capabilities": [
+    "cache_freshness_guards",
+    "source_status_governance",
+    "path_boundary_guards",
+    "report_interface_policy",
+    "encoding_health_check",
+    "one_command_validation"
+  ],
+  "required_validation": [
+    "python -m unittest discover -s novel_assistant/tools/tests -v",
+    "python .\\novel_assistant\\tools\\novel_assistant\\validate_all.py"
+  ],
+  "do_not_bundle_by_default": [
+    "AGENTS.md",
+    "novel_assistant/skills",
+    "第一卷/正文"
+  ]
+}

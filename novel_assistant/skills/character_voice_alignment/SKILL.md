@@ -20,15 +20,18 @@ Voice should be tested against the immediate transaction. Ask what the speaker w
 
 ## Material Sense
 
-Use relation assertions, voice library notes, character cards, knowledge boundaries, timeline position, existing manuscript scenes, style samples, and the immediate relationship state. Stable voice and relationship assertions are baselines; planned relationship changes should be treated as intended direction until the manuscript or author confirms them.
+Use character Wiki pages as the primary rich source when they exist, especially the sections for identity and social position, psychological drive, behavior and interaction, relationships, knowledge boundaries, and traceable current state. Relation assertions, voice library notes, JSON character cards, knowledge boundaries, timeline position, existing manuscript scenes, style samples, and the immediate relationship state are supporting evidence.
 
-`voice_lookup.py` can retrieve baseline voice profiles. `voice_audit.py` can scan a file for surface risks such as overlong dialogue turns, outline language inside dialogue, template banter, emotional labels, and narration that over-certifies an exchange. These reports are evidence prompts only. The final judgement still depends on what the exchange is trying to do and what each character can know or risk.
+Stable voice and relationship assertions are baselines; planned relationship changes should be treated as intended direction until the manuscript or author confirms them. Do not reduce a character to a voice summary or avoid list. A line should be judged by whether it emerges from the character's current identity, desire, self-presentation, relationship, knowledge, and available behavior in the scene.
+
+`voice_lookup.py` can retrieve baseline voice profiles. `voice_audit.py` can scan a file or inline sample for surface risks such as overlong dialogue turns, outline language inside dialogue, template banter, emotional labels, narration that over-certifies an exchange, and exchange-level risks such as repeated clipped corrective banter. These reports are evidence prompts only. The final judgement still depends on what the exchange is trying to do and what each character can know or risk.
 
 Example support commands:
 
 ```powershell
 python .\novel_assistant\tools\novel_assistant\voice_lookup.py "莱恩"
 python .\novel_assistant\tools\novel_assistant\voice_audit.py ".\第一卷\正文\03_施塔恩海姆.md" --character "莱恩" --character "艾琳娜"
+python .\novel_assistant\tools\novel_assistant\voice_audit.py "“行？”`n“行。不要趁热敲。”`n“我知道。”`n“我见过你知道以后继续敲。”" --text --character "莱恩"
 ```
 
 ## Delivery Discipline

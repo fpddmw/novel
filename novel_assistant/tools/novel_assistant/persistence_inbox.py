@@ -11,9 +11,11 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+import tool_utils
 
-ROOT = Path(__file__).resolve().parents[3]
-CONFIG_PATH = Path(__file__).with_name("config.json")
+
+ROOT = tool_utils.ROOT
+CONFIG_PATH = tool_utils.CONFIG_PATH
 AGENT_MEMORY_SCRIPT = Path(__file__).with_name("agent_memory.py")
 
 KINDS = {
@@ -28,11 +30,11 @@ ACTIVE_STATUSES = {"pending", "deferred"}
 
 
 def load_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8-sig"))
+    return tool_utils.load_json(path)
 
 
 def normalize_path(value: str) -> str:
-    return value.replace("\\", "/").strip("/")
+    return tool_utils.normalize_path(value)
 
 
 def rel(path: Path) -> str:
@@ -251,9 +253,10 @@ def create_wiki_page(path: Path, item: dict[str, Any], args: argparse.Namespace)
     if not args.title or not args.kind or not args.scope:
         raise SystemExit("creating a new Wiki page requires --title, --kind, and --scope")
     wiki_root = (ROOT / "novel_assistant/knowledge_base/wiki").resolve()
-    resolved = path.resolve()
-    if not str(resolved).startswith(str(wiki_root)):
-        raise SystemExit("new Wiki pages must stay under novel_assistant/knowledge_base/wiki")
+    try:
+        tool_utils.ensure_under(path, wiki_root, "new Wiki page")
+    except ValueError as error:
+        raise SystemExit(str(error)) from error
     page_id = args.page_id or path.stem
     text = f"""---
 id: {page_id}

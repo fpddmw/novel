@@ -7,20 +7,20 @@ from pathlib import Path
 from typing import Any
 
 import build_index
+import tool_utils
 
 
-ROOT = Path(__file__).resolve().parents[3]
-CONFIG_PATH = Path(__file__).with_name("config.json")
+ROOT = tool_utils.ROOT
+CONFIG_PATH = tool_utils.CONFIG_PATH
 DEFAULT_OUTPUT = "novel_assistant/retrieval/index/vector_manifest.json"
 
 
 def load_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8-sig"))
+    return tool_utils.load_json(path)
 
 
 def write_json(path: Path, value: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8-sig")
+    tool_utils.write_json(path, value)
 
 
 def sha1_text(text: str) -> str:
@@ -28,10 +28,31 @@ def sha1_text(text: str) -> str:
 
 
 def ensure_search_index(config: dict[str, Any]) -> dict[str, Any]:
-    index_path = ROOT / config["index_output"]
-    if index_path.exists():
-        return load_json(index_path)
-    return build_index.build()
+    return build_index.load_or_build(config)
+
+
+def manifest_is_fresh(manifest: dict[str, Any], index: dict[str, Any]) -> bool:
+    return (
+        tool_utils.fingerprint_matches(
+            manifest.get("source_index_fingerprint"),
+            index.get("source_fingerprint"),
+        )
+        and tool_utils.fingerprint_matches(
+            manifest.get("tool_fingerprint"),
+            tool_utils.tool_fingerprint(),
+        )
+    )
+
+
+def load_or_build(config: dict[str, Any] | None = None) -> dict[str, Any]:
+    config = config or load_json(CONFIG_PATH)
+    index = ensure_search_index(config)
+    output = ROOT / config.get("vector_manifest_output", DEFAULT_OUTPUT)
+    if output.exists():
+        manifest = load_json(output)
+        if manifest_is_fresh(manifest, index):
+            return manifest
+    return build()
 
 
 def build() -> dict[str, Any]:
@@ -58,6 +79,8 @@ def build() -> dict[str, Any]:
         "built_at": datetime.now().isoformat(timespec="seconds"),
         "source_index": config["index_output"],
         "source_index_built_at": index.get("built_at"),
+        "source_index_fingerprint": index.get("source_fingerprint"),
+        "tool_fingerprint": tool_utils.tool_fingerprint(),
         "truth_boundary": "Manifest for a rebuildable vector cache. Embeddings must be regenerated from this manifest or the JSON search index; neither is a truth source.",
         "vector_store_status": "manifest_ready",
         "embedding_provider": None,

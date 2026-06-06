@@ -139,11 +139,6 @@
       "canon_status": "stable"
     },
     {
-      "path_prefix": "楔子/",
-      "canon_layer": "draft_continuity",
-      "canon_status": "current_draft"
-    },
-    {
       "path_prefix": "第一卷/正文/",
       "canon_layer": "draft_continuity",
       "canon_status": "current_draft"

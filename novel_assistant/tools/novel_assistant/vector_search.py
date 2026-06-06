@@ -6,6 +6,7 @@ from pathlib import Path
 from typing import Any
 
 import build_vector_index
+import tool_utils
 
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -19,10 +20,7 @@ def load_json(path: Path) -> Any:
 
 def ensure_index() -> dict[str, Any]:
     config = load_json(CONFIG_PATH)
-    path = ROOT / config.get("vector_index_output", DEFAULT_INDEX)
-    if path.exists():
-        return load_json(path)
-    return build_vector_index.build()
+    return build_vector_index.load_or_build(config)
 
 
 def dot(left: dict[str, float], right: dict[str, float]) -> float:
@@ -69,12 +67,28 @@ def main() -> None:
     parser.add_argument("query", help="Natural-language query.")
     parser.add_argument("--top-k", type=int, default=8)
     parser.add_argument("--json", action="store_true")
+    parser.add_argument("--output", default=None, help="Optional text report output path.")
+    parser.add_argument("--markdown", dest="output", default=None, help="Alias for --output.")
+    parser.add_argument("--json-output", default=None, help="Optional JSON report output path.")
+    parser.add_argument("--no-write", action="store_true", help="Print report output without writing files.")
+    parser.add_argument("--force-rebuild", action="store_true", help="Rebuild the local vector cache before searching.")
     args = parser.parse_args()
+    if args.force_rebuild:
+        build_vector_index.build()
     results = search(args.query, args.top_k)
+    payload = {"query": args.query, "results": results}
+    if args.json_output and not args.no_write:
+        tool_utils.write_json_if_allowed(tool_utils.resolve_output_path(args.json_output), payload)
     if args.json:
-        print(json.dumps({"query": args.query, "results": results}, ensure_ascii=False, indent=2))
+        rendered = json.dumps(payload, ensure_ascii=False, indent=2)
     else:
-        print(render_text(results))
+        rendered = render_text(results)
+    if args.output and not args.no_write:
+        output = tool_utils.resolve_output_path(args.output)
+        tool_utils.write_text_if_allowed(output, rendered)
+        print(f"vector search -> {output}")
+    else:
+        print(rendered)
 
 
 if __name__ == "__main__":

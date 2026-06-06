@@ -10,28 +10,50 @@ from pathlib import Path
 from typing import Any
 
 import build_vector_manifest
+import tool_utils
 
 
-ROOT = Path(__file__).resolve().parents[3]
-CONFIG_PATH = Path(__file__).with_name("config.json")
+ROOT = tool_utils.ROOT
+CONFIG_PATH = tool_utils.CONFIG_PATH
 DEFAULT_OUTPUT = "novel_assistant/retrieval/vector_index/local_hash_index.json"
 DEFAULT_DIMENSIONS = 384
 
 
 def load_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8-sig"))
+    return tool_utils.load_json(path)
 
 
 def write_json(path: Path, value: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8-sig")
+    tool_utils.write_json(path, value)
 
 
 def ensure_manifest(config: dict[str, Any]) -> dict[str, Any]:
-    manifest_path = ROOT / config.get("vector_manifest_output", "novel_assistant/retrieval/index/vector_manifest.json")
-    if manifest_path.exists():
-        return load_json(manifest_path)
-    return build_vector_manifest.build()
+    return build_vector_manifest.load_or_build(config)
+
+
+def index_is_fresh(index: dict[str, Any], manifest: dict[str, Any], dimensions: int = DEFAULT_DIMENSIONS) -> bool:
+    return (
+        index.get("dimensions") == dimensions
+        and tool_utils.fingerprint_matches(
+            index.get("source_manifest_fingerprint"),
+            manifest.get("source_index_fingerprint"),
+        )
+        and tool_utils.fingerprint_matches(
+            index.get("tool_fingerprint"),
+            tool_utils.tool_fingerprint(),
+        )
+    )
+
+
+def load_or_build(config: dict[str, Any] | None = None, *, dimensions: int = DEFAULT_DIMENSIONS) -> dict[str, Any]:
+    config = config or load_json(CONFIG_PATH)
+    manifest = ensure_manifest(config)
+    output = ROOT / config.get("vector_index_output", DEFAULT_OUTPUT)
+    if output.exists():
+        index = load_json(output)
+        if index_is_fresh(index, manifest, dimensions):
+            return index
+    return build(dimensions=dimensions)
 
 
 def tokenize(text: str) -> list[str]:
@@ -94,6 +116,8 @@ def build(backend: str = "local_hashing", dimensions: int = DEFAULT_DIMENSIONS) 
         "dimensions": dimensions,
         "source_manifest": config.get("vector_manifest_output", "novel_assistant/retrieval/index/vector_manifest.json"),
         "source_manifest_built_at": manifest.get("built_at"),
+        "source_manifest_fingerprint": manifest.get("source_index_fingerprint"),
+        "tool_fingerprint": tool_utils.tool_fingerprint(),
         "truth_boundary": "Derived vector cache. Rebuild from vector_manifest.json or search_index.json; do not treat as canon.",
         "entries": entries,
         "stats": {"chunks": len(entries), "non_empty_embeddings": sum(1 for entry in entries if entry["embedding"])},

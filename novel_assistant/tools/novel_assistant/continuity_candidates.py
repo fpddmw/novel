@@ -7,6 +7,10 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+import build_canon_relations
+import build_index
+import tool_utils
+
 
 ROOT = Path(__file__).resolve().parents[3]
 CONFIG_PATH = Path(__file__).with_name("config.json")
@@ -274,9 +278,9 @@ def check_relation_status_edges(candidates: list[dict[str, Any]], relations: dic
 def build_candidates(limit: int) -> dict[str, Any]:
     config = load_json(CONFIG_PATH)
     registry = load_json(ROOT / config["source_registry"])
-    index = load_json(ROOT / config["index_output"])
+    index = build_index.load_or_build(config)
     entities = load_json(ROOT / config["entity_dictionary"])
-    relations = load_json(ROOT / config.get("canon_relations_json_output", "novel_assistant/retrieval/index/canon_assertions.json"))
+    relations = build_canon_relations.load_or_build(config)
 
     candidates: list[dict[str, Any]] = []
     check_registry_paths(candidates, registry, limit)
@@ -325,22 +329,35 @@ def render_markdown(report: dict[str, Any]) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Find lightweight continuity/conflict candidates.")
-    parser.add_argument("--output", default=str(DEFAULT_REPORT), help="Markdown report path.")
+    tool_utils.add_common_report_args(
+        parser,
+        markdown_default=str(DEFAULT_REPORT),
+        json_default="novel_assistant/reports/continuity_candidates/last_continuity_candidates.json",
+    )
     parser.add_argument("--json", action="store_true", help="Print JSON to stdout instead of Markdown.")
     parser.add_argument("--limit", type=int, default=24, help="Evidence limit per candidate type.")
     args = parser.parse_args()
 
+    if args.force_rebuild:
+        import rebuild_all
+
+        rebuild_all.main()
+
     report = build_candidates(args.limit)
     if args.json:
         print(json.dumps(report, ensure_ascii=False, indent=2))
+        if not args.no_write:
+            tool_utils.write_json_if_allowed(tool_utils.resolve_output_path(args.json_output), report)
         return
 
-    output = Path(args.output)
-    if not output.is_absolute():
-        output = ROOT / output
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(render_markdown(report), encoding="utf-8-sig")
-    print(f"continuity candidates: {report['stats']['candidates']} -> {output}")
+    markdown = render_markdown(report)
+    output = tool_utils.resolve_output_path(args.output, DEFAULT_REPORT)
+    if args.no_write:
+        print(markdown)
+    else:
+        tool_utils.write_text_if_allowed(output, markdown)
+        tool_utils.write_json_if_allowed(tool_utils.resolve_output_path(args.json_output), report)
+        print(f"continuity candidates: {report['stats']['candidates']} -> {output}")
 
 
 if __name__ == "__main__":

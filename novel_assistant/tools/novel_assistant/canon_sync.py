@@ -9,8 +9,10 @@ import sys
 from pathlib import Path
 from typing import Any
 
+import tool_utils
 
-ROOT = Path(__file__).resolve().parents[3]
+
+ROOT = tool_utils.ROOT
 KB_ROOT = ROOT / "novel_assistant/knowledge_base"
 REBUILD_SCRIPT = ROOT / "novel_assistant/tools/novel_assistant/rebuild_all.py"
 
@@ -56,23 +58,20 @@ ROUTE_HINTS = {
 
 
 def load_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8-sig"))
+    return tool_utils.load_json(path)
 
 
 def write_json(path: Path, value: Any) -> None:
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8-sig")
+    tool_utils.write_json(path, value)
 
 
 def normalize_path(value: str) -> str:
-    return value.replace("\\", "/").strip("/")
+    return tool_utils.normalize_path(value)
 
 
 def resolve_kb_path(value: str) -> Path:
     path = ROOT / normalize_path(value)
-    resolved = path.resolve()
-    kb_resolved = KB_ROOT.resolve()
-    if not str(resolved).startswith(str(kb_resolved)):
-        raise ValueError(f"refusing to edit outside knowledge_base: {value}")
+    tool_utils.ensure_under(path, KB_ROOT, "canon sync target")
     if path.suffix.lower() != ".json":
         raise ValueError("canon_sync.py only edits JSON knowledge files")
     return path

@@ -9,9 +9,11 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+import tool_utils
 
-ROOT = Path(__file__).resolve().parents[3]
-CONFIG_PATH = Path(__file__).with_name("config.json")
+
+ROOT = tool_utils.ROOT
+CONFIG_PATH = tool_utils.CONFIG_PATH
 
 DEFAULT_NODES_OUTPUT = "novel_assistant/retrieval/index/story_graph_nodes.jsonl"
 DEFAULT_EDGES_OUTPUT = "novel_assistant/retrieval/index/story_graph_edges.jsonl"
@@ -23,6 +25,7 @@ NODE_TYPES = {
     "faction",
     "object",
     "practice",
+    "social_role",
     "term",
     "chapter",
     "event",
@@ -79,6 +82,7 @@ WIKI_KIND_NODE_TYPE = {
     "object": "object",
     "artifact": "object",
     "practice": "practice",
+    "social_role": "social_role",
     "custom": "practice",
     "mechanism": "term",
     "world_rule": "term",
@@ -100,6 +104,7 @@ WIKI_KIND_CANON_LAYER = {
     "object": "terminology",
     "artifact": "terminology",
     "practice": "hard_setting",
+    "social_role": "hard_setting",
     "custom": "hard_setting",
     "mechanism": "hard_setting",
     "world_rule": "hard_setting",
@@ -186,15 +191,44 @@ INT_TO_CHINESE = {
 
 
 def load_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8-sig"))
+    return tool_utils.load_json(path)
 
 
 def rel(path: Path) -> str:
-    return path.relative_to(ROOT).as_posix()
+    return tool_utils.rel(path)
 
 
 def normalize_path(value: str) -> str:
-    return value.replace("\\", "/").strip("/")
+    return tool_utils.normalize_path(value)
+
+
+def graph_source_files(config: dict[str, Any]) -> list[Path]:
+    return tool_utils.iter_config_source_files(config)
+
+
+def load_source_registry() -> dict[str, dict[str, Any]]:
+    path = ROOT / "novel_assistant/knowledge_base/sources.json"
+    if not path.exists():
+        return {}
+    data = load_json(path)
+    registry: dict[str, dict[str, Any]] = {}
+    for section in ("canonical_sources", "knowledge_cards"):
+        for item in data.get(section, []):
+            if not isinstance(item, dict):
+                continue
+            source_path = normalize_path(item.get("path", ""))
+            if not source_path:
+                continue
+            registry[source_path] = {
+                "registry_section": section,
+                "type": item.get("type"),
+                "trust": item.get("trust"),
+                "canon_layer": item.get("canon_layer"),
+                "canon_status": item.get("canon_status"),
+                "index_policy": item.get("index_policy"),
+                "record_status_policy": item.get("record_status_policy"),
+            }
+    return registry
 
 
 def stable_hash(*parts: Any) -> str:
@@ -361,11 +395,12 @@ def source_ref_chapter_numbers(source_refs: list[Any]) -> list[int]:
 
 
 class StoryGraphBuilder:
-    def __init__(self) -> None:
+    def __init__(self, source_registry: dict[str, dict[str, Any]] | None = None) -> None:
         self.nodes: dict[str, dict[str, Any]] = {}
         self.edges: dict[str, dict[str, Any]] = {}
         self.alias_lookup: dict[str, list[str]] = {}
         self.chapter_titles: dict[int, str] = {}
+        self.source_registry = source_registry or {}
 
     def _source_record(
         self,
@@ -378,9 +413,15 @@ class StoryGraphBuilder:
         confidence: float,
         source_authority: str | None = None,
     ) -> dict[str, Any]:
+        source_rel = rel(source_path)
+        source_meta = self.source_registry.get(source_rel)
+        original_status = status
+        original_layer = canon_layer
+        status = tool_utils.cap_status_by_source(status, source_meta)
+        canon_layer = tool_utils.layer_for_capped_status(canon_layer, status)
         source_authority = source_authority or infer_source_authority(canon_layer, status, node_status)
-        return {
-            "source_path": rel(source_path),
+        record = {
+            "source_path": source_rel,
             "source_field": source_field,
             "canon_layer": canon_layer,
             "canon_status": status,
@@ -388,6 +429,17 @@ class StoryGraphBuilder:
             "source_authority": source_authority,
             "confidence": confidence,
         }
+        if source_meta:
+            record["source_metadata"] = source_meta
+        if status != original_status or canon_layer != original_layer:
+            record["source_status_adjustment"] = {
+                "from_status": original_status,
+                "from_layer": original_layer,
+                "to_status": status,
+                "to_layer": canon_layer,
+                "reason": "source_metadata_caps_strong_record_status",
+            }
+        return record
 
     def _register_alias(self, alias: str, node_id: str) -> None:
         alias = clean_name(alias)
@@ -432,6 +484,8 @@ class StoryGraphBuilder:
             confidence=confidence,
             source_authority=source_authority,
         )
+        canon_layer = source["canon_layer"]
+        status = source["canon_status"]
         source_authority = source["source_authority"]
 
         if node_id in self.nodes:
@@ -445,13 +499,28 @@ class StoryGraphBuilder:
                 node["canon_layer"] = canon_layer
                 node["canon_status"] = status
                 node["source_authority"] = source_authority
+                node["best_source_authority"] = better_authority(
+                    node.get("best_source_authority", node.get("source_authority")),
+                    source_authority,
+                )
                 node["source_path"] = rel(source_path)
                 node["source_field"] = source_field
                 node["source_excerpt"] = safe_excerpt(source_excerpt) if source_excerpt else node.get("source_excerpt", "")
                 node["derived_from"] = derived_from
                 node["updated_at"] = file_updated_at(source_path)
+                if "source_metadata" in source:
+                    node["source_metadata"] = source["source_metadata"]
+                else:
+                    node.pop("source_metadata", None)
+                if "source_status_adjustment" in source:
+                    node["source_status_adjustment"] = source["source_status_adjustment"]
+                else:
+                    node.pop("source_status_adjustment", None)
             else:
-                node["source_authority"] = better_authority(node.get("source_authority"), source_authority)
+                node["best_source_authority"] = better_authority(
+                    node.get("best_source_authority", node.get("source_authority")),
+                    source_authority,
+                )
             node["aliases"] = sorted(set(node.get("aliases", []) + aliases))
             node["tags"] = sorted(set(node.get("tags", []) + tags))
             node.setdefault("sources", [])
@@ -477,6 +546,7 @@ class StoryGraphBuilder:
                 "canon_layer": canon_layer,
                 "canon_status": status,
                 "source_authority": source_authority,
+                "best_source_authority": source_authority,
                 "node_status": node_status,
                 "confidence": confidence,
                 "source_path": rel(source_path),
@@ -486,6 +556,10 @@ class StoryGraphBuilder:
                 "updated_at": file_updated_at(source_path),
                 "sources": [source],
             }
+            if "source_metadata" in source:
+                node["source_metadata"] = source["source_metadata"]
+            if "source_status_adjustment" in source:
+                node["source_status_adjustment"] = source["source_status_adjustment"]
             if needs_confirmation is not None:
                 node["needs_confirmation"] = needs_confirmation
             elif node_status == "derived":
@@ -544,7 +618,10 @@ class StoryGraphBuilder:
                 self.add_aliases(matches[0], aliases or [], tags)
             if source_authority:
                 node = self.nodes[matches[0]]
-                node["source_authority"] = better_authority(node.get("source_authority"), source_authority)
+                node["best_source_authority"] = better_authority(
+                    node.get("best_source_authority", node.get("source_authority")),
+                    source_authority,
+                )
                 source = self._source_record(
                     source_path=source_path,
                     source_field=source_field,
@@ -643,8 +720,19 @@ class StoryGraphBuilder:
             if subject.get("node_status") == "confirmed" and obj.get("node_status") == "confirmed"
             else "derived"
         )
-        source_authority = source_authority or infer_source_authority(canon_layer, status, edge_status)
-        source_rel = rel(source_path)
+        source = self._source_record(
+            source_path=source_path,
+            source_field=source_field,
+            canon_layer=canon_layer,
+            status=status,
+            node_status=edge_status,
+            confidence=confidence,
+            source_authority=source_authority,
+        )
+        canon_layer = source["canon_layer"]
+        status = source["canon_status"]
+        source_authority = source["source_authority"]
+        source_rel = source["source_path"]
         edge_id = "edge_" + stable_hash(subject_id, predicate, object_id, source_rel, source_field, safe_excerpt(source_excerpt))
         if edge_id in self.edges:
             return self.edges[edge_id]
@@ -670,6 +758,10 @@ class StoryGraphBuilder:
             "derived_from": derived_from,
             "updated_at": file_updated_at(source_path),
         }
+        if "source_metadata" in source:
+            edge["source_metadata"] = source["source_metadata"]
+        if "source_status_adjustment" in source:
+            edge["source_status_adjustment"] = source["source_status_adjustment"]
         self.edges[edge_id] = edge
         return edge
 
@@ -1727,6 +1819,72 @@ OBJECT_NOISE_MARKERS = ("会", "把", "被", "让", "问", "说", "看", "知道
 QUANTITY_OBJECT_PATTERN = re.compile(r"^[一二两三四五六七八九十几\d]+[只封个件瓶袋箱盒匣]$")
 
 
+OWNER_CONTEXT_SEPARATORS = (
+    "\u77e5\u9053",  # 知道
+    "\u542c\u8bf4",  # 听说
+    "\u770b\u89c1",  # 看见
+    "\u770b\u5230",  # 看到
+    "\u8bb0\u5f97",  # 记得
+    "\u60f3\u8d77",  # 想起
+)
+
+OBJECT_ACTION_MARKERS = (
+    "\u62ce\u7740",  # 拎着
+    "\u62ff\u7740",  # 拿着
+    "\u63d0\u7740",  # 提着
+    "\u6367\u7740",  # 捧着
+    "\u63e1\u7740",  # 握着
+    "\u62b1\u7740",  # 抱着
+    "\u653e\u8fdb",  # 放进
+    "\u585e\u8fdb",  # 塞进
+    "\u6536\u8fdb",  # 收进
+    "\u53d6\u51fa",  # 取出
+    "\u638f\u51fa",  # 掏出
+    "\u9012\u7ed9",  # 递给
+    "\u4ea4\u7ed9",  # 交给
+    "\u63a5\u8fc7",  # 接过
+    "\u642c\u5230",  # 搬到
+    "\u642c\u8fdb",  # 搬进
+    "\u653e\u5728",  # 放在
+    "\u6253\u5f00",  # 打开
+    "\u5408\u4e0a",  # 合上
+    "\u4ece",  # 从
+    "\u628a",  # 把
+    "\u5c06",  # 将
+)
+
+OBJECT_QUANTITY_PREFIXES = (
+    "\u4e00\u53ea",  # 一只
+    "\u4e00\u5c01",  # 一封
+    "\u4e00\u4e2a",  # 一个
+    "\u4e00\u4ef6",  # 一件
+    "\u4e00\u53e0",  # 一叠
+    "\u51e0\u53ea",  # 几只
+    "\u51e0\u5c01",  # 几封
+    "\u51e0\u4ef6",  # 几件
+    "\u4e24\u53ea",  # 两只
+    "\u4e24\u5c01",  # 两封
+    "\u4e24\u4ef6",  # 两件
+    "\u516d\u53ea",  # 六只
+    "\u516d\u74f6",  # 六瓶
+)
+
+LOW_SIGNAL_OBJECT_LABELS = {
+    "\u8863\u888b",  # 衣袋
+    "\u53e3\u888b",  # 口袋
+    "\u8896\u53e3",  # 袖口
+    "\u638c\u5fc3",  # 掌心
+    "\u624b\u91cc",  # 手里
+}
+
+OBJECT_METAPHOR_MARKERS = (
+    "\u770b\u4e0a\u53bb\u50cf",  # 看上去像
+    "\u597d\u50cf",  # 好像
+    "\u4eff\u4f5b",  # 仿佛
+    "\u50cf",  # 像
+)
+
+
 def load_manuscript_status_registry(config: dict[str, Any]) -> dict[str, Any]:
     path = ROOT / config.get("manuscript_status_registry", MANUSCRIPT_STATUS_REGISTRY)
     if not path.exists():
@@ -1797,6 +1955,10 @@ def owner_label_is_valid(owner_label: str) -> bool:
 
 def normalize_owner_label(owner_label: str) -> str:
     owner_label = clean_name(owner_label)
+    for separator in OWNER_CONTEXT_SEPARATORS:
+        if separator in owner_label:
+            owner_label = owner_label.rsplit(separator, 1)[-1]
+            break
     for separator in ("是", "替", "对着", "对", "给", "把", "被", "向", "从", "在", "问", "说", "看", "帮"):
         if separator in owner_label:
             owner_label = owner_label.rsplit(separator, 1)[-1]
@@ -1839,6 +2001,10 @@ def object_label_is_valid(object_label: str) -> bool:
     object_label = clean_name(object_label)
     if len(object_label) < 2 or len(object_label) > 10:
         return False
+    if object_label in LOW_SIGNAL_OBJECT_LABELS:
+        return False
+    if any(marker in object_label for marker in OBJECT_ACTION_MARKERS):
+        return False
     if any(marker in object_label for marker in OBJECT_NOISE_MARKERS):
         return False
     if QUANTITY_OBJECT_PATTERN.match(object_label):
@@ -1846,8 +2012,20 @@ def object_label_is_valid(object_label: str) -> bool:
     return True
 
 
+def strip_object_quantity_prefix(object_label: str) -> str:
+    for prefix in OBJECT_QUANTITY_PREFIXES:
+        if object_label.startswith(prefix) and len(object_label) > len(prefix) + 1:
+            return object_label[len(prefix) :]
+    return object_label
+
+
 def normalize_object_label(object_label: str) -> str:
     object_label = clean_name(object_label)
+    for marker in OBJECT_ACTION_MARKERS:
+        if marker in object_label:
+            object_label = object_label.rsplit(marker, 1)[-1]
+            break
+    object_label = strip_object_quantity_prefix(object_label)
     for marker in ("把", "将"):
         if marker in object_label:
             object_label = object_label.rsplit(marker, 1)[-1]
@@ -1871,7 +2049,19 @@ def normalize_object_label(object_label: str) -> str:
         if object_label.startswith(prefix) and len(object_label) > len(prefix) + 1:
             object_label = object_label[len(prefix) :]
             break
+    object_label = strip_object_quantity_prefix(object_label)
     return clean_name(object_label)
+
+
+def object_match_is_informative(line: str, start: int, end: int, object_label: str) -> bool:
+    object_label = clean_name(object_label)
+    if not object_label or object_label in LOW_SIGNAL_OBJECT_LABELS:
+        return False
+    before = clean_name(line[max(0, start - 16) : start])
+    raw_span = clean_name(line[start:end])
+    if any(before.endswith(marker) or raw_span.startswith(marker) for marker in OBJECT_METAPHOR_MARKERS):
+        return False
+    return True
 
 
 def line_locations(
@@ -2308,6 +2498,8 @@ def add_manuscript_logistics_candidates(
         object_name = normalize_object_label(match.group("object"))
         if not object_label_is_valid(object_name):
             continue
+        if not object_match_is_informative(line, match.start("object"), match.end("object"), object_name):
+            continue
         object_publicly_visible = visible_to_public and marker_near_position(
             line,
             match.start("object"),
@@ -2511,7 +2703,8 @@ def build_manuscript_candidates(
 
 def build() -> dict[str, Any]:
     config = load_json(CONFIG_PATH)
-    builder = StoryGraphBuilder()
+    source_paths = graph_source_files(config)
+    builder = StoryGraphBuilder(source_registry=load_source_registry())
 
     build_entities(builder)
     build_character_cards(builder)
@@ -2593,6 +2786,13 @@ def build() -> dict[str, Any]:
         + ("\n" if candidate_records else ""),
         encoding="utf-8-sig",
     )
+    source_fingerprint = tool_utils.source_fingerprint(source_paths)
+    tool_utils.write_cache_meta(
+        nodes_output,
+        source_paths=source_paths,
+        tool_paths=tool_utils.iter_tool_files(),
+        extra={"secondary_outputs": [rel(edges_output), rel(candidates_output)]},
+    )
 
     stats = {
         "nodes": len(nodes),
@@ -2622,6 +2822,8 @@ def build() -> dict[str, Any]:
         "built_at": datetime.now().isoformat(timespec="seconds"),
         "root": str(ROOT),
         "truth_boundary": "Derived story graph cache. Rebuild from Markdown/JSON/YAML source files; do not edit by hand. Working-draft manuscript extractions are isolated in the candidate cache.",
+        "source_fingerprint": source_fingerprint,
+        "tool_fingerprint": tool_utils.tool_fingerprint(),
         "nodes_output": rel(nodes_output),
         "edges_output": rel(edges_output),
         "manuscript_candidates_output": rel(candidates_output),
@@ -2631,6 +2833,30 @@ def build() -> dict[str, Any]:
         "manuscript_candidate_edges": candidate_edges,
         "stats": stats,
     }
+
+
+def load_or_build(config: dict[str, Any] | None = None) -> dict[str, Any]:
+    config = config or load_json(CONFIG_PATH)
+    nodes_output = ROOT / config.get("story_graph_nodes_output", DEFAULT_NODES_OUTPUT)
+    edges_output = ROOT / config.get("story_graph_edges_output", DEFAULT_EDGES_OUTPUT)
+    candidates_output = ROOT / config.get("manuscript_relation_candidates_output", DEFAULT_CANDIDATES_OUTPUT)
+    if (
+        nodes_output.exists()
+        and edges_output.exists()
+        and candidates_output.exists()
+        and tool_utils.cache_meta_is_fresh(nodes_output, graph_source_files(config), tool_paths=tool_utils.iter_tool_files())
+    ):
+        meta = tool_utils.read_cache_meta(nodes_output) or {}
+        return {
+            "schema_version": "0.1",
+            "built_at": meta.get("built_at", "unknown"),
+            "source_fingerprint": meta.get("source_fingerprint"),
+            "tool_fingerprint": meta.get("tool_fingerprint"),
+            "nodes_output": rel(nodes_output),
+            "edges_output": rel(edges_output),
+            "manuscript_candidates_output": rel(candidates_output),
+        }
+    return build()
 
 
 def main() -> None:

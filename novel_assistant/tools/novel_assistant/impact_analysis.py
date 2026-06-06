@@ -6,6 +6,7 @@ from pathlib import Path
 from typing import Any
 
 import context_pack
+import tool_utils
 
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -108,17 +109,33 @@ def main() -> None:
     parser.add_argument("change", help="Proposed change or concern")
     parser.add_argument("--top-k", type=int, default=24, help="Number of evidence chunks to inspect")
     parser.add_argument("--output", default=str(OUTPUT), help="Output markdown path")
+    parser.add_argument("--markdown", dest="output", default=str(OUTPUT), help="Alias for --output.")
+    parser.add_argument("--json-output", default=None, help="Optional JSON metadata output path.")
+    parser.add_argument("--no-write", action="store_true", help="Print the Markdown report instead of writing output files.")
+    parser.add_argument("--force-rebuild", action="store_true", help="Rebuild derived caches before analysis.")
     args = parser.parse_args()
+    if args.force_rebuild:
+        import rebuild_all
+
+        rebuild_all.main()
     config = context_pack.load_json(context_pack.CONFIG_PATH)
     index = context_pack.ensure_index(config)
     chunks, hits, keywords = context_pack.top_chunks(index, args.change, "sync", args.top_k)
     markdown = render(args.change, chunks, hits, keywords)
-    output = Path(args.output)
-    if not output.is_absolute():
-        output = ROOT / output
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(markdown, encoding="utf-8-sig")
-    print(f"impact analysis -> {output}")
+    output = tool_utils.resolve_output_path(args.output, OUTPUT)
+    metadata = {
+        "schema_version": "0.1",
+        "change": args.change,
+        "markdown_output": tool_utils.display_path(output),
+        "chunks": len(chunks),
+        "keywords": keywords,
+    }
+    if args.no_write:
+        print(markdown)
+    else:
+        tool_utils.write_text_if_allowed(output, markdown)
+        tool_utils.write_json_if_allowed(tool_utils.resolve_output_path(args.json_output), metadata)
+        print(f"impact analysis -> {output}")
 
 
 if __name__ == "__main__":

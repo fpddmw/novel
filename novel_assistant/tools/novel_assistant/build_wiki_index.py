@@ -8,9 +8,11 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+import tool_utils
 
-ROOT = Path(__file__).resolve().parents[3]
-CONFIG_PATH = Path(__file__).with_name("config.json")
+
+ROOT = tool_utils.ROOT
+CONFIG_PATH = tool_utils.CONFIG_PATH
 DEFAULT_WIKI_ROOT = "novel_assistant/knowledge_base/wiki"
 DEFAULT_PAGES_OUTPUT = "novel_assistant/retrieval/index/wiki_pages.jsonl"
 DEFAULT_LINKS_OUTPUT = "novel_assistant/retrieval/index/wiki_links.jsonl"
@@ -19,15 +21,15 @@ WIKI_LINK_PATTERN = re.compile(r"\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]"
 
 
 def load_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8-sig"))
+    return tool_utils.load_json(path)
 
 
 def normalize_path(value: str) -> str:
-    return value.replace("\\", "/").strip("/")
+    return tool_utils.normalize_path(value)
 
 
 def rel(path: Path) -> str:
-    return path.relative_to(ROOT).as_posix()
+    return tool_utils.rel(path)
 
 
 def stable_hash(*parts: Any) -> str:
@@ -275,13 +277,22 @@ def output_paths(config: dict[str, Any]) -> tuple[Path, Path]:
 def load_or_build(config: dict[str, Any] | None = None) -> dict[str, Any]:
     config = config or load_json(CONFIG_PATH)
     pages_output, links_output = output_paths(config)
-    if pages_output.exists() and links_output.exists():
+    source_paths = iter_wiki_files(config)
+    if pages_output.exists() and links_output.exists() and tool_utils.cache_meta_is_fresh(
+        pages_output,
+        source_paths,
+        tool_paths=tool_utils.iter_tool_files(),
+    ):
         pages = jsonl_read(pages_output)
         links = jsonl_read(links_output)
+        meta = tool_utils.read_cache_meta(pages_output) or {}
         return {
             "schema_version": "0.1",
+            "built_at": meta.get("built_at", "unknown"),
             "pages_output": rel(pages_output),
             "links_output": rel(links_output),
+            "source_fingerprint": meta.get("source_fingerprint"),
+            "tool_fingerprint": meta.get("tool_fingerprint"),
             "pages": pages,
             "links": links,
             "stats": {"pages": len(pages), "links": len(links), "broken_links": len([link for link in links if not link.get("target_exists")])},
@@ -292,9 +303,10 @@ def load_or_build(config: dict[str, Any] | None = None) -> dict[str, Any]:
 def build(config: dict[str, Any] | None = None) -> dict[str, Any]:
     config = config or load_json(CONFIG_PATH)
     wiki_root = ROOT / normalize_path(config.get("wiki_root", DEFAULT_WIKI_ROOT))
+    source_paths = iter_wiki_files(config)
     pages: list[dict[str, Any]] = []
     errors: list[str] = []
-    for path in iter_wiki_files(config):
+    for path in source_paths:
         page, page_errors = page_from_file(path, wiki_root)
         errors.extend(page_errors)
         if page:
@@ -304,6 +316,13 @@ def build(config: dict[str, Any] | None = None) -> dict[str, Any]:
     pages_output, links_output = output_paths(config)
     jsonl_write(pages_output, pages)
     jsonl_write(links_output, links)
+    source_fingerprint = tool_utils.source_fingerprint(source_paths)
+    tool_utils.write_cache_meta(
+        pages_output,
+        source_paths=source_paths,
+        tool_paths=tool_utils.iter_tool_files(),
+        extra={"secondary_outputs": [rel(links_output)]},
+    )
     return {
         "schema_version": "0.1",
         "built_at": datetime.now().isoformat(timespec="seconds"),
@@ -312,6 +331,8 @@ def build(config: dict[str, Any] | None = None) -> dict[str, Any]:
         "truth_boundary": "Wiki Markdown pages are human-readable source material. These JSONL files are rebuildable caches and must not be edited by hand.",
         "pages_output": rel(pages_output),
         "links_output": rel(links_output),
+        "source_fingerprint": source_fingerprint,
+        "tool_fingerprint": tool_utils.tool_fingerprint(),
         "pages": pages,
         "links": links,
         "errors": errors,

@@ -1,72 +1,95 @@
-{
-  "schema_version": "0.2",
-  "canon_layer": "draft_continuity",
-  "canon_status": "current_draft",
-  "status_note": "Each timeline record carries its own status. Written events are current-draft continuity; outline and planned events remain planning evidence.",
-  "volume": "第一卷",
-  "timeline": [
-    {
-      "order": 0,
-      "label": "前史",
-      "event": "第五次远征后，阿纳斯塔西奥斯通过短期教会渠道遮蔽莱恩身份并尽快切断常规教会关系；约五年前，阿纳斯塔西奥斯将十二岁左右的莱恩转移给施泰因布鲁克的维克多。",
-      "status": "背景正本",
-      "source_refs": ["楔子/教会短期转手与转移.md", "设定相关/楔子情节与设定拆解.md"]
-    },
-    {
-      "order": 1,
-      "label": "第一章",
-      "event": "莱恩在石桥镇的医生学徒日常被建立：实验室、维克多诊所、铁匠铺、讲经、镇民闲谈。",
-      "status": "正文已写",
-      "source_refs": ["第一卷/正文/01_石桥镇.md"]
-    },
-    {
-      "order": 2,
-      "label": "第一章钩子",
-      "event": "邮差日托比送来异常沉重的封包和深蓝火漆信，火漆边缘有不归线斜痕；封包经普通邮路抵达本身提示旧保护链断裂。",
-      "status": "正文已写",
-      "source_refs": ["第一卷/正文/01_石桥镇.md", "第一卷/大纲.md"]
-    },
-    {
-      "order": 3,
-      "label": "第二章",
-      "event": "绝笔信说明药剂可能永远断供、稳定边界失效后会造成大范围灾难；维克多制定南辕北辙方案，让莱恩以采购任务为掩护向东去施塔恩海姆。",
-      "status": "细纲草稿",
-      "source_refs": ["第一卷/正文/02_科尔维诺.md", "第一卷/大纲.md"]
-    },
-    {
-      "order": 4,
-      "label": "第三章",
-      "event": "莱恩完成采购身份落地，在施塔恩海姆接触科尔维诺商队；被便装教会人员盘问时，艾琳娜出面解围，并要求他治疗安德烈。",
-      "status": "细纲草稿",
-      "source_refs": ["第一卷/正文/03_施塔恩海姆.md", "第一卷/大纲.md"]
-    },
-    {
-      "order": 5,
-      "label": "第四章",
-      "event": "涤罪庭进入石桥镇盘查；维克多用真实采购链应对，但审判官指出采购也可能是脱身计划，莱恩不能回头。",
-      "status": "正文已写",
-      "source_refs": ["第一卷/正文/04_石桥镇间章.md"]
-    },
-    {
-      "order": 6,
-      "label": "第五章",
-      "event": "莱恩作为临时随队医师进入商队生态，处理小问题，艾琳娜和斯特凡继续评估他；章末出现异常路障。",
-      "status": "规划",
-      "source_refs": ["第一卷/后续章节规划.md", "第一卷/大纲.md"]
-    },
-    {
-      "order": 7,
-      "label": "第六章",
-      "event": "埃蒙德假强盗计划被职业武装者利用，西尔维娅入场，莱恩识别两套行为逻辑。",
-      "status": "规划",
-      "source_refs": ["第一卷/后续章节规划.md", "第一卷/大纲.md"]
-    },
-    {
-      "order": 8,
-      "label": "第七至十一章",
-      "event": "醇谷婚礼线：经济清算、继承权质询、涤罪庭、混沌熊、铁穆耳和北墙危机汇合，莱恩最终选择记录灰烬中的人名与命运。",
-      "status": "规划",
-      "source_refs": ["第一卷/后续章节规划.md", "第一卷/大纲.md"]
-    }
-  ]
+﻿{
+    "schema_version":  "0.2",
+    "canon_layer":  "draft_continuity",
+    "canon_status":  "current_draft",
+    "status_note":  "Each timeline record carries its own status. Written events are current-draft continuity; outline and planned events remain planning evidence.",
+    "volume":  "第一卷",
+    "timeline":  [
+                     {
+                         "order":  0,
+                         "label":  "前史",
+                         "event":  "第五次远征后，阿纳斯塔西奥斯通过短期教会渠道遮蔽莱恩身份并尽快切断常规教会关系；约五年前，阿纳斯塔西奥斯将十二岁左右的莱恩转移给施泰因布鲁克的维克多。",
+                         "status":  "背景正本",
+                         "source_refs":  [
+                                             "novel_assistant/knowledge_base/characters/ryan.json",
+                                             "novel_assistant/knowledge_base/characters/victor.json",
+                                             "novel_assistant/knowledge_base/factions/factions.json"
+                                         ]
+                     },
+                     {
+                         "order":  1,
+                         "label":  "第一章",
+                         "event":  "莱恩在石桥镇的医生学徒日常被建立：实验室、维克多诊所、铁匠铺、讲经、镇民闲谈。",
+                         "status":  "正文已写",
+                         "source_refs":  [
+                                             "第一卷/正文/01_石桥镇.md"
+                                         ]
+                     },
+                     {
+                         "order":  2,
+                         "label":  "第一章钩子",
+                         "event":  "邮差日托比送来异常沉重的封包和深蓝火漆信，火漆边缘有不归线斜痕；封包经普通邮路抵达本身提示旧保护链断裂。",
+                         "status":  "正文已写",
+                         "source_refs":  [
+                                             "第一卷/正文/01_石桥镇.md"
+                                         ]
+                     },
+                     {
+                         "order":  3,
+                         "label":  "第二章",
+                         "event":  "绝笔信说明药剂可能永远断供、稳定边界失效后会造成大范围灾难；维克多制定南辕北辙方案，让莱恩以采购任务为掩护向东去施塔恩海姆。",
+                         "status":  "细纲草稿",
+                         "source_refs":  [
+                                             "第一卷/正文/02_科尔维诺.md",
+                                             "第一卷/大纲.md"
+                                         ]
+                     },
+                     {
+                         "order":  4,
+                         "label":  "第三章",
+                         "event":  "莱恩完成采购身份落地，在施塔恩海姆接触科尔维诺商队；被便装教会人员盘问时，艾琳娜出面解围，并要求他治疗安德烈。",
+                         "status":  "细纲草稿",
+                         "source_refs":  [
+                                             "第一卷/正文/03_施塔恩海姆.md",
+                                             "第一卷/后续章节规划.md"
+                                         ]
+                     },
+                     {
+                         "order":  5,
+                         "label":  "第四章",
+                         "event":  "涤罪庭进入石桥镇盘查；维克多用真实采购链应对，但审判官指出采购也可能是脱身计划，莱恩不能回头。",
+                         "status":  "正文已写",
+                         "source_refs":  [
+                                             "第一卷/正文/04_石桥镇间章.md"
+                                         ]
+                     },
+                     {
+                         "order":  6,
+                         "label":  "第五章",
+                         "event":  "莱恩作为临时随队医师进入商队生态，处理小问题，艾琳娜和斯特凡继续评估他；章末出现异常路障。",
+                         "status":  "规划",
+                         "source_refs":  [
+                                             "第一卷/后续章节规划.md"
+                                         ]
+                     },
+                     {
+                         "order":  7,
+                         "label":  "第六章",
+                         "event":  "埃蒙德安排的路边强盗戏被职业武装者利用，西尔维娅入场，莱恩识别两套行为逻辑。",
+                         "status":  "规划",
+                         "source_refs":  [
+                                             "第一卷/后续章节规划.md"
+                                         ]
+                     },
+                     {
+                         "order":  8,
+                         "label":  "第七至十一章",
+                         "event":  "醇谷婚礼线：经济清算、继承权质询、涤罪庭、混沌熊、铁穆耳和北墙危机汇合，莱恩最终选择记录灰烬中的人名与命运。",
+                         "status":  "规划",
+                         "source_refs":  [
+                                             "第一卷/大纲.md",
+                                             "第一卷/后续章节规划.md"
+                                         ]
+                     }
+                 ]
 }

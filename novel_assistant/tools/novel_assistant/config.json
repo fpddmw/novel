@@ -1,8 +1,7 @@
-﻿{
+{
   "schema_version": "0.1",
   "source_roots": [
     "创作指令.md",
-    "楔子",
     "第一卷",
     "设定相关",
     "novel_assistant/knowledge_base"
@@ -72,4 +71,3 @@
   "chunk_chars": 1200,
   "top_k": 14
 }
-

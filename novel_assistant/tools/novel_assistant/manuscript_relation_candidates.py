@@ -7,14 +7,15 @@ from pathlib import Path
 from typing import Any
 
 import build_story_graph
+import tool_utils
 
 
-ROOT = Path(__file__).resolve().parents[3]
-CONFIG_PATH = Path(__file__).with_name("config.json")
+ROOT = tool_utils.ROOT
+CONFIG_PATH = tool_utils.CONFIG_PATH
 
 
 def load_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8-sig"))
+    return tool_utils.load_json(path)
 
 
 def load_jsonl(path: Path) -> list[dict[str, Any]]:
@@ -28,7 +29,7 @@ def load_jsonl(path: Path) -> list[dict[str, Any]]:
 
 
 def normalize_path(value: str) -> str:
-    return value.replace("\\", "/").strip("/")
+    return tool_utils.normalize_path(value)
 
 
 def candidate_path(config: dict[str, Any]) -> Path:
@@ -39,8 +40,7 @@ def candidate_path(config: dict[str, Any]) -> Path:
 
 def ensure_candidates(config: dict[str, Any]) -> list[dict[str, Any]]:
     path = candidate_path(config)
-    if not path.exists():
-        build_story_graph.build()
+    build_story_graph.load_or_build(config)
     return load_jsonl(path)
 
 
@@ -156,18 +156,45 @@ def render_results(query: str, hits: list[dict[str, Any]]) -> str:
     return "\n".join(lines) + "\n"
 
 
+def resolve_output(path_value: str) -> Path:
+    path = Path(path_value)
+    return path if path.is_absolute() else ROOT / path
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Search working-draft manuscript relation candidates.")
     parser.add_argument("query", help="自然语言查询")
     parser.add_argument("--limit", type=int, default=20)
     parser.add_argument("--include-mentions", action="store_true", help="Include plain source_mentions edges.")
     parser.add_argument("--json", action="store_true")
+    parser.add_argument("--output", default=None, help="Optional report output path.")
+    parser.add_argument("--markdown", dest="output", default=None, help="Alias for --output.")
+    parser.add_argument("--json-output", default=None, help="Optional JSON report output path.")
+    parser.add_argument("--no-write", action="store_true", help="Print report output without writing files.")
+    parser.add_argument("--force-rebuild", action="store_true", help="Rebuild derived caches before searching.")
     args = parser.parse_args()
+    if args.force_rebuild:
+        build_story_graph.build()
     hits = search_candidates(args.query, limit=args.limit, include_mentions=args.include_mentions)
+    payload = {"query": args.query, "hits": hits}
     if args.json:
-        print(json.dumps({"query": args.query, "hits": hits}, ensure_ascii=False, indent=2))
+        rendered = json.dumps(payload, ensure_ascii=False, indent=2)
     else:
-        print(render_results(args.query, hits))
+        rendered = render_results(args.query, hits)
+    if args.json_output and not args.no_write:
+        json_output = resolve_output(args.json_output)
+        json_output.parent.mkdir(parents=True, exist_ok=True)
+        json_output.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8-sig")
+    if args.output:
+        if args.no_write:
+            print(rendered)
+        else:
+            output = resolve_output(args.output)
+            output.parent.mkdir(parents=True, exist_ok=True)
+            output.write_text(rendered, encoding="utf-8-sig")
+            print(f"manuscript relation candidates -> {output}")
+    else:
+        print(rendered)
 
 
 if __name__ == "__main__":

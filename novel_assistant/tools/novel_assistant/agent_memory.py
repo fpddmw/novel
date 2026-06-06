@@ -10,18 +10,20 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+import tool_utils
 
-ROOT = Path(__file__).resolve().parents[3]
+
+ROOT = tool_utils.ROOT
 CONFIG_PATH = Path(__file__).with_name("config.json")
 REBUILD_SCRIPT = ROOT / "novel_assistant/tools/novel_assistant/rebuild_all.py"
 
 
 def load_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8-sig"))
+    return tool_utils.load_json(path)
 
 
 def normalize_path(value: str) -> str:
-    return value.replace("\\", "/").strip("/")
+    return tool_utils.normalize_path(value)
 
 
 def slugify(value: str) -> str:
@@ -38,9 +40,7 @@ def markdown_escape(value: str) -> str:
 def memory_root(config: dict[str, Any]) -> Path:
     root = ROOT / normalize_path(config.get("agent_memory_root", "novel_assistant/knowledge_base/wiki/meta"))
     kb = (ROOT / "novel_assistant/knowledge_base").resolve()
-    resolved = root.resolve()
-    if not str(resolved).startswith(str(kb)):
-        raise ValueError("agent memory must stay inside novel_assistant/knowledge_base")
+    tool_utils.ensure_under(root, kb, "agent memory root")
     return root
 
 

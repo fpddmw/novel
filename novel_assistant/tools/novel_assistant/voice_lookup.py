@@ -6,6 +6,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+import tool_utils
 
 ROOT = Path(__file__).resolve().parents[3]
 VOICE_LIBRARY = ROOT / "novel_assistant/knowledge_base/voice_library/characters.json"
@@ -64,16 +65,25 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Look up character voice profiles.")
     parser.add_argument("character", nargs="?", help="Character name or id")
     parser.add_argument("--output", default=None, help="Output markdown path")
+    parser.add_argument("--markdown", dest="output", default=None, help="Alias for --output.")
+    parser.add_argument("--json-output", default=None, help="Optional JSON output path.")
+    parser.add_argument("--json", action="store_true", help="Print JSON to stdout.")
+    parser.add_argument("--no-write", action="store_true", help="Print the Markdown report instead of writing output files.")
+    parser.add_argument("--force-rebuild", action="store_true", help="Accepted for report-interface consistency; this lookup does not use derived caches.")
     args = parser.parse_args()
     data = load_json(VOICE_LIBRARY)
     selected = [char for char in data.get("characters", []) if matches(char, args.character)]
     markdown = render(selected, args.character)
-    output = Path(args.output) if args.output else OUTPUT
-    if not output.is_absolute():
-        output = ROOT / output
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(markdown, encoding="utf-8-sig")
-    print(f"voice profile -> {output}")
+    payload = {"query": args.character, "characters": selected}
+    output = tool_utils.resolve_output_path(args.output, OUTPUT)
+    if args.json:
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
+    elif args.no_write:
+        print(markdown)
+    else:
+        tool_utils.write_text_if_allowed(output, markdown)
+        tool_utils.write_json_if_allowed(tool_utils.resolve_output_path(args.json_output), payload)
+        print(f"voice profile -> {output}")
 
 
 if __name__ == "__main__":

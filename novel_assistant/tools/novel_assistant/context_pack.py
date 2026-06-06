@@ -7,6 +7,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+import tool_utils
 
 ROOT = Path(__file__).resolve().parents[3]
 CONFIG_PATH = Path(__file__).with_name("config.json")
@@ -22,11 +23,11 @@ MODE_LABELS = {
 }
 
 MODE_TAG_BOOSTS = {
-    "scene": ["人物", "时间线", "章节规划", "伏笔", "正文", "knowledge_boundaries", "timeline_positions", "info_debts", "stable", "current_draft"],
-    "dialogue": ["人物", "文风样本", "伏笔", "正文", "style_rule", "voice_library", "knowledge_boundaries", "info_debts", "character_baseline", "relationship_baseline"],
-    "brainstorm": ["人物", "势力", "伏笔", "info_debts", "knowledge_boundaries", "timeline_positions", "stable", "current_draft", "character_baseline", "relationship_baseline", "faction_definition"],
-    "continuity": ["时间线", "章节规划", "伏笔", "editorial_rule", "volume_outline", "knowledge_boundaries", "timeline_positions", "info_debts", "draft_continuity", "knowledge_boundary", "current_draft"],
-    "historical": ["知识库", "术语", "world_reference", "mechanism", "reference", "stable", "glossary", "sources", "wiki"],
+    "scene": ["人物", "时间线", "章节规划", "伏笔", "正文", "knowledge_boundaries", "timeline_positions", "info_debts", "stable", "current_draft", "social_role"],
+    "dialogue": ["人物", "文风样本", "伏笔", "正文", "style_rule", "voice_library", "knowledge_boundaries", "info_debts", "character_baseline", "relationship_baseline", "social_role"],
+    "brainstorm": ["人物", "势力", "伏笔", "info_debts", "knowledge_boundaries", "timeline_positions", "stable", "current_draft", "character_baseline", "relationship_baseline", "faction_definition", "social_role"],
+    "continuity": ["时间线", "章节规划", "伏笔", "editorial_rule", "volume_outline", "knowledge_boundaries", "timeline_positions", "info_debts", "draft_continuity", "knowledge_boundary", "current_draft", "social_role"],
+    "historical": ["知识库", "术语", "world_reference", "mechanism", "reference", "stable", "glossary", "sources", "wiki", "social_role"],
     "style": ["文风样本", "style_rule", "markdown", "voice_library"],
     "sync": ["知识库", "knowledge_card", "术语", "伏笔", "时间线", "info_debts", "knowledge_boundaries", "timeline_positions", "voice_library", "stable", "current_draft", "canon_policy"]
 }
@@ -217,11 +218,8 @@ def load_json(path: Path) -> Any:
 
 
 def ensure_index(config: dict[str, Any]) -> dict[str, Any]:
-    index_path = ROOT / config["index_output"]
-    if index_path.exists():
-        return load_json(index_path)
     import build_index
-    return build_index.build()
+    return build_index.load_or_build(config)
 
 
 def ensure_wiki_index(config: dict[str, Any]) -> dict[str, Any]:
@@ -230,20 +228,13 @@ def ensure_wiki_index(config: dict[str, Any]) -> dict[str, Any]:
 
 
 def ensure_canon_relations(config: dict[str, Any]) -> dict[str, Any]:
-    output = ROOT / config.get("canon_relations_json_output", "novel_assistant/retrieval/index/canon_assertions.json")
-    if output.exists():
-        return load_json(output)
     import build_canon_relations
-    return build_canon_relations.build()
+    return build_canon_relations.load_or_build(config)
 
 
 def ensure_story_graph(config: dict[str, Any]) -> dict[str, Any]:
-    nodes_output = ROOT / config.get("story_graph_nodes_output", "novel_assistant/retrieval/index/story_graph_nodes.jsonl")
-    edges_output = ROOT / config.get("story_graph_edges_output", "novel_assistant/retrieval/index/story_graph_edges.jsonl")
-    if nodes_output.exists() and edges_output.exists():
-        return {"nodes_output": nodes_output, "edges_output": edges_output}
     import build_story_graph
-    return build_story_graph.build()
+    return build_story_graph.load_or_build(config)
 
 
 def flatten_entities(index: dict[str, Any]) -> list[dict[str, Any]]:
@@ -345,7 +336,7 @@ def classify_by_status_layer_path(status: str, layer: str, path: str, tags: set[
         return "planning_material"
     if layer in {"information_boundary"} or tags & {"info_debts", "foreshadowing", "information_boundary"}:
         return "variable_space"
-    if status == "current_draft" or layer in {"draft_continuity", "knowledge_boundary"} or tags & {"current_draft", "draft_continuity", "knowledge_boundary"} or "第一卷/正文/" in path or path.startswith("楔子/"):
+    if status == "current_draft" or layer in {"draft_continuity", "knowledge_boundary"} or tags & {"current_draft", "draft_continuity", "knowledge_boundary"} or "第一卷/正文/" in path:
         return "current_page"
     if status == "stable" or layer in {"hard_setting", "character_baseline", "relationship_baseline", "faction_definition", "terminology", "canon_governance"} or tags & {"stable", "hard_setting", "character_baseline", "relationship_baseline", "faction_definition", "terminology"}:
         return "strong_boundary"
@@ -594,7 +585,7 @@ def score_wiki_page(
     elif status in {"planned", "outline_draft"}:
         score += 8 if mode in {"brainstorm", "continuity"} else 1
 
-    if kind in {"character", "location", "mechanism", "world_reference"} and mode in {"scene", "dialogue", "continuity", "brainstorm"}:
+    if kind in {"character", "location", "mechanism", "world_reference", "social_role"} and mode in {"scene", "dialogue", "continuity", "brainstorm"}:
         score += 8
     if kind in {"author_preference", "agent_memory", "guide"} and scope == "methodology":
         score += 10 if mode in {"scene", "dialogue", "brainstorm", "continuity", "style"} else 4
@@ -1110,8 +1101,19 @@ def main() -> None:
     parser.add_argument("--top-k", type=int, default=None, help="召回片段数")
     parser.add_argument("--use-vector", action="store_true", help="Add local vector-cache supplements after relation and keyword recall.")
     parser.add_argument("--vector-k", type=int, default=4, help="Number of vector supplements to add when --use-vector is enabled.")
-    parser.add_argument("--output", default=None, help="输出 Markdown 路径")
+    tool_utils.add_common_report_args(
+        parser,
+        markdown_default=None,
+        json_default=None,
+        include_json_output=True,
+        include_force_rebuild=True,
+    )
     args = parser.parse_args()
+
+    if args.force_rebuild:
+        import rebuild_all
+
+        rebuild_all.main()
 
     config = load_json(CONFIG_PATH)
     index = ensure_index(config)
@@ -1130,15 +1132,23 @@ def main() -> None:
     graph_result = story_graph_query.query_graph(args.query, max_nodes=6, max_edges=12, hops=2)
     markdown = render_pack(args.query, args.mode, chunks, wiki_hits, canon_hits, hits, keywords, index, graph_result)
 
-    if args.output:
-        output = Path(args.output)
-        if not output.is_absolute():
-            output = ROOT / output
+    output = tool_utils.resolve_output_path(args.output, ROOT / config["context_output_dir"] / "last_context_pack.md")
+    metadata = {
+        "schema_version": "0.1",
+        "query": args.query,
+        "mode": args.mode,
+        "markdown_output": tool_utils.display_path(output),
+        "index_built_at": index.get("built_at"),
+        "chunks": len(chunks),
+        "wiki_hits": len(wiki_hits),
+        "canon_hits": len(canon_hits),
+    }
+    if args.no_write:
+        print(markdown)
     else:
-        output = ROOT / config["context_output_dir"] / "last_context_pack.md"
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(markdown, encoding="utf-8-sig")
-    print(f"context pack -> {output}")
+        tool_utils.write_text_if_allowed(output, markdown)
+        print(f"context pack -> {output}")
+    tool_utils.write_json_if_allowed(tool_utils.resolve_output_path(args.json_output), metadata, no_write=args.no_write)
 
 
 if __name__ == "__main__":

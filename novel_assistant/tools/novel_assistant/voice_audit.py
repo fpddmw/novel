@@ -17,6 +17,17 @@ DEFAULT_JSON = "novel_assistant/reports/voice_library/last_voice_audit.json"
 
 DIALOGUE_RE = re.compile(r"[\"“]([^\"”]+)[\"”]")
 
+SHORT_TURN_CHARS = 18
+EXCHANGE_LINE_GAP = 4
+CORRECTION_MARKER_RE = re.compile(
+    r"(才|又|也|还是|通常|明天|今天|刚才|知道|见过|在哪|在。|付了|付钱|行。|不|没有|别看|留点)"
+)
+DEADPAN_MARKER_RE = re.compile(r"(才|又|也|还是|通常|明天|今天|刚才|知道|见过|在哪|留点)")
+PRACTICAL_OBJECT_RE = re.compile(
+    r"(手套|钳|木盒|轴套|磨坊|药|邮车|铜板|账|猫|窗外|面包房|骡|泥|锉刀|药水|火|以太)"
+)
+MEDICAL_PROCEDURE_RE = re.compile(r"(流鼻血|头痛|发热|咳|脉|伤口|出血|呼吸|疼|痛|不明显)")
+
 RISK_PATTERNS = [
     {
         "category": "outline_language_in_dialogue",
@@ -128,6 +139,112 @@ def risk_for_dialogue(line_no: int, line: str, speech: str, speaker: str, max_di
     return findings
 
 
+def clean_speech(value: str) -> str:
+    return re.sub(r"\s+", "", value.strip())
+
+
+def dialogue_turns(text: str) -> list[dict[str, Any]]:
+    turns: list[dict[str, Any]] = []
+    for line_no, line in enumerate(text.splitlines(), start=1):
+        speaker = speaker_hint(line)
+        for speech in DIALOGUE_RE.findall(line):
+            turns.append(
+                {
+                    "line": line_no,
+                    "speaker_hint": speaker,
+                    "speech": speech.strip(),
+                    "clean": clean_speech(speech),
+                }
+            )
+    return turns
+
+
+def exchange_groups(turns: list[dict[str, Any]]) -> list[list[dict[str, Any]]]:
+    groups: list[list[dict[str, Any]]] = []
+    current: list[dict[str, Any]] = []
+    previous_line: int | None = None
+    for turn in turns:
+        line_no = int(turn["line"])
+        if previous_line is None or line_no - previous_line <= EXCHANGE_LINE_GAP:
+            current.append(turn)
+        else:
+            if current:
+                groups.append(current)
+            current = [turn]
+        previous_line = line_no
+    if current:
+        groups.append(current)
+    return groups
+
+
+def risk_for_exchanges(turns: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    findings: list[dict[str, Any]] = []
+    correction_pairs = 0
+    pair_samples: list[str] = []
+
+    for group in exchange_groups(turns):
+        short_turns = [turn for turn in group if 0 < len(turn["clean"]) <= SHORT_TURN_CHARS]
+        group_text = "\n".join(turn["speech"] for turn in group)
+        if MEDICAL_PROCEDURE_RE.search(group_text) and group_text.count("？") + group_text.count("?") >= 2:
+            continue
+        corrective_turns = [turn for turn in short_turns if CORRECTION_MARKER_RE.search(turn["clean"])]
+        deadpan_turns = [turn for turn in short_turns if DEADPAN_MARKER_RE.search(turn["clean"])]
+        practical_turns = [turn for turn in short_turns if PRACTICAL_OBJECT_RE.search(turn["clean"])]
+        has_deadpan_route = len(deadpan_turns) >= 2 or (len(deadpan_turns) >= 1 and len(practical_turns) >= 2)
+        if len(short_turns) >= 3 and len(corrective_turns) >= 2 and has_deadpan_route:
+            snippet = " / ".join(f"“{turn['speech']}”" for turn in short_turns[:6])
+            findings.append(
+                {
+                    "severity": "P1",
+                    "line": short_turns[0]["line"],
+                    "category": "homogeneous_clipped_banter",
+                    "speaker_hint": "",
+                    "message": (
+                        "Several short turns share the same clipped corrective rhythm. Inspect whether this is character voice, "
+                        "or whether the exchange has become reusable deadpan banter without changing task, risk, or relationship."
+                    ),
+                    "snippet": snippet,
+                }
+            )
+        if len(short_turns) >= 3 and len(practical_turns) >= 2 and len(deadpan_turns) >= 1:
+            snippet = " / ".join(f"“{turn['speech']}”" for turn in short_turns[:6])
+            findings.append(
+                {
+                    "severity": "P2",
+                    "line": short_turns[0]["line"],
+                    "category": "deadpan_correction_pair",
+                    "speaker_hint": "",
+                    "message": (
+                        "Practical objects are being used as punchline carriers. Check whether the objects create procedure, "
+                        "cost, or consequence, rather than only making the exchange feel clever."
+                    ),
+                    "snippet": snippet,
+                }
+            )
+
+        for first, second in zip(short_turns, short_turns[1:]):
+            if DEADPAN_MARKER_RE.search(second["clean"]):
+                correction_pairs += 1
+                if len(pair_samples) < 4:
+                    pair_samples.append(f"“{first['speech']}” / “{second['speech']}”")
+
+    if correction_pairs >= 4:
+        findings.append(
+            {
+                "severity": "P1",
+                "line": turns[0]["line"] if turns else 1,
+                "category": "homogeneous_clipped_banter",
+                "speaker_hint": "",
+                "message": (
+                    "The text contains repeated short correction pairs. This often means multiple characters are sharing "
+                    "one generated banter route instead of speaking through their own status, knowledge, and pressure."
+                ),
+                "snippet": " ; ".join(pair_samples),
+            }
+        )
+    return findings
+
+
 def risk_for_narration(line_no: int, line: str) -> list[dict[str, Any]]:
     findings: list[dict[str, Any]] = []
     for item in RISK_PATTERNS:
@@ -155,6 +272,7 @@ def audit_text(text: str, max_dialogue_chars: int) -> list[dict[str, Any]]:
                 findings.extend(risk_for_dialogue(line_no, line, speech, speaker, max_dialogue_chars))
         else:
             findings.extend(risk_for_narration(line_no, line))
+    findings.extend(risk_for_exchanges(dialogue_turns(text)))
     return findings
 
 
@@ -216,14 +334,24 @@ def render_markdown(
 def main() -> None:
     parser = argparse.ArgumentParser(description="Scan dialogue and nearby narration for surface character-voice risks.")
     parser.add_argument("target", help="Markdown/text file to audit.")
+    parser.add_argument("--text", action="store_true", help="Treat target as inline text instead of a file path.")
     parser.add_argument("--character", action="append", help="Optional character name or id for profile context.")
     parser.add_argument("--max-dialogue-chars", type=int, default=90, help="Dialogue turn length threshold.")
     parser.add_argument("--output", default=None, help="Markdown report output path.")
+    parser.add_argument("--markdown", dest="output", default=None, help="Alias for --output.")
     parser.add_argument("--json-output", default=None, help="JSON report output path.")
+    parser.add_argument("--json", dest="json_output", default=None, help="Alias for --json-output.")
+    parser.add_argument("--no-write", action="store_true", help="Print the Markdown report instead of writing output files.")
+    parser.add_argument("--force-rebuild", action="store_true", help="Accepted for report-interface consistency; this scanner does not use derived caches.")
     args = parser.parse_args()
 
-    target_path = resolve_target(args.target)
-    text = target_path.read_text(encoding="utf-8-sig")
+    if args.text:
+        target_label = "inline_text"
+        text = args.target
+    else:
+        target_path = resolve_target(args.target)
+        target_label = target_path.relative_to(ROOT).as_posix()
+        text = target_path.read_text(encoding="utf-8-sig")
     findings = audit_text(text, args.max_dialogue_chars)
     profiles: list[dict[str, Any]] = []
     for character in args.character or []:
@@ -232,7 +360,7 @@ def main() -> None:
     report = {
         "schema_version": "0.1",
         "generated_at": datetime.now().isoformat(timespec="seconds"),
-        "target": target_path.relative_to(ROOT).as_posix(),
+        "target": target_label,
         "max_dialogue_chars": args.max_dialogue_chars,
         "profiles": [{"id": item.get("id"), "name": item.get("name")} for item in profiles],
         "findings": findings,
@@ -243,18 +371,19 @@ def main() -> None:
     json_output = args.json_output or configured_default("voice_audit_json_output", DEFAULT_JSON)
     markdown_path = resolve_output(markdown_output)
     json_path = resolve_output(json_output)
-    markdown_path.write_text(
-        render_markdown(
-            target=target_path.relative_to(ROOT).as_posix(),
-            findings=findings,
-            profiles=profiles,
-            max_dialogue_chars=args.max_dialogue_chars,
-        ),
-        encoding="utf-8-sig",
+    markdown = render_markdown(
+        target=target_label,
+        findings=findings,
+        profiles=profiles,
+        max_dialogue_chars=args.max_dialogue_chars,
     )
-    json_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8-sig")
-    print(f"voice audit -> {markdown_path}")
-    print(f"voice audit json -> {json_path}")
+    if args.no_write:
+        print(markdown)
+    else:
+        markdown_path.write_text(markdown, encoding="utf-8-sig")
+        json_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8-sig")
+        print(f"voice audit -> {markdown_path}")
+        print(f"voice audit json -> {json_path}")
     print(f"findings: {len(findings)}")
 
 

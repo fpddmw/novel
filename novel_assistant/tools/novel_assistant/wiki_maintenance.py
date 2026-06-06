@@ -7,6 +7,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+import tool_utils
 
 ROOT = Path(__file__).resolve().parents[3]
 CONFIG_PATH = Path(__file__).with_name("config.json")
@@ -62,10 +63,9 @@ def entity_records(config: dict[str, Any]) -> list[dict[str, Any]]:
 
 def graph_nodes(config: dict[str, Any]) -> list[dict[str, Any]]:
     path = ROOT / config.get("story_graph_nodes_output", "novel_assistant/retrieval/index/story_graph_nodes.jsonl")
-    if not path.exists():
-        import build_story_graph
+    import build_story_graph
 
-        build_story_graph.build()
+    build_story_graph.load_or_build(config)
     return load_jsonl(path)
 
 
@@ -113,10 +113,9 @@ def manuscript_candidates(config: dict[str, Any]) -> list[dict[str, Any]]:
     path = ROOT / normalize_path(
         config.get("manuscript_relation_candidates_output", "novel_assistant/retrieval/index/manuscript_relation_candidates.jsonl")
     )
-    if not path.exists():
-        import build_story_graph
+    import build_story_graph
 
-        build_story_graph.build()
+    build_story_graph.load_or_build(config)
     candidates = [
         item
         for item in load_jsonl(path)
@@ -234,15 +233,24 @@ def build_report() -> dict[str, Any]:
 
 def command_report(args: argparse.Namespace) -> int:
     config = load_json(CONFIG_PATH)
+    if args.force_rebuild:
+        import rebuild_all
+
+        rebuild_all.main()
     result = build_report()
+    printable = {k: v for k, v in result.items() if k not in {"pages", "links"}}
+    if args.json_output and not args.no_write:
+        tool_utils.write_json_if_allowed(tool_utils.resolve_output_path(args.json_output), printable)
     if args.json:
-        printable = {k: v for k, v in result.items() if k not in {"pages", "links"}}
         print(json.dumps(printable, ensure_ascii=False, indent=2))
         return 0
-    output = ROOT / normalize_path(args.output) if args.output else output_path(config)
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(render_report(result), encoding="utf-8-sig")
-    print(f"wiki maintenance report -> {output}")
+    markdown = render_report(result)
+    output = tool_utils.resolve_output_path(args.output, output_path(config))
+    if args.no_write:
+        print(markdown)
+    else:
+        tool_utils.write_text_if_allowed(output, markdown)
+        print(f"wiki maintenance report -> {output}")
     return 0
 
 
@@ -250,6 +258,10 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Generate Wiki maintenance diagnostics.")
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--output", default="")
+    parser.add_argument("--markdown", dest="output", default="")
+    parser.add_argument("--json-output", default=None)
+    parser.add_argument("--no-write", action="store_true")
+    parser.add_argument("--force-rebuild", action="store_true")
     args = parser.parse_args()
     raise SystemExit(command_report(args))
 

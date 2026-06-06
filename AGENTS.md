@@ -107,7 +107,7 @@ Tools provide preparation material. They do not decide the creative answer and s
 
 `manuscript_relation_candidates.py` searches working-draft extraction candidates. These candidates can reveal possible continuity questions in draft text, but they are not part of the main relationship graph and are not canon.
 
-`voice_audit.py` is a surface scanner for dialogue and nearby narration. It can flag overlong turns, outline language inside dialogue, template banter, emotional labels, and narration that over-certifies an exchange. Use it as evidence for `character_voice_alignment`; it does not prove a line is wrong and does not replace situated voice judgement.
+`voice_audit.py` is an evidence scanner for dialogue and nearby narration. It can flag overlong turns, outline language inside dialogue, template banter, emotional labels, narration that over-certifies an exchange, and repeated exchange-level routes such as clipped corrective banter. Use it as evidence for `character_voice_alignment`; it does not prove a line is wrong and does not replace situated voice judgement.
 
 `style_lint.py` is only a bottom-layer sentence scanner for `narrative_execution_review`. It can catch repeated phrases, explanatory handles, and similar surface risks, but it does not replace the full diagnostic judgement of what the scene is trying to do and where execution fails.
 

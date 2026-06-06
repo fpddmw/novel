@@ -7,56 +7,32 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+import tool_utils
 
-ROOT = Path(__file__).resolve().parents[3]
-CONFIG_PATH = Path(__file__).with_name("config.json")
+
+ROOT = tool_utils.ROOT
+CONFIG_PATH = tool_utils.CONFIG_PATH
 SUPPORTED_SUFFIXES = {".md", ".json", ".yaml", ".yml"}
 
 
 def load_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8-sig"))
+    return tool_utils.load_json(path)
 
 
 def rel(path: Path) -> str:
-    return path.relative_to(ROOT).as_posix()
+    return tool_utils.rel(path)
 
 
 def normalize_path(value: str) -> str:
-    return value.replace("\\", "/").strip("/")
+    return tool_utils.normalize_path(value)
 
 
 def is_excluded(path: Path, config: dict[str, Any]) -> bool:
-    relative = rel(path)
-    for item in config.get("exclude_roots", []):
-        prefix = normalize_path(item)
-        if relative == prefix or relative.startswith(prefix + "/"):
-            return True
-    return False
+    return tool_utils.is_excluded(path, config)
 
 
 def iter_source_files(config: dict[str, Any]) -> list[Path]:
-    files: list[Path] = []
-    seen: set[Path] = set()
-    for item in config.get("source_roots", []):
-        root = ROOT / item
-        candidates: list[Path]
-        if root.is_file():
-            candidates = [root]
-        elif root.is_dir():
-            candidates = [p for p in root.rglob("*") if p.is_file()]
-        else:
-            continue
-
-        for path in candidates:
-            if path.suffix.lower() not in SUPPORTED_SUFFIXES:
-                continue
-            if is_excluded(path, config):
-                continue
-            resolved = path.resolve()
-            if resolved not in seen:
-                seen.add(resolved)
-                files.append(path)
-    return sorted(files, key=lambda p: rel(p))
+    return tool_utils.iter_config_source_files(config, suffixes=SUPPORTED_SUFFIXES)
 
 
 def flatten_json(value: Any, prefix: str = "") -> str:
@@ -240,6 +216,7 @@ def stable_id(path: Path, index: int, text: str) -> str:
 
 def build() -> dict[str, Any]:
     config = load_json(CONFIG_PATH)
+    source_paths = iter_source_files(config)
     source_tags = load_source_tags(config)
     wiki_meta = load_wiki_meta(config)
     entity_data, flat_entities = load_entities(config)
@@ -248,7 +225,7 @@ def build() -> dict[str, Any]:
     documents: list[dict[str, Any]] = []
     chunks: list[dict[str, Any]] = []
 
-    for path in iter_source_files(config):
+    for path in source_paths:
         text = read_for_index(path)
         tags = base_tags(path, source_tags, wiki_meta)
         doc_entities = detect_entities(text, flat_entities)
@@ -299,12 +276,24 @@ def build() -> dict[str, Any]:
         "documents": documents,
         "chunks": chunks,
         "entity_dictionary": entity_data,
+        "source_fingerprint": tool_utils.source_fingerprint(source_paths),
+        "tool_fingerprint": tool_utils.tool_fingerprint(),
         "stats": {"documents": len(documents), "chunks": len(chunks)},
     }
     output = ROOT / config["index_output"]
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8-sig")
     return index
+
+
+def load_or_build(config: dict[str, Any] | None = None) -> dict[str, Any]:
+    config = config or load_json(CONFIG_PATH)
+    output = ROOT / config["index_output"]
+    if output.exists():
+        index = load_json(output)
+        if tool_utils.cache_is_fresh(index, iter_source_files(config), tool_paths=tool_utils.iter_tool_files()):
+            return index
+    return build()
 
 
 if __name__ == "__main__":

@@ -8,6 +8,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+import tool_utils
 
 ROOT = Path(__file__).resolve().parents[3]
 CONFIG_PATH = Path(__file__).with_name("config.json")
@@ -504,29 +505,21 @@ def flatten_entity_dictionary(config: dict[str, Any]) -> list[dict[str, Any]]:
 
 
 def load_wiki_index(config: dict[str, Any]) -> dict[str, Any]:
-    output = ROOT / config.get("wiki_index_output", "novel_assistant/retrieval/index/wiki_pages.jsonl")
-    links_output = ROOT / config.get("wiki_links_output", "novel_assistant/retrieval/index/wiki_links.jsonl")
-    pages = []
-    links = []
-    if output.exists():
-        pages = [json.loads(line) for line in output.read_text(encoding="utf-8-sig").splitlines() if line.strip()]
-    if links_output.exists():
-        links = [json.loads(line) for line in links_output.read_text(encoding="utf-8-sig").splitlines() if line.strip()]
-    return {"pages": pages, "links": links}
+    import build_wiki_index
+
+    return build_wiki_index.load_or_build(config)
 
 
 def load_search_index(config: dict[str, Any]) -> dict[str, Any]:
-    output = ROOT / config.get("index_output", "novel_assistant/retrieval/index/search_index.json")
-    if output.exists():
-        return load_json(output)
-    return {"documents": [], "chunks": []}
+    import build_index
+
+    return build_index.load_or_build(config)
 
 
 def load_canon_relations(config: dict[str, Any]) -> dict[str, Any]:
-    output = ROOT / config.get("canon_relations_json_output", "novel_assistant/retrieval/index/canon_assertions.json")
-    if output.exists():
-        return load_json(output)
-    return {"assertions": []}
+    import build_canon_relations
+
+    return build_canon_relations.load_or_build(config)
 
 
 def assertion_text(assertion: dict[str, Any]) -> str:
@@ -863,10 +856,19 @@ def main() -> None:
     parser.add_argument("--stdin", action="store_true", help="Read text from stdin.")
     parser.add_argument("--min-score", type=int, default=6, help="Minimum salience score to include.")
     parser.add_argument("--markdown", default=None, help="Markdown report path.")
+    parser.add_argument("--output", dest="markdown", default=None, help="Alias for --markdown.")
     parser.add_argument("--json", default=None, help="JSON report path.")
+    parser.add_argument("--json-output", dest="json_output", default=None, help="Alias for --json.")
     parser.add_argument("--handoff-json", default=None, help="Optional JSON output containing only detail support question packets.")
     parser.add_argument("--print-json", action="store_true", help="Print the JSON report to stdout.")
+    parser.add_argument("--no-write", action="store_true", help="Print report output without writing files.")
+    parser.add_argument("--force-rebuild", action="store_true", help="Rebuild derived caches before scanning.")
     args = parser.parse_args()
+
+    if args.force_rebuild:
+        import rebuild_all
+
+        rebuild_all.main()
 
     inputs: list[dict[str, Any]] = []
     if args.stdin:
@@ -886,20 +888,23 @@ def main() -> None:
     handoff_default = ROOT / config.get("detail_accountability_handoff_output", str(DEFAULT_HANDOFF_JSON.relative_to(ROOT)))
 
     md_path = resolve_output(args.markdown, md_default)
-    json_path = resolve_output(args.json, json_default)
+    json_path = resolve_output(args.json_output or args.json, json_default)
     handoff_path = resolve_output(args.handoff_json, handoff_default) if args.handoff_json is not None else None
 
-    md_path.parent.mkdir(parents=True, exist_ok=True)
-    json_path.parent.mkdir(parents=True, exist_ok=True)
-    md_path.write_text(markdown, encoding="utf-8-sig")
-    json_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8-sig")
+    if not args.no_write:
+        md_path.parent.mkdir(parents=True, exist_ok=True)
+        json_path.parent.mkdir(parents=True, exist_ok=True)
+        md_path.write_text(markdown, encoding="utf-8-sig")
+        json_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8-sig")
 
-    if handoff_path:
+    if handoff_path and not args.no_write:
         handoff_path.parent.mkdir(parents=True, exist_ok=True)
         handoff_path.write_text(json.dumps(report["question_packets"], ensure_ascii=False, indent=2), encoding="utf-8-sig")
 
     if args.print_json:
         print(json.dumps(report, ensure_ascii=False, indent=2))
+    elif args.no_write:
+        print(markdown)
     else:
         print(f"detail accountability -> {md_path} ({len(report['candidates'])} candidates)")
         if handoff_path:

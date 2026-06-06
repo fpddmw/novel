@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Any
 
 import build_story_graph
+import tool_utils
 
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -141,8 +142,7 @@ def load_graph() -> tuple[dict[str, dict[str, Any]], list[dict[str, Any]], dict[
     config = load_json(CONFIG_PATH)
     nodes_path = ROOT / config.get("story_graph_nodes_output", build_story_graph.DEFAULT_NODES_OUTPUT)
     edges_path = ROOT / config.get("story_graph_edges_output", build_story_graph.DEFAULT_EDGES_OUTPUT)
-    if not nodes_path.exists() or not edges_path.exists():
-        build_story_graph.build()
+    build_story_graph.load_or_build(config)
     nodes = {node["id"]: node for node in load_jsonl(nodes_path)}
     edges = load_jsonl(edges_path)
     meta = {
@@ -455,13 +455,28 @@ def main() -> None:
     parser.add_argument("--edges", type=int, default=24, help="Maximum expanded edges.")
     parser.add_argument("--hops", type=int, default=2, choices=(1, 2), help="Graph expansion depth.")
     parser.add_argument("--json", action="store_true", help="Print machine-readable JSON.")
+    parser.add_argument("--output", default=None, help="Optional text report output path.")
+    parser.add_argument("--markdown", dest="output", default=None, help="Alias for --output.")
+    parser.add_argument("--json-output", default=None, help="Optional JSON report output path.")
+    parser.add_argument("--no-write", action="store_true", help="Print report output without writing files.")
+    parser.add_argument("--force-rebuild", action="store_true", help="Rebuild the story graph before querying.")
     args = parser.parse_args()
 
+    if args.force_rebuild:
+        build_story_graph.build()
     result = query_graph(args.query, max_nodes=args.nodes, max_edges=args.edges, hops=args.hops)
+    if args.json_output and not args.no_write:
+        tool_utils.write_json_if_allowed(tool_utils.resolve_output_path(args.json_output), result)
     if args.json:
-        print(json.dumps(result, ensure_ascii=False, indent=2))
+        rendered = json.dumps(result, ensure_ascii=False, indent=2)
     else:
-        print(render_result(result))
+        rendered = render_result(result)
+    if args.output and not args.no_write:
+        output = tool_utils.resolve_output_path(args.output)
+        tool_utils.write_text_if_allowed(output, rendered)
+        print(f"story graph query -> {output}")
+    else:
+        print(rendered)
 
 
 if __name__ == "__main__":

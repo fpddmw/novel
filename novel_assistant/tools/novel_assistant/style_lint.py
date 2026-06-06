@@ -89,7 +89,12 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Scan manuscript text for sentence-level narrative execution risks without modifying files.")
     parser.add_argument("paths", nargs="*", help="Optional files or directories. Defaults to 第一卷/正文/*.md")
     parser.add_argument("--json", default=str(REPORT_JSON), help="JSON report path")
+    parser.add_argument("--json-output", dest="json", default=str(REPORT_JSON), help="Alias for --json.")
     parser.add_argument("--markdown", default=str(REPORT_MD), help="Markdown report path")
+    parser.add_argument("--output", dest="markdown", default=str(REPORT_MD), help="Alias for --markdown.")
+    parser.add_argument("--print-json", action="store_true", help="Print JSON report to stdout.")
+    parser.add_argument("--no-write", action="store_true", help="Print the Markdown report instead of writing output files.")
+    parser.add_argument("--force-rebuild", action="store_true", help="Accepted for report-interface consistency; this scanner does not use derived caches.")
     args = parser.parse_args()
     files = iter_files(args.paths)
     findings: list[dict[str, Any]] = []
@@ -102,11 +107,18 @@ def main() -> None:
         md_path = ROOT / md_path
     if not json_path.is_absolute():
         json_path = ROOT / json_path
-    md_path.parent.mkdir(parents=True, exist_ok=True)
-    json_path.parent.mkdir(parents=True, exist_ok=True)
-    md_path.write_text(render(findings, files), encoding="utf-8-sig")
-    json_path.write_text(json.dumps({"generated": datetime.now().isoformat(timespec="seconds"), "findings": findings}, ensure_ascii=False, indent=2), encoding="utf-8-sig")
-    print(f"narrative execution sentence scan -> {md_path} ({len(findings)} findings)")
+    report = {"generated": datetime.now().isoformat(timespec="seconds"), "findings": findings}
+    markdown = render(findings, files)
+    if args.print_json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+    elif args.no_write:
+        print(markdown)
+    else:
+        md_path.parent.mkdir(parents=True, exist_ok=True)
+        json_path.parent.mkdir(parents=True, exist_ok=True)
+        md_path.write_text(markdown, encoding="utf-8-sig")
+        json_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8-sig")
+        print(f"narrative execution sentence scan -> {md_path} ({len(findings)} findings)")
 
 
 if __name__ == "__main__":
