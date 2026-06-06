@@ -123,13 +123,36 @@ def layer_for_status(status: str, current_layer: str = "draft_continuity") -> st
 
 
 def volume_state_status(key: str, value: Any) -> str:
+    if isinstance(value, dict):
+        explicit_status = value.get("status") or value.get("canon_status")
+        if explicit_status:
+            return canon_status(str(explicit_status), "current_draft")
+
+    key_lower = key.lower()
+    if key_lower in {
+        "chapter_05",
+        "chapter_06",
+        "chapter_07",
+        "chapter_08",
+        "chapter_09",
+        "chapter_10",
+        "chapter_11",
+        "after_attack",
+        "after_mellowvale_bride",
+        "future_arc",
+        "later_arc",
+        "pressure",
+        "end",
+        "arc_boundary",
+        "relationship_start",
+    }:
+        return "planned"
+
     text = f"{key} {value}"
-    if any(token in text for token in ("第五章", "第六章", "第七章", "第八章", "第九章", "第十章", "第十一章", "后续", "later", "end", "pressure", "arc")):
+    if any(token in text for token in ("第五章", "第六章", "第七章", "第八章", "第九章", "第十章", "第十一章", "后续", "later", "future")):
         return "planned"
-    if any(token in text for token in ("第二章", "第三章", "细纲", "outline")):
+    if any(token in text for token in ("细纲", "outline")):
         return "outline_draft"
-    if key in {"relationship_start", "first_choice", "later_arc", "entry"}:
-        return "planned"
     return "current_draft"
 
 
