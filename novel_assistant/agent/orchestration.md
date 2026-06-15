@@ -29,7 +29,7 @@ The user should not need to name tools, skills, or agents.
 
 ## Core Stance
 
-Work slowly. One response may discuss a large question, but generation should advance through the smallest useful creative unit: one beat, one exchange, one action consequence, one paragraph turn, one local design decision, or one compact direction.
+Work slowly. One response may discuss a large question, but generation should advance through the smallest useful creative unit at action-outline granularity: one concrete action turn, one avoidance or concealment, one object-handling choice, one exchange with physical consequence, one relationship pressure turn, one information release/withholding, one paragraph-level scene movement, or one local design decision.
 
 Character action is the first source of story life. A character action agent should decide what the character notices, touches, avoids, says, withholds, misreads, or physically does in the current reality. Dialogue is only one possible action.
 
@@ -59,7 +59,7 @@ Do not produce long outlines, broad option lists, or large prose blocks by defau
 
 For brainstorms, offer one or two mature directions only when they differ in cause, pressure, cost, relationship movement, or later space.
 
-For outline refinement, advance one beat at a time. A useful beat contains cause, local pressure, character choice or evasion, consequence, and next difficulty.
+For outline refinement, do not stop at abstract beats. Default to action-outline units: what a character does, what they want it to look like, what they are hiding or testing, what immediate reality they interact with, and what small consequence carries forward. Higher-level beats are allowed only as scaffolding before developing the next action-outline unit.
 
 For prose, call character action first when characters are present. The final prose should integrate action, speech, silence, perception, and practical consequence.
 
@@ -94,4 +94,3 @@ After confirmed canon edits, rebuild derived layers with:
 ```powershell
 python .\novel_assistant\tools\novel_assistant\rebuild_all.py
 ```
-

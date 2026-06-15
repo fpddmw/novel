@@ -104,11 +104,12 @@ python .\novel_assistant\tools\novel_assistant\rebuild_all.py
 python .\novel_assistant\tools\novel_assistant\persistence_inbox.py render
 python .\novel_assistant\tools\novel_assistant\wiki_maintenance.py
 python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-all
+python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "剧情/大纲问题" --type plot
 ```
 
 - `persistence_inbox.py` 用于低打断地积累“可能要入库”的候选，等待批量审阅。
 - `wiki_maintenance.py` 输出 Wiki 断链、孤页、别名冲突、JSON/Wiki 漂移和正文候选关系报告。正文候选来自单独候选缓存，不代表主关系图可用事实。
-- `wiki_projection.py` 把 Wiki 导出为创作文件夹里的阅读视图；这些导出文件不是正本。
+- `wiki_projection.py` 把 Wiki 导出为创作文件夹里的阅读视图，也能用 `export-pack` 生成剧情讨论包、细纲动作包或外部 AI 创作包；这些导出文件都不是正本。
 
 ## 不入库材料
 

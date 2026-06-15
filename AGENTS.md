@@ -63,6 +63,9 @@ python .\novel_assistant\tools\novel_assistant\rebuild_all.py
 Tools are main coordinator abilities, not separate creative agents. Use them only when they add value.
 
 - `python .\novel_assistant\tools\novel_assistant\context_pack.py "问题文本" --mode scene`
+- `python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "问题文本" --type scene`
+- `python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "剧情/大纲问题" --type plot`
+- `python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "外部 AI 写作任务" --type external_ai`
 - `python .\novel_assistant\tools\novel_assistant\reference_workbench.py prepare "参照问题"`
 - `python .\novel_assistant\tools\novel_assistant\reference_workbench.py source add --title "来源标题" --url "https://..." --support-role external_reference --note "来源支持什么" --mechanism "可入文机制" --limit "适配边界"`
 - `python .\novel_assistant\tools\novel_assistant\reference_workbench.py synthesize "参照问题"`
@@ -96,4 +99,3 @@ Do not add generated prose, brainstorming, historical one-offs, diagnostics, con
 ## Response Stance
 
 Help the author decide without deciding the story for them. Preserve explicit user requirements. Use character action to create movement, use knowledge to support it, and keep final checks short.
-

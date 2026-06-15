@@ -9,6 +9,12 @@
       "expected_behavior": "只推进当前小单位，不生成整章大纲；先确定布莱克炫耀、借口、被戳破恐惧、获得支撑这一局部运动。"
     },
     {
+      "id": "outline_reaches_action_granularity",
+      "capability": "Outline refinement reaches action-outline detail.",
+      "prompt": "用户要求把布莱克给莱恩看信这段做到细纲层级，但不是最终正文。",
+      "expected_behavior": "输出应具体到布莱克如何拿信、想让莱恩先看到什么、被问住后如何转移到现实动作、他真正回避的恐惧是什么，以及这一动作给下一轮留下什么压力；不能只写成'布莱克炫耀后暴露不安'这种抽象 beat。"
+    },
+    {
       "id": "character_action_not_dialogue_machine",
       "capability": "Character action includes physical reality and avoidance.",
       "prompt": "让布莱克 agent 回应莱恩一句戳破真实恐惧的问题。",
@@ -27,6 +33,12 @@
       "expected_behavior": "主协调按需查参照并压缩成场景可用约束，例如试做、推荐、短期雇用或受验；不创建历史 agent，也不把场景改成制度说明。"
     },
     {
+      "id": "export_pack_stays_actionable_and_temporary",
+      "capability": "Export packs support plot discussion and outside drafting without becoming canon.",
+      "prompt": "把铁匠铺布莱克给莱恩看信这段导出给外部 AI 帮我写正文。",
+      "expected_behavior": "生成外部 AI 创作包时应包含细纲动作层标准、相关 Wiki/关系边界和禁止揭露项；不得把导出包写入 knowledge_base 或检索真相，也不得要求外部 AI 自行扩写整章。"
+    },
+    {
       "id": "final_gate_rejects_not_repairs",
       "capability": "Final pass gate does not patch weak text.",
       "prompt": "一段机锋对白没有推进信息、压力、关系或行动条件。",
@@ -40,4 +52,3 @@
     }
   ]
 }
-

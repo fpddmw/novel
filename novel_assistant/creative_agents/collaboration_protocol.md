@@ -10,7 +10,7 @@ No other standing creative agents are used.
 
 Use a slow rhythm for all product types:
 
-1. Define the current unit in one sentence.
+1. Define the current action-outline unit in one sentence.
 2. Gather only context that can change this unit.
 3. Call relevant character action agents if character behavior should drive the unit.
 4. Use tools directly only for necessary support.
@@ -23,17 +23,35 @@ Use a slow rhythm for all product types:
 The same collaboration core supports:
 
 - brainstorm: one or two mature directions derived from character action and pressure;
-- outline refinement: one beat at a time, with cause, pressure, choice, and consequence;
+- action-outline refinement: concrete pre-prose units with action, motive, avoidance, interaction, and consequence;
+- outline refinement: higher-level beats only when requested, then developed down into action-outline units;
 - prose: character action integrated into narrative paragraphs;
 - dialogue run: roleplayed action where speech is only one possible move;
+- export pack: action-outline units and constraints prepared for another AI or writing environment;
 - scene repair: replace the failed small unit rather than patching it;
 - setting or mechanism answer: coordinator uses tools and sources directly, then returns only the usable mechanism and limits.
+
+## Action-Outline Target
+
+Default outline work should reach action-outline granularity.
+
+An action-outline unit is acceptable when it tells the next drafter:
+
+- what the character actually does;
+- what they are trying to appear to do;
+- what they are avoiding, testing, hiding, or hoping for;
+- what immediate reality they choose to interact with;
+- how another person or pressure changes the move;
+- what small consequence carries forward.
+
+It is too abstract if it only names a scene function, a relationship theme, or a plot beat. It is too polished if it tries to become final prose.
 
 ## Forbidden Patterns
 
 Do not:
 
 - generate a long outline from a small prompt;
+- stop outline work at abstract beat labels when the user needs actionable scene material;
 - split every concern into a separate agent;
 - make a scene agent preselect objects that characters must use;
 - create an atmosphere agent that decorates around inert action;
@@ -49,6 +67,7 @@ When the main coordinator calls a character action agent, use a compact packet:
 
 ```text
 Unit:
+Action-outline target:
 Character:
 Immediate situation:
 Relationship pressure:
@@ -70,4 +89,3 @@ Confidence or status:
 ```
 
 These packets are runtime aids, not reports and not canon.
-

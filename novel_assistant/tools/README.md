@@ -11,6 +11,8 @@ python .\novel_assistant\tools\novel_assistant\build_vector_manifest.py
 python .\novel_assistant\tools\novel_assistant\build_vector_index.py
 python .\novel_assistant\tools\novel_assistant\rebuild_all.py
 python .\novel_assistant\tools\novel_assistant\context_pack.py "问题文本" --mode scene --use-vector
+python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "剧情/大纲问题" --type plot
+python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "外部 AI 写作任务" --type external_ai
 python .\novel_assistant\tools\novel_assistant\vector_search.py "自然语言问题"
 ```
 
@@ -23,6 +25,8 @@ python .\novel_assistant\tools\novel_assistant\vector_search.py "自然语言问
 `build_vector_manifest.py` writes the input manifest for vector caches. `build_vector_index.py` creates the current lightweight local vector cache under `novel_assistant/retrieval/vector_index/`; that directory is derived and ignored. The local backend is a replaceable interface, not the final authority.
 
 `context_pack.py` assembles a temporary context pack. It separates retrieved material into current manuscript/page state, strong boundaries, variable space, planning material, reference material, and voice/style material. With `--use-vector`, it adds vector supplements after relation and keyword/entity recall.
+
+`wiki_projection.py export-pack` assembles a portable Markdown packet from Wiki hits, relation boundaries, story-graph hints, and context excerpts. Use `--type scene` for action-outline planning, `--type plot` for plot or outline discussion, and `--type external_ai` when the packet will be handed to another AI for prose or dialogue drafting. These files default to `context_packs/generated/` and remain temporary.
 
 ## Canon Sync
 

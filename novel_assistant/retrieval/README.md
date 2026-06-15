@@ -33,10 +33,13 @@ python .\novel_assistant\tools\novel_assistant\build_vector_manifest.py
 python .\novel_assistant\tools\novel_assistant\build_vector_index.py
 python .\novel_assistant\tools\novel_assistant\rebuild_all.py
 python .\novel_assistant\tools\novel_assistant\context_pack.py "问题文本" --mode scene --use-vector
+python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "问题文本" --type external_ai
 python .\novel_assistant\tools\novel_assistant\vector_search.py "自然语言问题"
 ```
 
 `context_pack.py` 生成的上下文包是工作缓存，不是 canon。
+
+`wiki_projection.py export-pack` 生成的剧情讨论包、细纲动作包和外部 AI 创作包也是工作缓存，不是 canon，也不进入检索真相。
 
 `rebuild_all.py` 是同步后的推荐维护入口：先重建关系断言，再重建 JSON 搜索索引，刷新向量清单，最后重建本地向量缓存。
 

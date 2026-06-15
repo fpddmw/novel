@@ -56,7 +56,7 @@ Core rule:
 - `creative_agents/`: active collaboration protocol and agent responsibilities.
 - `knowledge_base/`: trusted source knowledge: Wiki, character cards, faction cards, glossary, timelines, chapter plans, knowledge boundaries, information debts, foreshadowing, source registry, canon policy, and manuscript status.
 - `retrieval/`: derived relation assertions, search index, story graph, vector manifest, and vector cache.
-- `context_packs/`: temporary context packs for specific questions.
+- `context_packs/`: temporary context packs and export packs for specific questions or external collaboration.
 - `tools/novel_assistant/`: rebuild, retrieval, sync, reference, reporting, and validation tools.
 - `reports/`: temporary reports and workbench output.
 - `evaluation/`: non-runtime regression cases.
@@ -92,6 +92,7 @@ The retrieval layer is hybrid:
 - `build_index.py` rebuilds the JSON search index.
 - `build_vector_manifest.py` and `build_vector_index.py` rebuild local vector caches.
 - `context_pack.py` generates temporary context packs for specific questions.
+- `wiki_projection.py export-pack` generates temporary scene, plot/discussion, or external-AI collaboration packs.
 
 `creative_agents/`, `agent/`, `skills/`, `workflows/`, `reports/`, `tools/`, `evaluation/`, `development_plans/`, and generated context packs must stay excluded from retrieval truth.
 
@@ -102,6 +103,7 @@ Tools are main-coordinator abilities, not independent creative agents.
 Useful tools include:
 
 - `context_pack.py`
+- `wiki_projection.py export-pack` for `scene`, `plot`, and `external_ai` packets
 - `reference_workbench.py`
 - `historical_workbench.py`
 - `voice_lookup.py`
@@ -113,6 +115,8 @@ Useful tools include:
 - `validate_isolation.py`
 
 Tool outputs are evidence or support material. The coordinator must compress them into constraints usable by the current unit.
+
+Export packs write to `novel_assistant/context_packs/generated/` by default. They are disposable collaboration artifacts, not canon or retrieval truth.
 
 ## 8. Retired Skills And Workflows
 

@@ -17,7 +17,7 @@ The old skill-centered model is retired as a runtime. Skills and workflows are n
 - `creative_agents/`: active collaboration protocol and agent class definitions.
 - `knowledge_base/`: confirmed project knowledge, Wiki pages, canon policy, entities, characters, factions, timelines, knowledge boundaries, information debts, and source records.
 - `retrieval/`: derived relation assertions, search index, story graph, vector manifest, and local vector cache. These are rebuildable caches.
-- `context_packs/`: temporary context-pack mechanism.
+- `context_packs/`: temporary context-pack and export-pack mechanism.
 - `tools/novel_assistant/`: rebuild, retrieval, sync, report, reference, and validation tools used directly by the main coordinator when helpful.
 - `reports/`: temporary generated reports and workbench outputs.
 - `evaluation/`: non-runtime regression cases.
@@ -43,3 +43,15 @@ After confirmed canon edits:
 ```powershell
 python .\novel_assistant\tools\novel_assistant\rebuild_all.py
 ```
+
+## Export Packs
+
+Use `wiki_projection.py export-pack` when the current material needs to leave the local agent layer as a compact collaboration packet:
+
+```powershell
+python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "问题文本" --type scene
+python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "剧情/大纲问题" --type plot
+python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "外部 AI 写作任务" --type external_ai
+```
+
+`scene` exports an action-outline packet, `plot` exports a plot/discussion packet, and `external_ai` exports a stricter drafting packet for another AI. All outputs are temporary files under `context_packs/generated/` by default and are not canon.

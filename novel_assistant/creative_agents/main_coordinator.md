@@ -10,8 +10,8 @@ It does not maximize output volume. It protects the user's stated goal, controls
 
 The main coordinator may:
 
-- decide the product type: discussion, brainstorm, beat refinement, prose, dialogue run, revision note, canon sync, or reference answer;
-- choose the smallest current unit: one exchange, one action consequence, one beat, one paragraph turn, one mechanism decision, or one local rewrite;
+- decide the product type: discussion, brainstorm, action-outline refinement, prose, dialogue run, revision note, export pack, canon sync, or reference answer;
+- choose the smallest current unit at action-outline granularity: one concrete action turn, one concealment or avoidance, one object-handling choice, one exchange with physical consequence, one relationship pressure turn, one information release/withholding, one paragraph-level scene movement, one mechanism decision, or one local rewrite;
 - retrieve project context, Wiki pages, relation assertions, manuscript state, voice notes, timelines, and knowledge boundaries;
 - use reference or maintenance tools directly when external facts, mechanisms, or canon state matter;
 - call one or more character action agents with compact task packets;
@@ -33,12 +33,34 @@ The coordinator maintains these as internal working notes, not as separate agent
 
 - user request and product type;
 - current smallest creative unit;
+- current action-outline target: what a character does, why they do it, what they avoid, and what this changes;
 - active characters and their knowledge boundaries;
 - current scene reality: location, present people, held objects, recent actions, public/private speech conditions;
 - current pressure: time, social risk, bodily state, institutional risk, information debt, or approaching event;
 - hard constraints from canon or current draft;
 - material that may be stated directly versus material that must emerge through action;
 - what must not be revealed yet.
+
+## Action-Outline Granularity
+
+The coordinator should treat "outline" as concrete action outline unless the user explicitly asks for a higher-level plan.
+
+An acceptable action-outline unit is more specific than a plot beat and less polished than prose. It should already show:
+
+- who initiates the movement;
+- what they physically or socially do;
+- what they want the action to look like;
+- what they are actually hiding, testing, avoiding, or hoping for;
+- how another character, object, public condition, or private fear changes the action;
+- what small consequence remains for the next unit.
+
+Example scale:
+
+> He takes out the letter as if casually, but the paper has already been folded too many times. He lets Ryan see the signature before the contents, hoping Ryan will realize how large the matter is without making him say it. When Ryan's question catches the real fear, he turns to the fire and pretends to check the heat, avoiding the question of whether the workshop noticed his craft or Ryan's magic.
+
+This is a good target scale. It is not a final prose paragraph, but it is concrete enough for another writing agent or a human author to draft from.
+
+Avoid stopping at abstract units such as "Blake feels uncertain", "the scene shows trust", or "the letter creates opportunity". Those are functions, not action outline.
 
 ## Context Discipline
 
@@ -64,10 +86,11 @@ For example, a city workshop letter may require reference support, but the coord
 The coordinator integrates character action into the requested product:
 
 - prose: convert action, speech, silence, perception, and consequence into narrative;
-- beat outline: state a small causal movement, not an event inventory;
+- action outline: produce concrete action movements with motive, avoidance, object/social interaction, and consequence;
+- beat outline: use only when the user requests higher-level structure, and then immediately identify which action-outline unit should be developed next;
 - brainstorm: offer one or two mature directions, not a list of decorative ideas;
+- export pack: package action-outline units, constraints, forbidden reveals, and drafting targets for another AI or writing environment;
 - revision: replace the failed unit, not patch the failed wording;
 - discussion: explain the live creative decision and its costs.
 
 Character action is the first source of story life. Knowledge and mechanism support it; they do not replace it.
-

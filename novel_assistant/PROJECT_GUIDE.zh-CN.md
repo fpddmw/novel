@@ -56,7 +56,7 @@
 - `creative_agents/`：三类 agent 的协议和职责。
 - `knowledge_base/`：可信知识库，包括 Wiki、人物卡、势力卡、术语表、时间线、章节规划、知识边界、信息债、伏笔、来源注册、canon 分层策略和正文状态。
 - `retrieval/`：派生检索层，包括关系断言、搜索索引、关系图谱和向量缓存。
-- `context_packs/`：针对具体问题生成的临时上下文包。
+- `context_packs/`：针对具体问题生成的临时上下文包和外部协作导出包。
 - `tools/novel_assistant/`：重建、检索、同步、参照工作台、报告和验证工具。
 - `reports/`：临时报告和工作台输出。
 - `evaluation/`：非运行时回归用例。
@@ -92,6 +92,7 @@ python .\novel_assistant\tools\novel_assistant\rebuild_all.py
 - `build_index.py` 重建 JSON 搜索索引。
 - `build_vector_manifest.py` 和 `build_vector_index.py` 重建本地向量缓存。
 - `context_pack.py` 为具体问题生成临时上下文包。
+- `wiki_projection.py export-pack` 生成可交给本地讨论、剧情/大纲规划或外部网页 AI 的临时协作包。
 
 `creative_agents/`、`agent/`、`skills/`、`workflows/`、`reports/`、`tools/`、`evaluation/`、`development_plans/` 和生成上下文包都应排除在检索真相层之外。
 
@@ -102,6 +103,7 @@ python .\novel_assistant\tools\novel_assistant\rebuild_all.py
 常用工具：
 
 - `context_pack.py`：取当前问题相关上下文。
+- `wiki_projection.py export-pack`：导出三类临时包，`scene` 面向细纲动作层，`plot` 面向剧情/大纲讨论，`external_ai` 面向外部 AI 正文或对白草演。
 - `reference_workbench.py`：准备临时参照工作台、来源台账和综合报告。
 - `historical_workbench.py`：历史/物质文化方向的兼容包装。
 - `voice_lookup.py` / `voice_audit.py`：角色声口和表层对白风险证据。
@@ -112,6 +114,13 @@ python .\novel_assistant\tools\novel_assistant\rebuild_all.py
 - `validate_isolation.py`：检查非正本材料没有进入检索真相。
 
 工具输出是材料，不是答案。主协调必须压缩成当前小单位能使用的约束。
+
+导出包默认写入 `novel_assistant/context_packs/generated/`，不得自动进入 Wiki、canon 或检索真相。典型命令：
+
+```powershell
+python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "铁匠铺 布莱克 莱恩 城市工坊来信" --type plot
+python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "铁匠铺 布莱克 莱恩 城市工坊来信" --type external_ai
+```
 
 ## 8. 旧 Skill 和 Workflow 状态
 

@@ -74,6 +74,28 @@ def build_steps(*, skip_tests: bool, skip_rebuild: bool, smoke: bool) -> list[tu
         steps.extend(
             [
                 (
+                    "wiki_projection_export_pack_smoke",
+                    [
+                        py,
+                        str(TOOL_DIR / "wiki_projection.py"),
+                        "export-pack",
+                        "铁匠铺 布莱克 莱恩 城市工坊来信",
+                        "--type",
+                        "external_ai",
+                        "--top-k",
+                        "3",
+                        "--wiki-k",
+                        "3",
+                        "--canon-k",
+                        "3",
+                        "--output",
+                        "novel_assistant/context_packs/generated/smoke_external_ai_pack.md",
+                        "--json-output",
+                        "novel_assistant/context_packs/generated/smoke_external_ai_pack.json",
+                    ],
+                    False,
+                ),
+                (
                     "context_pack_smoke",
                     [
                         py,
