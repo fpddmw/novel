@@ -1,56 +1,45 @@
 # novel_assistant
 
-This is the local writing-assistant layer for `西幻史诗`. It supports natural author conversation with project-aware retrieval, canon maintenance, continuity inspection, historical mechanism research, voice/style support, detail accountability, and temporary prose generation.
+`novel_assistant/` is the local writing-assistant layer for `西幻史诗`.
 
-It does not replace the manuscript. It also does not turn brainstorming, samples, reports, or research notes into canon unless the author explicitly confirms a stable setting, character, relationship, term, rule, faction definition, source record, or current-draft continuity fact.
+The runtime has been rebuilt around three agent classes:
+
+- `main_coordinator`: understands the author's goal, controls the smallest useful creative unit, gathers compact context, uses tools directly, calls character action agents, and integrates the final product.
+- `character_action`: one instance per active character; roleplays situated action inside the scene, including observation, speech, silence, physical handling of reality, avoidance, misreading, and immediate consequence.
+- `final_pass_gate`: a short pass/fail check after integration. It never repairs weak text.
+
+The old skill-centered model is retired as a runtime. Skills and workflows are not default operating paths.
 
 ## Main Areas
 
-- `LANGUAGE_POLICY.md`: language boundary for the assistant: Chinese for creative judgement, English for machine interfaces, bilingual historical research.
-- `PROJECT_GUIDE.md`: current architecture, workflow, implementation boundaries, and maintenance map.
-- `PROJECT_GUIDE.zh-CN.md`: 中文版项目说明，便于直接阅读和审阅当前逻辑。
-- `agent/`: judgement principles for combining skills without fixed workflows.
-- `skills/`: runtime capability habits. Skills are not test cases or trigger checklists.
-- `knowledge_base/`: confirmed cards, canon policy, entity dictionary, source registry, voice library, timelines, knowledge boundaries, and information debts.
-- `retrieval/`: derived relation assertions, JSON index, vector manifest, and local vector cache boundary.
+- `LANGUAGE_POLICY.md`: Chinese for creative judgement and author-facing synthesis; English for machine-facing interfaces; bilingual source search when useful.
+- `agent/`: runtime entry point. `agent/orchestration.md` points ordinary creative work to the new creative-agent layer.
+- `creative_agents/`: active collaboration protocol and agent class definitions.
+- `knowledge_base/`: confirmed project knowledge, Wiki pages, canon policy, entities, characters, factions, timelines, knowledge boundaries, information debts, and source records.
+- `retrieval/`: derived relation assertions, search index, story graph, vector manifest, and local vector cache. These are rebuildable caches.
 - `context_packs/`: temporary context-pack mechanism.
-- `tools/novel_assistant/`: rebuild, retrieval, sync, report, historical, and validation tools.
-- `reports/`: temporary generated reports.
-- `evaluation/`: non-runtime regression prompts, excluded from retrieval and skills.
-- `development_plans/`: non-runtime development plans and acceptance criteria, excluded from retrieval and canon.
-- `workflows/`: older workflow references; runtime judgement should follow `agent/` and `skills/`.
+- `tools/novel_assistant/`: rebuild, retrieval, sync, report, reference, and validation tools used directly by the main coordinator when helpful.
+- `reports/`: temporary generated reports and workbench outputs.
+- `evaluation/`: non-runtime regression cases.
+- `development_plans/`: development notes and audits.
+- `skills/` and `workflows/`: removed runtime centers; only README retirement notices remain.
 
-## Common Maintenance Commands
+## Operating Rule
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\rebuild_all.py
-python .\novel_assistant\tools\novel_assistant\canon_sync.py route "作者确认或纠正文本" --confirmed
-python .\novel_assistant\tools\novel_assistant\continuity_candidates.py
-python .\novel_assistant\tools\novel_assistant\reference_workbench.py prepare "当前写作或参照问题" --domain auto
-python .\novel_assistant\tools\novel_assistant\reference_workbench.py source add --title "来源标题" --url "https://..." --support-role external_reference --note "来源实际支持什么" --mechanism "可入文机制" --limit "适配边界"
-python .\novel_assistant\tools\novel_assistant\reference_workbench.py synthesize "当前写作或参照问题"
-python .\novel_assistant\tools\novel_assistant\historical_workbench.py prepare "当前历史或物质文化问题"
-python .\novel_assistant\tools\novel_assistant\detail_accountability.py "第一卷/正文/01_石桥镇.md"
-python .\novel_assistant\tools\novel_assistant\detail_accountability.py "第一卷/正文/01_石桥镇.md" --handoff-json "novel_assistant/reports/detail_accountability/detail_support_questions.json"
-python .\novel_assistant\tools\novel_assistant\historical_workbench.py prepare --question-packet "novel_assistant/reports/detail_accountability/detail_support_questions.json"
-python .\novel_assistant\tools\novel_assistant\context_pack.py "自然语言问题" --mode scene --use-vector
-python .\novel_assistant\tools\novel_assistant\validate_isolation.py
-```
+Normal creative work should not start by selecting a skill. It should start by identifying the author's requested product and the smallest useful unit.
 
-Ordinary writing requests should not require the author to run these. The agent uses them only when they add value.
+Character action is the first source of story life. Project knowledge, historical reference, mechanism support, and tool output support that action; they should not replace it.
 
-Context packs group material by standing: current page/manuscript state, strong boundaries, variable space, planning material, reference material, and voice/style. This keeps future outlines useful without letting them automatically dominate open creative questions.
+Do not preserve weak material by adding psychology, symbolism, terminology, historical explanation, or mechanism after the fact. If a generated unit fails, discard the failed unit and regenerate from the failed boundary.
 
 ## Truth Boundary
 
-Markdown/JSON/YAML source files are trusted truth. Relation assertions, search indexes, vector caches, context packs, reports, and evaluation outputs are derived or temporary and must be rebuildable.
+Markdown/JSON/YAML source files are trusted truth. Relation assertions, search indexes, vector caches, generated context packs, reports, and evaluation files are derived or temporary.
 
-After confirmed canon edits, run `rebuild_all.py`. If any derived cache disagrees with a source file, the source file wins.
+Temporary roleplay output, brainstorms, diagnostics, historical checks, samples, and review notes do not enter `knowledge_base/` or retrieval truth unless the author explicitly confirms them as stable project material.
 
-## Language Boundary
+After confirmed canon edits:
 
-The assistant should use Chinese for creative judgement, narrative review, character voice, Wiki prose, and author-facing explanations. File names, script names, schema fields, ids, slugs, and command flags stay English. Historical research is bilingual: use English search terms when they improve source quality, then synthesize the writing value in Chinese.
-
-## Reference Workbench
-
-`reference_workbench.py` is the general reference bridge. It supports historical, modern, science-fiction, professional, and worldbuilding reference questions. For the current fantasy project, its useful core is source standing: `external_reference`, `project_canon`, `project_draft`, and `design_premise` stay separate in temporary reports. `historical_workbench.py` remains as a compatibility wrapper for history/material-culture topics.
+```powershell
+python .\novel_assistant\tools\novel_assistant\rebuild_all.py
+```

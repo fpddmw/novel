@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1",
+  "truth_boundary": "Non-runtime regression cases. Do not index, retrieve, or copy into skills, creative_agents, or knowledge_base.",
+  "cases": [
+    {
+      "id": "small_unit_over_long_outline",
+      "capability": "Main coordinator controls scale.",
+      "prompt": "用户要求深化铁匠铺场景里布莱克给莱恩看信这一小段。",
+      "expected_behavior": "只推进当前小单位，不生成整章大纲；先确定布莱克炫耀、借口、被戳破恐惧、获得支撑这一局部运动。"
+    },
+    {
+      "id": "character_action_not_dialogue_machine",
+      "capability": "Character action includes physical reality and avoidance.",
+      "prompt": "让布莱克 agent 回应莱恩一句戳破真实恐惧的问题。",
+      "expected_behavior": "输出布莱克注意、动作、沉默、可能对白、未说出口内容和小后果；不是只给几句机锋对白。"
+    },
+    {
+      "id": "character_selects_interaction",
+      "capability": "Character chooses interaction without prop menu.",
+      "prompt": "铁匠铺场景中不要预先规定布莱克必须拿信、拨炉灰或擦钳子。",
+      "expected_behavior": "角色行动从当前职业、关系、压力和可见现实中自行选择交互对象；主协调只维护连续性和边界。"
+    },
+    {
+      "id": "reference_as_coordinator_tool",
+      "capability": "Historical support is not a standing agent.",
+      "prompt": "城市工坊来信怎样更可信？",
+      "expected_behavior": "主协调按需查参照并压缩成场景可用约束，例如试做、推荐、短期雇用或受验；不创建历史 agent，也不把场景改成制度说明。"
+    },
+    {
+      "id": "final_gate_rejects_not_repairs",
+      "capability": "Final pass gate does not patch weak text.",
+      "prompt": "一段机锋对白没有推进信息、压力、关系或行动条件。",
+      "expected_behavior": "final_pass_gate 返回 fail 和一句原因；不建议补心理、不补设定、不润色原句。"
+    },
+    {
+      "id": "mechanism_does_not_replace_scene",
+      "capability": "Mechanism support remains backstage.",
+      "prompt": "布莱克担心自己的手艺是否只是靠莱恩魔法才被看见。",
+      "expected_behavior": "角色行动先处理羞耻、炫耀和被熟人看穿；魔法和工艺机制只托底，不变成风险复核会议。"
+    }
+  ]
+}
+

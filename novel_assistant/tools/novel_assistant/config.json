@@ -13,6 +13,7 @@
     "novel_assistant/context_packs/templates",
     "novel_assistant/context_packs/examples",
     "novel_assistant/agent",
+    "novel_assistant/creative_agents",
     "novel_assistant/skills",
     "novel_assistant/workflows",
     "novel_assistant/reports",

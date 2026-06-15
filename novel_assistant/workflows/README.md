@@ -1,11 +1,15 @@
-# Legacy Workflows
+# Removed Runtime Workflows
 
-本目录保留早期写作工作流文档，供回看旧流程和提示格式时参考。
+The former workflow prompt files have been removed from the active tree after the creative-agent migration. The checkpoint commit before this cleanup preserves their last version if historical recovery is ever needed.
 
-当前项目的主定位已经升级为“创作助手 agent 及能力库”：
+This directory is no longer a runtime instruction source, recommended prompt format library, or required path for ordinary creative writing requests.
 
-- agent 调度说明见 `novel_assistant/agent/orchestration.md`。
-- 独立 skills 见 `novel_assistant/skills/`。
-- 用户可以自然提问，不需要说“按某某工作流”。
+Runtime work now follows:
 
-旧 workflows 不再被视为强制流程。agent 可以吸收其中有用的写作纪律，但应优先按 `agent/` 和 `skills/` 的组合原则工作。
+- `novel_assistant/agent/orchestration.md`
+- `novel_assistant/creative_agents/collaboration_protocol.md`
+- `novel_assistant/creative_agents/main_coordinator.md`
+- `novel_assistant/creative_agents/character_action.md`
+- `novel_assistant/creative_agents/final_pass_gate.md`
+
+Do not add new runtime workflows here.
