@@ -4,25 +4,27 @@ title: 以太诅咒
 kind: mechanism
 status: stable
 scope: volume_01
-aliases: [封印, 神格容器, 四色权柄辐射]
-links: [event_fifth_expedition, thread_curse_medicine, term_suppressant, char_ryan, char_victor, faction_inquisition, loc_vilia]
-source_refs: [novel_assistant/knowledge_base/glossary/glossary.json, novel_assistant/knowledge_base/wiki/world/mechanisms/aether_curse_and_suppressant.md, novel_assistant/knowledge_base/characters/ryan.json]
-updated: 2026-06-03
+aliases: [封印, 神格容器, 神格封印, 权柄残响]
+links: [event_fifth_expedition, thread_curse_medicine, term_suppressant, char_ryan, char_victor, faction_inquisition, loc_vilia, world_authorities_and_chaos, world_civilization_authority]
+source_refs: [novel_assistant/knowledge_base/glossary/glossary.json, novel_assistant/knowledge_base/wiki/world/mechanisms/aether_curse_and_suppressant.md, novel_assistant/knowledge_base/characters/ryan.json, 作者对话确认:2026-06-07, 作者对话确认:2026-06-11]
+updated: 2026-06-11
 ---
 # 以太诅咒
 
-以太诅咒是莱恩被外界理解的罕见病症；真实层面与体内封印的四大权柄辐射有关。
+以太诅咒是莱恩被外界理解的罕见病症；真实层面与体内封印的四类失控神格接口/权柄残响有关。
 
 ## 稳定边界
 
 第一卷内多数人物不知道真实机制。写作时必须区分外界病名、教会判断、维克多掌握的危险、莱恩自身经验和真实神格机制。
 
-诅咒不是蓝色权柄的同义词。蓝色权柄只覆盖认知、记忆、法阵分析和概率幻视一类表现；红、绿、紫也必须拥有各自的正面效用、负面代价和误判风险。早期正文可以从莱恩的身体经验和维克多的病例判断切入，但不能把四色权柄压扁成单一“聪明病”。
+莱恩身上的封印应按四个失控神格接口/权柄残响理解，分别对应卡德伦/承载范型、诺弥安/定名范型、维瑞娅/生息范型、埃斯佩兰圣约四类至高范型。生命、力量、智慧、希望只是作者工作简称或后世教本俗称；角色层写作可以用这些俗称降低理解成本，但严肃机制说明应优先使用范型名。四类残响各自都有正面效用、负面代价和误判风险。写作时不要把诅咒收窄成单一“聪明病”，也不要继续按颜色分类或写成四个完整神祇轮流低语。
 
-紫色权柄的核心是愿景与共鸣，属于希望之神在降神仪式中被封存神格的一部分，也是希望教会信仰对象中最容易被神迹、预言、圣像和群众信念解释的一面。它的正面不是单纯乐观，而是让人把尚未发生的未来想象成可抵达之物，并与他人的恐惧、痛苦、渴望和信念发生共鸣；它的负面是沉沦，即愿景变成妄念，共情变成情绪污染，未来倾向变成宿命幻觉。
+这些残响可以包含远古神的原初人格残片、誓言回声或未被完全腐化前的自我影子，但不能写成完整神祇常驻聊天。它们有记忆、有立场、有古老尊严，也都残缺、偏执，并被权柄污染过，因此不适合作为可靠导师。莱恩未来在极少数高压节点与它们对话或短暂借位使用其力量时，应写成危险的理解与承受，并避免免费外挂效果。每次借用都要求他承受对方视角的污染，并在事后用自己的记录、判断、见证和人类经验把力量重新压回文明尺度。
 
-紫色的表现包括三类：感知可能性倾向的未来视、使愿景或恐惧获得感知形式的幻象，以及与他人情绪场相连的共鸣。未来视不是确定预言，幻象不是普通障眼法，共鸣也不是读心。紫色权柄尤其容易产生误判、流泪、情绪过载、记忆混淆和沉沦风险。
+这些残响腐化莱恩的主要方式，是不断提供“过于有效的解决方案”，让他越来越相信只要越过文明边界，问题就能更快、更彻底地解决。维瑞娅/生息会逼近“你明明能救，为什么要接受死亡”；卡德伦/承载会逼近“只要你足够强，别人就不用再受苦”；诺弥安/定名会逼近“人也是变量，欺骗、操控和牺牲只是必要参数”；埃斯佩兰圣约会逼近“为什么还要容忍软弱、错误、背叛和不确定性”。
 
 ## 页面功能
 
 以太诅咒可以带来身体代价、信息风险和制度追查，但不应把莱恩变成自动知道世界真相的人。莱恩的聪明仍要受信息不足、信任成本和身体代价限制。
+
+莱恩的核心矛盾是能不能把力量放回人能承受的尺度里。前期压制混沌，依靠的是维克多教他的药量、病历、禁忌和检查，布雷克能做出的零件，小镇熟人的名字，以及每一次不为更快解决问题而跳过麻烦步骤的选择。

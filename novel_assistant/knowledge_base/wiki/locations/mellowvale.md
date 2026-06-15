@@ -5,9 +5,9 @@ kind: location
 status: stable
 scope: volume_01
 aliases: [醇谷镇, 戴拉蒙男爵领]
-links: [faction_wayne, faction_second_prince, faction_inquisition, char_sylvia, char_clement, char_lorenz, world_eastern_trade_routes, world_eastern_mage_ecology]
-source_refs: [novel_assistant/knowledge_base/entities.json, novel_assistant/knowledge_base/chapter_plans/volume_01.json, 第一卷/后续章节规划.md, 作者对话确认:2026-06-06]
-updated: 2026-06-06
+links: [faction_wayne, faction_second_prince, faction_inquisition, char_breke_dellamon, char_sylvia, char_clement, char_lorenz, world_eastern_trade_routes, world_eastern_mage_ecology]
+source_refs: [novel_assistant/knowledge_base/entities.json, novel_assistant/knowledge_base/chapter_plans/volume_01.json, 第一卷/后续章节规划.md, 作者对话确认:2026-06-06, 作者对话确认:2026-06-07]
+updated: 2026-06-07
 ---
 # 醇谷
 
@@ -18,6 +18,7 @@ updated: 2026-06-06
 - 醇谷不是空壳小镇，而是 [[world_eastern_trade_routes|东境商路]] 上的北方门户和前线互市口岸。
 - 它不是十字堡那样的大城市；十字堡负责总关税、商会信用、主教座堂、城市仓储和大额文书，醇谷负责草原接触、初检、初税、临时仓储、马市、粮草补给和互市日常秩序。
 - 醇谷的繁荣来自互市条约、戴拉蒙家的封建执行权、侯爵巡防体系和草原贸易，不是天然商业自治。
+- 醇谷男爵府由 [[char_breke_dellamon|布雷克男爵]] 和仍在世的男爵夫人共同支撑：男爵负责对外军务、城防和公开承诺，夫人维持婚礼接待、家仆、账目细部、伤员安置和镇民人情。
 - 第一卷危机不应写成“醇谷什么都没有”，而应写成一个繁荣过、专业化过、但现金流和维护预算正在断裂的边境系统被撬开。
 - 醇谷没有常驻强法师，但有教堂低阶神术、旧防护设施、互市巡检记录和侯爵体系内的奥术维护传统；财政危机后断档的是这套 [[world_eastern_mage_ecology|奥术维护系统]]。
 
@@ -28,6 +29,8 @@ updated: 2026-06-06
 醇谷应有货栈、粮仓、门楼、镇卫、互市登记处、马市、草原商人停留区、翻译、牙人、契约书记员、教堂和旧防护设施。这些东西不是装饰，而是让二皇子代理人、洛伦兹、涤罪庭、铁穆耳和混沌熊线能钻缝进入的制度表面。
 
 醇谷承担风险和日常执行，十字堡掌握账本、大钱和帝国文书。经济危机中，醇谷可以仍然看起来有人流、货物和婚礼热闹，但现金流、信用和维护预算已经被十字堡层面的关税改道、债权控制和文书压力抽空。
+
+戴拉蒙家的日常治理不应写成单人军营。布雷克男爵在军务和公开事务中必须冷硬可依靠，但他在人际关系里有心软的一面；男爵夫人看见家内、账目、婚礼和镇民生活的软压力。两者合起来，醇谷才像一个仍在生活、仍在硬撑的边境共同体。
 
 魔法层面也按同样逻辑处理：醇谷不是完全没有魔法，而是没有全天候专业法师覆盖。克莱芒的低阶神术、旧防护设施和侯爵奥术巡检记录构成日常安全表面；一旦巡检排期、分摊费用、旧设施复核和教区支援断档，混沌熊、预埋以太锚点和北墙维护问题才会在婚礼前后同时暴露。
 

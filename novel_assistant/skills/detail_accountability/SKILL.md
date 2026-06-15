@@ -18,6 +18,10 @@ Accountability does not require full exposition. The agent may need to design or
 
 Before preserving an attractive detail in sample prose, decide its exposure level. Some details can remain ordinary background, some should become a visible trace of a larger practice, and some are too pointed to appear without later consequence. The more the prose singles a detail out, the more carefully the visible part must match the viewpoint's knowledge, mistake, or practical use.
 
+Apply a harder gate to devices, technical terms, institutional procedures, ritual implements, medicines, weapons, marks, documents, and professional tools. These details often look credible because they have a name or material texture, but a name is not support. Before preserving one, understand who makes or maintains it, how a user operates it, what risk or cost it reduces, what error it exposes, and what would happen without it. If those answers do not exist, the repair may require `mechanism_grounding` rather than another decorative detail.
+
+For instruments and procedure-bearing objects, visibility should come from function. A board, ring, seal, dose, gauge, ledger, charter, needle, token, or sign should change what a character can do, see, prove, hide, misread, pay, or diagnose. If it only signals "this world is detailed", it is not earning its weight.
+
 Do not turn this into a visible checklist for the author. Use it internally when generating sample prose, proposing story directions, reviewing narrative execution, or checking continuity. The visible answer should only mention the few details whose visible weight would change the creative decision.
 
 ## Material Sense

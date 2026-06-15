@@ -1,5 +1,12 @@
 # Agent Layer
 
-The agent layer coordinates `novel_assistant/skills/` as judgement lenses for long-form creative collaboration.
+The agent layer now delegates ordinary creative work to `novel_assistant/creative_agents/`.
 
-Use `orchestration.md` as the operating guide. The assistant should infer the page problem, gather only context that can change the answer, compare viable creative paths, question weak premises when needed, keep temporary exploration out of canon, and synchronize only after explicit author approval.
+Read `orchestration.md` for the runtime entry point. The old skill-centered model has been retired: skills may remain as archived craft notes or tool references, but they no longer define the default writing workflow.
+
+Runtime summary:
+
+- main coordinator controls target, context, tool use, pace, and integration;
+- character action agents create situated character behavior;
+- final pass gate accepts or rejects the current unit without repairing it.
+

@@ -5,9 +5,9 @@ kind: secret_object
 status: stable
 scope: volume_01
 aliases: [圣躯遗骸, 圣骸粉末, 老教皇遗骸粉末, 彼得二世残灰]
-links: [event_fifth_expedition, term_suppressant, char_anastasius, faction_southern_diocese, term_aether_curse]
-source_refs: [设定相关/00_B_Divine_Magic.md, 设定相关/01_B_The_Church.md, 设定相关/04_B_Church_Politics.md]
-updated: 2026-06-02
+links: [event_fifth_expedition, term_suppressant, char_anastasius, faction_southern_diocese, term_aether_curse, world_civilization_authority]
+source_refs: [设定相关/00_B_Divine_Magic.md, 设定相关/01_B_The_Church.md, 设定相关/04_B_Church_Politics.md, 作者对话确认:2026-06-07, 作者对话确认:2026-06-11]
+updated: 2026-06-11
 ---
 # 圣躯残灰
 
@@ -16,6 +16,10 @@ updated: 2026-06-02
 ## 药剂功能
 
 圣躯残灰是抑制药剂有效的核心基质。普通药材、药剂学或维克多的医学能力不能复制它。二十一瓶稳定剂是莱恩开局阶段有限且不可再生的行动压力。
+
+圣躯残灰来自第五次远征降神仪式的爆心：在那里，埃斯佩兰神格、三大腐化神格残响、莱恩灵魂和仪式容器发生失控合流。残灰保留了极少量可用的边界稳定性，能够帮助抑制药剂暂时压住莱恩体内神格接口的整体失稳风险。
+
+圣躯残灰在 [[world_civilization_authority|文明权柄]] 线中的作用，是边界晶核或第一枚文明证据。彼得二世在最接近神、最接近绝对救赎的一刻理解了埃斯佩兰的腐化，并作为凡人拒绝了神的终极方案。这个选择为残灰留下了“人类拒绝神性绝对化”的边界性质：它为莱恩维持人类身体和日常秩序提供初始锚点，让文明权柄有机会活到发芽。
 
 ## 信息边界
 

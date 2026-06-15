@@ -5,21 +5,23 @@ kind: object
 status: stable
 scope: volume_01
 aliases: [药剂, 二十一瓶药剂, 老主教药剂]
-links: [event_fifth_expedition, thread_curse_medicine, term_aether_curse, char_ryan, char_victor, char_anastasius, faction_southern_diocese]
+links: [event_fifth_expedition, thread_curse_medicine, term_aether_curse, char_ryan, char_victor, char_anastasius, faction_southern_diocese, term_sacred_ashes]
 source_refs: [novel_assistant/knowledge_base/glossary/glossary.json, novel_assistant/knowledge_base/info_debts/volume_01.json, novel_assistant/knowledge_base/wiki/world/mechanisms/aether_curse_and_suppressant.md]
-updated: 2026-06-01
+updated: 2026-06-07
 ---
 # 抑制药剂
 
 抑制药剂是阿纳斯塔西奥斯通过私人封包链交给维克多、用于维持莱恩身上异常边界的稳定剂。第二章后确认剩余二十一瓶。
 
-它有效不是因为普通药剂配方高明，而是因为核心基质来自第五次远征降神仪式后秘密封存的极少量圣躯残灰。这个真相不对维克多和莱恩公开；他们只知道它是罕见以太诅咒或高阶以太事故后的稳定用药。
+药剂的有效性来自核心基质：第五次远征降神仪式后秘密封存的极少量圣躯残灰。这个真相不对维克多和莱恩公开；他们只知道它是罕见以太诅咒或高阶以太事故后的稳定用药。
 
 ## 稳定功能
 
 药剂维持莱恩开局阶段的日常秩序。断供迫使维克多和莱恩做选择，并把“离开石桥镇”从冒险愿望变成现实压力。
 
 药剂不可复制。维克多可以按旧法保存、计量和使用成品稳定剂，但不知道圣躯残灰来源，也不能靠普通药材或药剂学重新制备。
+
+药剂稳定的是莱恩体内失控神格接口/权柄残响的整体边界。它让这些残响暂时维持在可被人类日常秩序管理的尺度里。维克多采用医学流程、剂量、病例和检查，是因为他是医生，医学是莱恩在石桥镇生活中的具体照料外壳；它不等同于文明权柄本身，也不应和记录、学习、见证、誓言、法律、工艺等文明边界并列成同一层来源。断供意味着文明化边界失效，而不是普通病程加重。
 
 ## 公共可见性
 

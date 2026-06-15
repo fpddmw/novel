@@ -14,6 +14,8 @@ Before adding texture, identify the main story process of the scene: the visible
 
 Before turning a plan into prose, decide the narrative weight of the scene. Identify what should be dramatized as current action, what can be summarized directly, what relationship or background must be explained quickly, and which few details are worth grounding as texture anchors. Do not convert every useful fact into a step-by-step action chain. Procedural precision is valuable when causality, craft, medicine, logistics, law, or space needs it; otherwise it can make prose stiff and mechanical.
 
+Before drafting a demonstration scene, classroom scene, battle use, ritual, technical procedure, legal procedure, medical procedure, or institutional routine, check that the underlying mechanism is already grounded. The sample should demonstrate a known principle, not invent one by performance. Know what principle the scene is meant to show, whether that principle has been defined clearly, what every conspicuous tool does, how a failed attempt reveals the mechanism, and what visible evidence lets a character judge success or error. If those answers are missing, stop and return to mechanism design instead of drafting a vivid but hollow example.
+
 Before drafting close to a character, set the point-of-view information boundary. For every explanatory sentence or interpretive beat, ask whether the current viewpoint can know it now, would think in that shape under the present pressure, and has any reason to spend attention on it. If the answer is no, change the prose route: turn the truth into an observable trace, a partial inference, a mistaken reading, a physical cost, a practical question, or a later withheld explanation.
 
 The author or agent may know the full mechanism behind a detail, institution, object, or danger. The current viewpoint does not automatically know it, and the reader does not always need it yet. Use backstage design to keep the sample coherent; use viewpoint-limited evidence to write the scene.
@@ -33,6 +35,8 @@ Before delivery, revise the sample against common generated-text weaknesses. Loo
 Run a POV pass before delivery. Remove or reroute lines where the narration borrows author knowledge, future payoff, institutional design, or another character's motive without a viewpoint-accessible source. If an explanation is necessary for the reader but unavailable to the viewpoint, anchor it in a document, object, routine, public rule, overheard phrase, visible reaction, or constrained summary that the viewpoint could plausibly encounter.
 
 Also look for unearned significance. A vivid line, named symbol, odd mark, ceremonial habit, distinctive object, or historical-looking custom can accidentally become a promise. Do not solve this by telling the author it is temporary inside the prose. Either make it belong to the world and the scene's logic, or cut it from the sample.
+
+For mechanism demonstrations, run one final failure pass. A good demonstration usually makes failure legible: the wrong mark darkens, the tool heats, the legal form is rejected, the patient worsens for a specific reason, the formation breaks at a visible stress point, or the spell misroutes through a known channel. If failure is arbitrary, purely spectacular, or diagnosable only because the narrator explains it, the scene is not ready.
 
 This repair should happen before the author sees the sample. The visible answer should not become a long self-review unless the author asked for that.
 

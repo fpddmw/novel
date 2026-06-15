@@ -5,9 +5,9 @@ kind: faction
 status: stable
 scope: volume_01
 aliases: [异端审判庭, 审判官, 教廷审判庭]
-links: [char_ryan, char_victor, loc_steinbruck, loc_staernheim, loc_mellowvale, term_aether_curse]
-source_refs: [novel_assistant/knowledge_base/factions/factions.json, 设定相关/04_B_Church_Politics.md, 第一卷/正文/04_石桥镇间章.md]
-updated: 2026-06-01
+links: [char_ryan, char_victor, loc_steinbruck, loc_staernheim, loc_mellowvale, term_aether_curse, world_authorities_and_chaos]
+source_refs: [novel_assistant/knowledge_base/factions/factions.json, 设定相关/04_B_Church_Politics.md, 第一卷/正文/04_石桥镇间章.md, 作者对话确认:2026-06-11]
+updated: 2026-06-11
 ---
 # 涤罪庭
 
@@ -19,6 +19,14 @@ updated: 2026-06-01
 
 在石桥镇，它沿阿纳斯塔西奥斯旧封包、圣物调拨、异常病患档案和维克多关系网追查失控风险；在醇谷，它的明面目标是帕索斯与混沌熊。两条线都需要维持信息边界：审判官的专业判断可以强，但不能无因全知。
 
+## 神学风险
+
+涤罪庭不应被写成全员自知的邪神崇拜者。普通成员真心相信自己信奉埃斯佩兰/圣主，也真心认为自己在保护人类。他们见过混沌异端的真实恐怖，所以会相信“宁可残酷，也不能放任污染”。
+
+危险在于强硬派神学天然容易与腐化希望共鸣：希望、救赎、秩序、净化这些词不变，但含义越来越冷。温和派说希望是让人继续活下去；强硬派会说希望是让世界不再有堕落可能。少数高层或秘社即使意识到差异，也不会承认“我们信另一个神”，而会说温和派误解了神，自己侍奉的才是神最后显露的真实意志。
+
+因此涤罪庭既真实地保护人类免受混沌侵蚀，也真实地携带制度滑坡风险。越是恐惧混沌，越想彻底净化，越容易靠近圣约范型的腐化面“妄念”。
+
 ## 第一卷用途
 
 第一章不让涤罪庭直接进镇，只通过最后封包的异常抵达显示旧保护链断裂。第三章，施塔恩海姆的便装核验构成莱恩入队危机。第四章，涤罪庭进入石桥镇并确认采购可能是脱身。第八至十一章，阿尔德里克处理混沌熊和预埋以太锚点。
@@ -26,3 +34,5 @@ updated: 2026-06-01
 ## 页面判断
 
 涤罪庭带来的恐惧应来自制度、程序、身份核验和暴力授权，而不只是追杀速度。
+
+写涤罪庭时，不要让真实神迹自动证明他们完全正确。神意不等于神力；强硬派触碰到圣约范型，只能证明他们接入了某种权柄通路，不能证明他们没有误读、污染或越界。

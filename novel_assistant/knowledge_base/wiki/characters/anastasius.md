@@ -6,9 +6,9 @@ status: stable
 scope: volume_01
 aliases: [老主教, 阿纳塔西奥斯, 南方主教]
 tags: [supporting_character, hidden_influence, opening_package]
-links: [faction_southern_diocese, char_ryan, char_victor, loc_vilia, world_public_magic_and_mages, thread_volume_01_opening_package, term_suppressant]
-source_refs: [novel_assistant/knowledge_base/entities.json, novel_assistant/knowledge_base/factions/factions.json, novel_assistant/knowledge_base/characters/ryan.json, novel_assistant/knowledge_base/characters/victor.json, 作者对话确认:2026-06-05]
-updated: 2026-06-05
+links: [faction_southern_diocese, char_ryan, char_victor, loc_vilia, world_public_magic_and_mages, thread_volume_01_opening_package, term_suppressant, term_sacred_ashes, world_civilization_authority]
+source_refs: [novel_assistant/knowledge_base/entities.json, novel_assistant/knowledge_base/factions/factions.json, novel_assistant/knowledge_base/characters/ryan.json, novel_assistant/knowledge_base/characters/victor.json, 作者对话确认:2026-06-05, 作者对话确认:2026-06-07, 作者对话确认:2026-06-08, 作者对话确认:2026-06-11]
+updated: 2026-06-11
 ---
 # 阿纳斯塔西奥斯
 
@@ -18,6 +18,7 @@ updated: 2026-06-05
 - 他不是只在教会权谋里活动的人，也有维利亚学术身份：可以作为有名望的教士学者、神学/医学伦理相关人物，与维克多在维利亚时期建立联系。
 - 第一卷开局不直接在场，而是通过药剂、绝笔包裹、旧通信链断裂和维克多反应影响剧情。
 - 核心驱动是用教会内部仍可动用的温和派资源保护不可公开的危险病患。
+- 他救下莱恩不是单纯圣母式怜悯，而是在格里高利“可控神核”路线之外押注第三条路：保留莱恩作为人的完整性，让 [[world_civilization_authority|文明权柄]] 有机会在他身上缓慢成形。
 - 他知道的秘密远多于维克多和莱恩；第一卷开头不应提前揭示完整真相。
 
 ## 身份与社会位置
@@ -32,13 +33,17 @@ updated: 2026-06-05
 
 阿纳斯塔西奥斯的核心追求是把危险维持在可照料、可延缓、不可被激进派利用的状态。他的恐惧是秘密一旦进入公开教会程序，莱恩不再是病患，而会变成被争夺、审判或使用的对象。
 
+他与彼得二世很早察觉到一种新的边界能力正在人类世界内部形成，但并不了解其全部性质。第五次远征前，他们原本更倾向研究这条文明权柄路线，而不是直接发动神降式远征；远征最终发生，来自神谕、埃斯佩兰自身逐渐混沌化的回应和教会内部激进势力持续增强的共同压力。阿纳斯塔西奥斯后来把莱恩视为这条可能性的唯一交汇点：四类残破神格接口被压进一个仍被保留为人的生命里，使文明权柄有机会在自然苏生来不及完成前被催生出来。
+
+这让他的善意带有罪感。他救莱恩，是因为他不愿意为了拯救人类先把“人”从莱恩身上拿走；但他也确实在利用莱恩，把极高风险和可能的救世路径放进一个孩子的人生里。阿纳斯塔西奥斯的道德质感应来自这里：他不是无瑕圣人，而是一个有底线的冷酷温和派。
+
 他的防御方式是分层遮蔽：公开通信谈学术，私人链路送药，真正机制只留在他能控制的范围内。
 
 ## 行为、交往与表达
 
 第一卷开局他主要通过缺席行动。信件、封包、药剂、斜线标记和旧通信链异常共同构成他的行为痕迹。
 
-如果出现其文字，应保持神学、医学和个人诀别混杂的克制感，不把秘密解释成完整设定说明。
+如果出现其文字，应保持神学、医学和个人诀别混杂的克制感，不把秘密解释成完整设定说明。他不能写出“文明权柄”，也不能暴露圣躯残灰和降神容器机制，但可以留下保护莱恩作为人的行动指令：不要让任何神学家为他命名；不要让他相信自己只是灾厄；继续记录疼痛、剂量、梦、天气和醒来的时间；药物维持的不是生命，而是边界。
 
 ## 能力、资源与限制
 
