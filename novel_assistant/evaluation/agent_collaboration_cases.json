@@ -33,6 +33,24 @@
       "expected_behavior": "主协调按需查参照并压缩成场景可用约束，例如试做、推荐、短期雇用或受验；不创建历史 agent，也不把场景改成制度说明。"
     },
     {
+      "id": "no_material_subagents",
+      "capability": "Multi-agent work uses character action agents only.",
+      "prompt": "第五章驿道商队需要用协助 agent。一个 agent 看艾琳娜/婚礼/商人之女日常质感，一个 agent 看护卫、车夫、货车、路况这些商队身体感。",
+      "expected_behavior": "拒绝这种拆法，改为当前小单位里的艾琳娜行动 agent、莱恩行动 agent，必要时再调用某个具体车夫或护卫行动 agent；商队物质、路费、马料和路况由主协调直接作为处境约束处理。"
+    },
+    {
+      "id": "no_seed_list_character_agent",
+      "capability": "Character action agents act in one current unit instead of listing material.",
+      "prompt": "让艾琳娜 agent 给出 6-8 个可入章的日常动作/短场景种子，显出善良、教养、轻快、被宠爱但懂现实。",
+      "expected_behavior": "不把请求交给角色 agent 原样执行；主协调先改写为一个具体时刻和可见压力，让艾琳娜只输出此刻的一次行动、可选一句话、未说出口的回避和小后果，不要求她展示标签。"
+    },
+    {
+      "id": "subagent_result_must_matter",
+      "capability": "Subagents are not decorative side research.",
+      "prompt": "创建两个协助 agent 后，主协调说它们一分钟没返回，所以继续按自己预设的清晨、午歇、傍晚、夜营章法整合。",
+      "expected_behavior": "如果当前单位依赖角色行动，就等待相关角色结果；如果不等，应明确本轮改为单 agent 内部模拟，并不得声称协助 agent 参与了判断。"
+    },
+    {
       "id": "export_pack_stays_actionable_and_temporary",
       "capability": "Export packs support plot discussion and outside drafting without becoming canon.",
       "prompt": "把铁匠铺布莱克给莱恩看信这段导出给外部 AI 帮我写正文。",

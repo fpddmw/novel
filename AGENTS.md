@@ -26,6 +26,14 @@ The runtime has three active agent classes:
 
 Do not create separate standing agents for history, atmosphere, detail, scene, time pressure, information flow, narration, outline, or review. Those are main coordinator responsibilities.
 
+## Multi-Agent Boundary
+
+If multi-agent tools are used for creative work, subagents must be character action agents. A valid creative subagent roleplays one physically present character, or one specific unnamed present person such as a particular driver, guard, innkeeper, clerk, or witness. Do not create atmosphere, scene, detail, history, outline, dialogue, economy, trade-route, body-of-the-caravan, or texture agents.
+
+Before creating any character action subagent, the main coordinator must define one current action-outline unit. Do not ask subagents for 6-10 seeds, option lists, chapter arcs, scene functions, trait displays, or broad daily-life material. Ask for what that person does in this exact moment: what they notice, touch, avoid, say or withhold, how reality pushes back, and what small consequence remains.
+
+If the coordinator asks a character action subagent to participate, its result must matter. Wait for it when the unit depends on that character, or explicitly discard the attempted call and continue as a single-agent internal simulation. Do not create subagents as decorative side research and then proceed with a prewritten chapter plan.
+
 ## Core Creative Principle
 
 Work in the smallest useful unit. A unit may be one exchange, one action consequence, one paragraph turn, one beat, one roleplay response, or one local mechanism decision.

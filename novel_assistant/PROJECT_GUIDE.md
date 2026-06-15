@@ -26,6 +26,8 @@ There are only three active agent classes:
 
 Do not create separate standing agents for history, atmosphere, scene, detail, dialogue, outline, time pressure, information flow, or review. These are main-coordinator responsibilities or direct tool uses.
 
+Multi-agent creative work must use character action agents only. Valid subagents are named active characters or specific present unnamed people, such as a particular driver, guard, innkeeper, clerk, or witness. Do not create material agents for atmosphere, caravan texture, history, dialogue, outline, scene detail, logistics, economy, or route support.
+
 Runtime documents:
 
 - `agent/orchestration.md`
@@ -45,6 +47,8 @@ For ordinary creative work:
 5. It uses tools directly when reference, history, mechanism, continuity, or canon support matters.
 6. It integrates the result into the user's requested product.
 7. The final pass gate accepts or rejects the unit. Failure returns the unit to the coordinator for regeneration, not patching.
+
+If subagents are used, they must receive one concrete current action-outline unit. Do not ask them for 6-10 scene seeds, daily-life texture, trait displays, or chapter arcs. Give a visible pressure and a forbidden boundary, then ask for the character's immediate action, optional line, withheld thought, and small consequence.
 
 Core rule:
 

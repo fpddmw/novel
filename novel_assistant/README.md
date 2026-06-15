@@ -10,6 +10,8 @@ The runtime has been rebuilt around three agent classes:
 
 The old skill-centered model is retired as a runtime. Skills and workflows are not default operating paths.
 
+Multi-agent creative work must use character action agents only. Do not create subagents for atmosphere, caravan texture, history, dialogue, outline, scene detail, logistics, or economy. The coordinator handles those as context, tools, or judgement, then passes only the current situational pressure to the relevant character.
+
 ## Main Areas
 
 - `LANGUAGE_POLICY.md`: Chinese for creative judgement and author-facing synthesis; English for machine-facing interfaces; bilingual source search when useful.
@@ -31,6 +33,8 @@ Normal creative work should not start by selecting a skill. It should start by i
 Character action is the first source of story life. Project knowledge, historical reference, mechanism support, and tool output support that action; they should not replace it.
 
 Do not preserve weak material by adding psychology, symbolism, terminology, historical explanation, or mechanism after the fact. If a generated unit fails, discard the failed unit and regenerate from the failed boundary.
+
+Do not ask character action agents for seed lists or trait displays. Define one current action-outline unit and ask what this person does now.
 
 ## Truth Boundary
 

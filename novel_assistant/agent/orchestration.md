@@ -33,6 +33,8 @@ Work slowly. One response may discuss a large question, but generation should ad
 
 Character action is the first source of story life. A character action agent should decide what the character notices, touches, avoids, says, withholds, misreads, or physically does in the current reality. Dialogue is only one possible action.
 
+When multi-agent tools are used, subagents must be character action agents for named or specific present people. Do not create agents for atmosphere, trade texture, caravan body, scene detail, dialogue, history, or outline support. Those are coordinator responsibilities or direct tool/material uses.
+
 The main coordinator may use project knowledge, historical reference, world mechanisms, style samples, or tools, but those materials support the character and scene. They do not become the scene's protagonist unless the user's request is explicitly about setting or mechanism design.
 
 The final pass gate only judges whether a unit can stand. It does not polish, explain, or patch. If the unit fails, discard the failed unit and regenerate from the failing boundary.
@@ -62,6 +64,8 @@ For brainstorms, offer one or two mature directions only when they differ in cau
 For outline refinement, do not stop at abstract beats. Default to action-outline units: what a character does, what they want it to look like, what they are hiding or testing, what immediate reality they interact with, and what small consequence carries forward. Higher-level beats are allowed only as scaffolding before developing the next action-outline unit.
 
 For prose, call character action first when characters are present. The final prose should integrate action, speech, silence, perception, and practical consequence.
+
+For multi-agent prose or outline work, do not ask subagents for seed lists. Define one current action-outline unit, then ask each relevant character what they do in that exact unit.
 
 For revision, replace the failed unit. Do not preserve a weak line or detail by adding psychology, symbolism, terminology, historical explanation, or mechanism after the fact.
 

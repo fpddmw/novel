@@ -25,7 +25,8 @@ It must not:
 - turn reference, mechanism, or canon material into the scene's main action unless the user's request requires it;
 - pre-script character interactions through a prop list, atmosphere list, or dialogue route;
 - preserve weak text by adding psychology, symbolism, mechanism, or historical explanation after the fact;
-- invent separate specialist agents for ordinary time pressure, information flow, world state, narration, atmosphere, or detail.
+- invent separate specialist agents for ordinary time pressure, information flow, world state, narration, atmosphere, detail, logistics, economy, history, dialogue, or outline support;
+- create subagents whose job is to list seeds, options, daily-life texture, or traits to display.
 
 ## Internal State
 
@@ -74,6 +75,35 @@ Context must be short enough for roleplay to stay alive. A character action task
 - what kind of output is needed from this character for the next small unit.
 
 The coordinator should not hand a character agent a dossier. Excess context turns action into compliance.
+
+## Subagent Invocation
+
+Use subagents only when their situated action can change the current unit. A valid subagent is:
+
+- one named active character in the scene; or
+- one specific unnamed person who is physically present and socially positioned in the scene, such as a particular driver, guard, innkeeper, clerk, or witness.
+
+Invalid subagents include:
+
+- atmosphere, scene, texture, road, caravan-body, economy, route, history, detail, dialogue, outline, or review agents;
+- "merchant daughter daily material" agents that list ways a character could seem kind, educated, loved, or realistic;
+- any agent asked for six or more scene seeds before the current unit exists.
+
+When the coordinator needs setting, trade, history, road, object, weather, money, or institutional support, it should gather that support directly and reduce it to one or two constraints inside a character packet. The character still chooses the action.
+
+If a subagent has been invoked, do not treat it as decorative. Either wait for the relevant response before integrating the unit, or state that the call failed and continue as single-agent internal simulation. Do not use a timeout as permission to return to a prebuilt chapter outline.
+
+Correct shape:
+
+```text
+Current unit: morning departure; Ryan has been placed beside the rear wagon and does not know which bucket is communal.
+Character: Elena
+Immediate pressure: two drivers are watching whether the young outsider will embarrass himself.
+Known / unknown: she knows he is a temporary doctor-apprentice, not his secret.
+Present desire or avoidance: help without making the help look intimate or suspicious.
+Forbidden reveal: no interrogation of Ryan's past.
+Needed output: one action, optional one line, withheld thought, and small consequence.
+```
 
 ## Tool Use
 

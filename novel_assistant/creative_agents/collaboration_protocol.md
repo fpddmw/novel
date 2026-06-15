@@ -18,6 +18,8 @@ Use a slow rhythm for all product types:
 6. Run final pass gate.
 7. If failed, discard the unit and regenerate from the failed boundary.
 
+The coordinator may hold a loose chapter direction privately, but it must not ask subagents to fill a whole chapter day, a sequence of time blocks, or a list of scene seeds. Multi-agent work begins only after the current unit is concrete.
+
 ## Product Types
 
 The same collaboration core supports:
@@ -53,6 +55,11 @@ Do not:
 - generate a long outline from a small prompt;
 - stop outline work at abstract beat labels when the user needs actionable scene material;
 - split every concern into a separate agent;
+- create material subagents for atmosphere, scene texture, caravan logistics, economics, history, props, dialogue, narration, or outline support;
+- ask a subagent for seed lists, option lists, scene functions, daily-life texture, or trait demonstrations;
+- give a character action agent labels to display, such as kind, educated, spoiled, brave, suspicious, or comic;
+- let the coordinator prewrite a chapter arc and use subagents only to decorate it;
+- continue as if subagent work mattered when the coordinator has already decided the shape without it;
 - make a scene agent preselect objects that characters must use;
 - create an atmosphere agent that decorates around inert action;
 - let historical or mechanism material become the protagonist of a character scene;
@@ -77,6 +84,18 @@ Recent trigger:
 Forbidden reveal:
 Needed output:
 ```
+
+The packet must name a character or a specific present person. Invalid packet targets include:
+
+- "caravan daily texture";
+- "atmosphere";
+- "road/body-of-the-caravan";
+- "merchant daughter qualities";
+- "history support";
+- "dialogue generator";
+- "outline planner".
+
+If the needed support is material knowledge rather than a person's action, the coordinator should use context, Wiki, reference tools, or its own judgement directly, then compress the result into the character packet.
 
 When the coordinator uses a tool or project source, summarize the result as:
 

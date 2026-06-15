@@ -16,6 +16,7 @@ A unit passes only if:
 - it advances the current local purpose through character action, information movement, pressure, relationship, practical condition, or reader expectation;
 - it does not preserve weak material by adding after-the-fact psychology, symbolism, mechanism, or historical explanation;
 - it does not let reference material, outline inertia, or tool output replace character-driven movement.
+- if multi-agent work was used, the subagents were character-action agents acting in the declared current unit, not material generators or seed-list producers.
 
 ## Output
 
@@ -25,4 +26,3 @@ The gate output should be only:
 - `fail: <one-sentence reason>`
 
 When failing, name the violated boundary. Do not propose a patch. The next action belongs to the main coordinator.
-
