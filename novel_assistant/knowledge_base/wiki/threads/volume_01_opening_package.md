@@ -5,7 +5,7 @@ kind: plot_thread
 status: current_draft
 scope: volume_01
 aliases: [异常包裹, 绝笔包裹, 开局包裹线]
-links: [char_ryan, char_victor, char_toby, loc_steinbruck, thread_curse_medicine, world_post_routes_and_public_news]
+links: [char_ryan, char_victor, char_volume_01_minor_characters, loc_steinbruck, thread_curse_medicine, world_post_routes_and_public_news]
 source_refs: [novel_assistant/knowledge_base/chapter_plans/volume_01.json, novel_assistant/knowledge_base/glossary/glossary.json, 第一卷/正文/01_石桥镇.md]
 updated: 2026-06-01
 ---
@@ -15,7 +15,7 @@ updated: 2026-06-01
 
 ## 当前稿边界
 
-托比将布袋和信送到维克多家。托比只知道自己送了封包和信，不知道内容。布袋异常沉重，信上有深蓝火漆和不归线斜痕。莱恩可以觉得物件奇怪，但在看到后续信件内容前，他没有足够信息判断危险全貌。
+托比将布袋和信送到维克多家。托比只知道自己送了封包和信，不知道内容。布袋异常沉重，信封和封包方式明显不同于普通学术信或日常药材补给。莱恩可以觉得物件奇怪，但在看到后续信件内容前，他没有足够信息判断危险全貌。
 
 这个封包不应表现为常规药剂邮寄。正常药剂通过阿纳斯塔西奥斯私人封包链转交；第一章的异常在于旧保护链已经断裂，最后封包被迫混入普通邮路完成最后一段递送。
 

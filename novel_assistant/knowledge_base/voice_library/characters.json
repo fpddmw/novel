@@ -85,36 +85,6 @@
       ]
     },
     {
-      "id": "char_toby",
-      "name": "托比",
-      "source_refs": [
-        "第一卷/正文/01_石桥镇.md",
-        "第一卷/正文/04_石桥镇间章.md",
-        "novel_assistant/knowledge_base/characters/toby.json"
-      ],
-      "voice_summary": "镇上跑腿孩子的口语，短、急、具体。注意力常在差事、铜板和刚看见的事上。",
-      "typical_reactions": [
-        "送东西后提醒铜板。",
-        "遇到涤罪庭暴力会脸色发白，不会变成英雄或侦探。",
-        "不知道包裹含义，不解释危险。"
-      ],
-      "sample_cues": [
-        "“两样东西。”",
-        "“铜板？”"
-      ],
-      "avoid": [
-        "长句解释世界观。",
-        "突然识破深蓝火漆、不归线或莱恩秘密。",
-        "承担成人政治判断。"
-      ],
-      "interaction_notes": [
-        {
-          "with": "莱恩",
-          "pattern": "熟人式直接，不必客套。"
-        }
-      ]
-    },
-    {
       "id": "char_sylvia",
       "name": "西尔维娅·冯·维恩",
       "source_refs": [

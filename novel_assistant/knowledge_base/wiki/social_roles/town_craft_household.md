@@ -6,7 +6,7 @@ status: stable
 scope: worldbuilding
 aliases: [小镇手工业者, 镇上工匠, 铁匠家庭, 作坊家庭, 手艺人家庭]
 tags: [social_role, craft_network, minor_character_generation, steinbruck_life]
-links: [loc_steinbruck, char_blake, char_ryan, char_victor, world_public_magic_and_mages]
+links: [loc_steinbruck, char_volume_01_minor_characters, char_ryan, char_victor, world_public_magic_and_mages]
 source_refs: [作者对话确认:2026-06-05]
 updated: 2026-06-05
 ---
@@ -14,11 +14,11 @@ updated: 2026-06-05
 
 ## 速读摘要
 
-- 小镇手工业者不是“懂设定的工具人”，而是靠手艺、信用、账本、熟客和家庭劳力维持生计的人。
+- 小镇手工业者不应承担替作者解释设定的功能；他们是靠手艺、信用、账本、熟客和家庭劳力维持生计的人。
 - 他们的行动优先级通常是交货、耐用、账面可解释、不要得罪权力者、不要让家人被卷入麻烦。
 - 他们能成为秘密协作节点，但前提是长期观察、实用验证、契约精神和风险可控；不能默认他们会无条件支持主角。
 - 他们的表达应来自工序、材料、欠账、交期、家人、镇上闲话和对风险的具体估算，不应统一成冷幽默或设定纠错。
-- [[char_blake|布莱克]] 是此类在 [[loc_steinbruck|石桥镇]] 的具体实例，但此类不等于布莱克本人。
+- [[char_volume_01_minor_characters|布莱克]] 是此类在 [[loc_steinbruck|石桥镇]] 的具体实例，但此类不等于布莱克本人。
 
 ## 社会位置
 

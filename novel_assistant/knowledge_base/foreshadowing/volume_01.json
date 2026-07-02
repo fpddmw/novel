@@ -6,11 +6,11 @@
   "volume": "第一卷",
   "threads": [
     {
-      "id": "foreshadow_no_return_package",
-      "name": "深蓝火漆与不归线",
+      "id": "foreshadow_opening_package",
+      "name": "异常封包",
       "introduced": "第一章结尾，托比送来的异常封包和信。",
       "meaning_known_to_reader": "异常封包意味着阿纳斯塔西奥斯保护链出事；它不应是常规药剂邮寄。",
-      "meaning_known_to_characters": "莱恩只知道重量不对、火漆斜痕陌生；维克多在第二章解释不归线含义。",
+      "meaning_known_to_characters": "莱恩只知道重量不对、递送路径和封包方式陌生；维克多能意识到旧保护链异常。",
       "payoff": "第二章绝笔信与动身计划。",
       "risk": "不要让托比解释它；不要让莱恩当场知道完整真相。",
       "source_refs": ["第一卷/正文/01_石桥镇.md", "第一卷/正文/02_科尔维诺.md"]
@@ -20,7 +20,7 @@
       "name": "旧封包链断裂",
       "introduced": "第一章最后封包经普通邮路异常抵达。",
       "meaning_known_to_reader": "阿纳斯塔西奥斯的私人封包链已经失效，旧保护无法继续维持莱恩日常。",
-      "meaning_known_to_characters": "莱恩只知道递送方式、重量和火漆异常；维克多能判断旧通信与药剂供给链出了事，但不知道完整真相。",
+      "meaning_known_to_characters": "莱恩只知道递送方式和重量异常；维克多能判断旧通信与药剂供给链出了事，但不知道完整真相。",
       "payoff": "第二章绝笔信与动身计划；第三章施塔恩海姆核验；第四章石桥镇盘查。",
       "risk": "不要让涤罪庭在第一章直接进镇或无因锁定莱恩；追压来自封包、圣物调拨、病患档案和身份链核验。"
     },

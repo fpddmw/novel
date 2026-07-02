@@ -14,26 +14,26 @@
   },
   "items": [
     {
-      "id": "debt_no_return_package",
+      "id": "debt_opening_package",
       "type": "foreshadowing",
-      "name": "深蓝火漆与不归线封包",
+      "name": "异常封包",
       "planted_at": {
         "chapter": 1,
         "title": "石桥镇",
         "path": "第一卷/正文/01_石桥镇.md",
-        "evidence": "托比送来异常沉重的封包和深蓝火漆信，火漆边缘有细斜痕。"
+        "evidence": "托比送来异常沉重的封包和信。"
       },
-      "reader_knows": "封包重量、火漆和斜痕异常，莱恩没有当场拆信；它不应像常规药剂一样由邮差明知内容后投递。",
+      "reader_knows": "封包重量和递送方式异常，莱恩没有当场拆信；它不应像常规药剂一样由邮差明知内容后投递。",
       "who_knows": [
         {
           "character": "莱恩",
-          "knows": "重量不对、火漆斜痕陌生；本能确认武器。",
-          "does_not_know": "不归线含义、阿纳斯塔西奥斯的处境、药剂断供全貌、圣躯残灰来源。"
+          "knows": "重量不对、递送路径和封包方式陌生；本能确认武器。",
+          "does_not_know": "阿纳斯塔西奥斯的处境、药剂断供全貌、圣躯残灰来源。"
         },
         {
           "character": "托比",
           "knows": "自己送了两样东西，应该收铜板。",
-          "does_not_know": "封包含义、封包内容、深蓝火漆、不归线。"
+          "does_not_know": "封包含义和封包内容。"
         },
         {
           "character": "维克多",
@@ -44,7 +44,7 @@
       "expected_payoff": {
         "chapter": 2,
         "title": "科尔维诺",
-        "mode": "绝笔信、药剂断供、不归线含义、封包链断裂和东行方案。"
+        "mode": "绝笔信、药剂断供、封包链断裂和东行方案。"
       },
       "status": "partially_paid",
       "risk": "不要让托比解释危险；不要让莱恩在第一章末提前知道完整真相。",
@@ -68,7 +68,7 @@
       "who_knows": [
         {
           "character": "莱恩",
-          "knows": "封包递送方式、重量和火漆异常。",
+          "knows": "封包递送方式和重量异常。",
           "does_not_know": "旧封包链断裂的制度含义、涤罪庭会从哪里追查。"
         },
         {

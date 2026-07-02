@@ -57,13 +57,6 @@
                                 "index_policy":  "trusted_source"
                             },
                             {
-                                "path":  "novel_assistant/knowledge_base/characters/toby.json",
-                                "type":  "character_card",
-                                "canon_layer":  "character_baseline",
-                                "canon_status":  "stable",
-                                "index_policy":  "trusted_source"
-                            },
-                            {
                                 "path":  "novel_assistant/knowledge_base/characters/sylvia.json",
                                 "type":  "character_card",
                                 "canon_layer":  "character_baseline",
