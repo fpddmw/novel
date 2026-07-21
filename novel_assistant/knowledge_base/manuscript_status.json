@@ -1,29 +1,12 @@
 {
-  "schema_version": "0.1",
-  "principle": "正文可以为关系图谱提供证据，但正文草稿抽取结果只能作为候选关系；只有作者明确接受后，才可提升为已接受正文或写入硬设定知识库。",
+  "schema_version": "0.2",
+  "principle": "这里只登记活动正文。归档旧稿不参与当前连续性，也不在本表重复登记。",
   "states": {
     "hard_canon": "人设、势力、世界规则、术语等硬边界；不由正文草稿自动改写。",
-    "accepted_manuscript": "作者确认已经成立的正文内容；可作为剧情事实来源，但仍保留来源行。",
-    "working_draft": "当前正文草稿；可用于发现关系、行为和潜在冲突，但判断时必须标注为草稿证据。",
-    "planning_material": "大纲、细纲、占位章节或未来规划；只辅助推演，不冻结为已发生事实。",
-    "superseded": "废稿或被覆盖内容；默认不进入关系图谱。"
+    "accepted_manuscript": "作者确认已经成立的正文内容；可作为剧情事实来源。",
+    "working_draft": "当前正文草稿；只提供可审阅的连续性候选。",
+    "planning_material": "大纲、细纲、占位章节或未来规划；只辅助推演。",
+    "superseded": "废稿或被覆盖内容；默认不进入关系图谱与活动检索。"
   },
-  "files": [
-    {
-      "path": "第一卷/正文/01_石桥镇.md",
-      "chapter": 1,
-      "title": "石桥镇",
-      "manuscript_state": "working_draft",
-      "graph_policy": "extract_candidates",
-      "notes": "第一章正文工作稿；抽取出的关系必须保留为草稿候选。"
-    },
-    {
-      "path": "第一卷/正文/04_石桥镇间章.md",
-      "chapter": 4,
-      "title": "石桥镇间章",
-      "manuscript_state": "working_draft",
-      "graph_policy": "extract_candidates",
-      "notes": "第四章间章正文草稿；用于关系和连续性候选抽取。"
-    }
-  ]
+  "files": []
 }

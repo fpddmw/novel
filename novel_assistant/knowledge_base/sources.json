@@ -1,13 +1,28 @@
 ﻿{
     "schema_version":  "0.2",
-    "principle":  "原始正文、大纲、设定和创作指令是可信来源；知识库卡片是为检索和写作服务的提炼层；关系断言、检索索引和向量缓存都是派生层。",
+    "principle":  "Wiki 与确认后的结构化知识卡是活动正本；旧正文、旧大纲和设定原稿只用于追溯与回收。关系断言、检索索引、阅读导出和向量缓存都是派生层。",
     "field_notes":  {
                         "canon_layer":  "材料主要服务的正典层。单个文件内仍可有更细的记录级状态，关系层重建脚本会继续区分。",
                         "canon_status":  "该文件作为整体进入检索时的默认状态。stable/current_draft 可作为较强边界；outline_draft/planned 只作为规划材料；reference 只作为风格或机制参考。",
                         "index_policy":  "trusted_source 表示可进入 JSON 检索；derived_cache 表示可重建缓存，不应作为唯一真相。"
                     },
     "canonical_sources":  [
-
+                              {
+                                  "path":  "第一卷/大纲.md",
+                                  "type":  "volume_outline",
+                                  "canon_layer":  "plot_planning",
+                                  "canon_status":  "planned",
+                                  "index_policy":  "trusted_source",
+                                  "notes":  "唯一活动大纲；只记录剧情推演后由作者明确确认的内容。"
+                              },
+                              {
+                                  "path":  "第一卷/素材池.md",
+                                  "type":  "planning_material",
+                                  "canon_layer":  "plot_planning",
+                                  "canon_status":  "planned",
+                                  "index_policy":  "trusted_source",
+                                  "notes":  "作者确认素材与待定素材的持久化池；材料不自动等于活动大纲。"
+                              }
                           ],
     "knowledge_cards":  [
                             {
@@ -86,31 +101,31 @@
                                 "canon_layer":  "draft_continuity",
                                 "canon_status":  "current_draft",
                                 "index_policy":  "trusted_source",
-                                "notes":  "记录级 status 区分正文已写、细纲草稿和规划。"
+                                "notes":  "当前只保留不依赖旧章节编排的稳定前史；新卷内时间线待重构确认。"
                             },
                             {
                                 "path":  "novel_assistant/knowledge_base/foreshadowing/volume_01.json",
                                 "type":  "foreshadowing",
                                 "canon_layer":  "information_boundary",
-                                "canon_status":  "current_draft",
+                                "canon_status":  "deprecated",
                                 "index_policy":  "trusted_source",
-                                "notes":  "伏笔和兑现风险是边界提醒，不把未来兑现硬化为既成事实。"
+                                "notes":  "旧第一卷伏笔表已清空；新伏笔待新大纲确认后重建。"
                             },
                             {
                                 "path":  "novel_assistant/knowledge_base/info_debts/volume_01.json",
                                 "type":  "info_debt",
                                 "canon_layer":  "information_boundary",
-                                "canon_status":  "current_draft",
+                                "canon_status":  "deprecated",
                                 "index_policy":  "trusted_source",
-                                "notes":  "信息债务用于防止误触和遗忘，不强迫兑现路线。"
+                                "notes":  "旧第一卷信息债已清空；新信息债待剧情节点确认后重建。"
                             },
                             {
                                 "path":  "novel_assistant/knowledge_base/knowledge_boundaries/volume_01.json",
                                 "type":  "knowledge_boundary",
                                 "canon_layer":  "knowledge_boundary",
-                                "canon_status":  "current_draft",
+                                "canon_status":  "deprecated",
                                 "index_policy":  "trusted_source",
-                                "notes":  "记录级 status 区分已写、细纲和规划位置。"
+                                "notes":  "旧章节知识边界已清空；稳定秘密边界仍由 Wiki 保存。"
                             },
                             {
                                 "path":  "novel_assistant/knowledge_base/glossary/glossary.json",
@@ -124,9 +139,9 @@
                                 "path":  "novel_assistant/knowledge_base/chapter_plans/volume_01.json",
                                 "type":  "chapter_plan",
                                 "canon_layer":  "plot_planning",
-                                "canon_status":  "planned",
+                                "canon_status":  "deprecated",
                                 "index_policy":  "trusted_source",
-                                "notes":  "章节功能和钩子是规划材料，不是硬设定。"
+                                "notes":  "第一卷没有活动章节计划；旧十一章与十五章编排已撤销。"
                             },
                             {
                                 "path":  "novel_assistant/knowledge_base/style_samples/style_guide.md",
@@ -139,9 +154,9 @@
                                 "path":  "novel_assistant/knowledge_base/timeline_positions/volume_01.json",
                                 "type":  "timeline_position",
                                 "canon_layer":  "draft_continuity",
-                                "canon_status":  "current_draft",
+                                "canon_status":  "deprecated",
                                 "index_policy":  "trusted_source",
-                                "notes":  "记录级 status 区分已写、细纲和规划位置。"
+                                "notes":  "旧正文已降级，当前没有活动章节位置。"
                             },
                             {
                                 "path":  "novel_assistant/knowledge_base/voice_library/characters.json",

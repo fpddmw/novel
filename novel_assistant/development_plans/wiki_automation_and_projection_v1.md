@@ -62,8 +62,8 @@ Implemented:
 
 Generated author-facing views:
 
-- `设定相关/generated_character_index.md`
-- `设定相关/generated_wiki_world_reference.md`
+- `设定集/01_人物.md`
+- `设定集/02_世界规则与物件.md`
 - `第一卷/generated_volume_01_reference.md`
 - `第一卷/generated_open_threads.md`
 

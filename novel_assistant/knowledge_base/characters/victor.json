@@ -2,7 +2,7 @@
     "schema_version":  "0.2",
     "canon_layer":  "character_baseline",
     "canon_status":  "stable",
-    "status_note":  "role/core_traits/voice/scene_rules are stable character boundaries; volume_01_state is emitted to the relation layer as current-draft or planned continuity by field.",
+    "status_note":  "Only stable character boundaries and confirmed backstory are maintained here; volume-specific choices and actions live in the corresponding volume work documents.",
     "id":  "char_victor",
     "name":  "维克多·莱茵哈特",
     "aliases":  [
@@ -18,12 +18,6 @@
                                "steinbruck_condition":  "阿纳斯塔西奥斯不是凭空把孩子塞给他，而是看中了维克多已在石桥镇建立的真实诊所生活链：房间、饭、药、诊所工作、书、工具、身份、熟人关系和镇民可接受的医生学徒身份。",
                                "feeling_structure":  "五年后，维克多对莱恩的情感是医生式、父亲式、导师式和债务式混在一起：当病人所以控制风险，当学生所以教方法和边界，当孩子所以把安排变成爱，当托付所以始终有不能搞砸的压力。"
                            },
-    "volume_01_state":  {
-                            "start":  "在石桥镇维持诊所与医学研究，用稳定剂和日常秩序照看莱恩。",
-                            "trigger":  "收到阿纳斯塔西奥斯经普通邮路异常抵达的最后封包后，判断药剂断供、旧保护链断裂和涤罪庭追查已经无法拖延。",
-                            "choice":  "留在石桥镇制造真实采购任务，公开让莱恩去施塔恩海姆，自己承担后续盘查。",
-                            "after_departure":  "面对涤罪庭时用真实采购链、对阿纳斯塔西奥斯失联的愤怒和医生身份支撑表演。"
-                        },
     "core_traits":  [
                         "克制、疲惫、专业，有长期照护者的迟钝温情。",
                         "不是牺牲型导师；他活着留在原地承压。",
@@ -41,7 +35,7 @@
                         "与莱恩对话时用采购、药材、路线、清单和诊所细节承载关心。",
                         "不要把他接受莱恩写成单纯主教求助、热血救孤或工具性藏匿；这是医学伦理、学术信任、退隐生活链和个人照料共同形成的选择。",
                         "写他对阿纳斯塔西奥斯的态度时，保留维利亚学术联系带来的信任，也保留被交付巨大风险和不完整真相后的怨气与怀疑。",
-                        "涤罪庭场景中，他的愤怒可以是真实的，但目标是保护莱恩的身份链。"
+                        "面对教会盘查时，他的愤怒可以是真实的，但不会因此忘记保护病人与莱恩身份边界的现实目标。"
                     ],
-    "source_refs":  null
+    "source_refs":  ["作者对话确认:2026-07-21"]
 }

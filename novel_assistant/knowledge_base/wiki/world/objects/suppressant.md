@@ -4,14 +4,14 @@ title: 抑制药剂
 kind: object
 status: stable
 scope: volume_01
-aliases: [药剂, 二十一瓶药剂, 老主教药剂]
+aliases: [药剂, 稳定剂, 老主教药剂]
 links: [event_fifth_expedition, thread_curse_medicine, term_aether_curse, char_ryan, char_victor, char_anastasius, faction_southern_diocese, term_sacred_ashes]
 source_refs: [novel_assistant/knowledge_base/glossary/glossary.json, novel_assistant/knowledge_base/info_debts/volume_01.json, novel_assistant/knowledge_base/wiki/world/mechanisms/aether_curse_and_suppressant.md]
 updated: 2026-06-07
 ---
 # 抑制药剂
 
-抑制药剂是阿纳斯塔西奥斯通过私人封包链交给维克多、用于维持莱恩身上异常边界的稳定剂。第二章后确认剩余二十一瓶。
+抑制药剂是阿纳斯塔西奥斯通过私人封包链交给维克多、用于维持莱恩身上异常边界的稳定剂。第一卷开篇的具体剩余数量和行动时限尚待确认。
 
 药剂的有效性来自核心基质：第五次远征降神仪式后秘密封存的极少量圣躯残灰。这个真相不对维克多和莱恩公开；他们只知道它是罕见以太诅咒或高阶以太事故后的稳定用药。
 

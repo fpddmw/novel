@@ -6,9 +6,9 @@ status: stable
 scope: worldbuilding
 aliases: [基层神父, 教区神父, 乡镇神父, 教区教堂, 地方教堂, 低阶神术]
 tags: [church, parish, local_society, medicine, steinbruck]
-links: [faction_universal_church, loc_steinbruck, char_victor, char_clement, world_market_town_and_manor_lordship]
-source_refs: [作者对话确认:2026-06-30, novel_assistant/knowledge_base/wiki/institutions/universal_church.md, novel_assistant/knowledge_base/wiki/characters/clement.md]
-updated: 2026-06-30
+links: [faction_universal_church, loc_steinbruck, char_victor, world_market_town_and_manor_lordship, institution_eastern_frontier_church_compact, institution_mellowvale_church_network, world_imperial_pressure_on_east]
+source_refs: [作者对话确认:2026-06-30, 作者对话确认:2026-07-21, novel_assistant/knowledge_base/wiki/institutions/universal_church.md, novel_assistant/knowledge_base/wiki/characters/clement.md]
+updated: 2026-07-21
 ---
 # 基层教士与教区教堂
 
@@ -50,9 +50,16 @@ updated: 2026-06-30
 
 如果涤罪庭或上层教会要求协助，他能提供的是地方记录、目击、礼拜簿、墓地和熟人判断。这些信息可能很危险，但危险来自制度连接，而不是神父本人全知。
 
+## 东境变体
+
+东境基层教士仍然首先是礼拜、安抚、登记和低阶神术提供者，但其教堂更可能兼有边境公共用途。靠近军道与互市口岸的教堂可以保存迁居、军役、赈济、走失商队和伤亡副本；钟声既报礼拜，也报火灾、袭击与道路求援；修会院落可能兼作客舍、粮仓、医护站和赎俘联络点。
+
+这不使普通神父变成军官或审判官。守境职责来自地方长期合作，教义、圣职和教会司法仍属于普世教会。新政集中落地时，地方教堂还会成为最拥挤的补证、公告、救济和争执节点：神父出具的旧证明在当地依然可信，却可能需要十字堡或中央关口再次认证。
+
+写东境教堂时，可以让读者先看见它“很有用”而非先听解释。教堂院落里既有祈祷者，也可能有等候补证的车夫、欠饷士兵家属、滞留旅人和为旧币纠纷寻找见证的农户。
+
 ## 创作使用说明
 
 基层神父适合通过动作进入：擦圣徽、登记出生、给老人做临终祷告、调停磨坊争执、让争吵的人在教堂台阶下压低声音、在维克多处理伤口时递水或让家属退开。
 
 不要让基层神父替教会高层讲大政治，也不要让他轻易成为维克多秘密的知情人。若需要他和维克多产生关系张力，应从具体事务开始：一个病人是否该先祈祷还是先清创，一笔什一税是否能缓交，一具尸体是否有异常痕迹，或涤罪庭要求他交出礼拜簿。
-

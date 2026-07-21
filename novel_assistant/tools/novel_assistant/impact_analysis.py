@@ -32,8 +32,8 @@ def classify(path: str) -> str:
         return "faction_card"
     if "knowledge_base/glossary" in path:
         return "glossary"
-    if path.startswith("设定相关/"):
-        return "setting_source"
+    if path.startswith("归档/"):
+        return "archive"
     return "other"
 
 

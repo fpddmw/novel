@@ -7,7 +7,7 @@ scope: backstory
 aliases: [第五次远征, 降神仪式, 彼得二世殉道, 神降术事故, 圣座殉道]
 tags: [church_history, hidden_backstory, aether_authority, sacred_ashes]
 links: [faction_universal_church, char_anastasius, char_ryan, loc_chaos_wasteland, faction_southern_diocese, faction_inquisition, term_sacred_ashes, term_suppressant, term_aether_curse, world_authorities_and_chaos, world_civilization_authority, term_holy_war_expedition]
-source_refs: [设定相关/00_B_Divine_Magic.md, 设定相关/01_B_The_Church.md, 设定相关/04_B_Church_Politics.md, 作者对话确认:2026-06-07, 作者对话确认:2026-06-08, 作者对话确认:2026-06-11]
+source_refs: [归档/旧版设定/00_B_Divine_Magic.md, 归档/旧版设定/01_B_The_Church.md, 归档/旧版设定/04_B_Church_Politics.md, 作者对话确认:2026-06-07, 作者对话确认:2026-06-08, 作者对话确认:2026-06-11]
 updated: 2026-06-11
 ---
 # 第五次远征
@@ -77,9 +77,9 @@ updated: 2026-06-11
 
 ## 当前卷使用边界
 
-第一卷开局不能让莱恩、托比、普通镇民、普通邮路人员或科尔维诺商队成员知道第五次远征真相。它应通过药剂不可复制、阿纳斯塔西奥斯失联、最后封包异常、维克多的反应、涤罪庭追查和信息债逐步施压。
+第一卷开局不能让莱恩、托比、普通镇民、普通邮路人员或科尔维诺送嫁行列成员知道第五次远征真相。它应通过药剂不可复制、阿纳斯塔西奥斯失联、最后封包异常、维克多的反应、涤罪庭追查和信息债逐步施压。
 
-第二章可以让绝笔信暴露“药剂断供”“边界失稳”“不要仿制”等行动信息，但仍不应直接解释完整圣躯残灰与降神容器真相。
+开局可以通过绝笔信息暴露“药剂断供”“边界失稳”“不要仿制”等行动信息，但仍不应直接解释完整圣躯残灰与降神容器真相；具体章次与顺序由新大纲决定。
 
 ## 创作使用说明
 

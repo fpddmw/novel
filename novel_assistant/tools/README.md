@@ -52,8 +52,8 @@ python .\novel_assistant\tools\novel_assistant\reference_workbench.py source lis
 python .\novel_assistant\tools\novel_assistant\reference_workbench.py synthesize "当前写作或参照问题"
 python .\novel_assistant\tools\novel_assistant\historical_workbench.py prepare "当前写作问题"
 python .\novel_assistant\tools\novel_assistant\historical_workbench.py synthesize "当前写作问题" --sources-json "source_notes.json"
-python .\novel_assistant\tools\novel_assistant\detail_accountability.py "第一卷/正文/01_石桥镇.md"
-python .\novel_assistant\tools\novel_assistant\detail_accountability.py "第一卷/正文/01_石桥镇.md" --handoff-json "novel_assistant/reports/detail_accountability/detail_support_questions.json"
+python .\novel_assistant\tools\novel_assistant\detail_accountability.py "第一卷/正文/当前章节.md"
+python .\novel_assistant\tools\novel_assistant\detail_accountability.py "第一卷/正文/当前章节.md" --handoff-json "novel_assistant/reports/detail_accountability/detail_support_questions.json"
 python .\novel_assistant\tools\novel_assistant\historical_workbench.py prepare --question-packet "novel_assistant/reports/detail_accountability/detail_support_questions.json"
 python .\novel_assistant\tools\novel_assistant\validate_isolation.py
 ```

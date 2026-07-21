@@ -2,8 +2,8 @@
   "schema_version": "0.1",
   "source_roots": [
     "创作指令.md",
-    "第一卷",
-    "设定相关",
+    "第一卷/大纲.md",
+    "第一卷/素材池.md",
     "novel_assistant/knowledge_base"
   ],
   "exclude_roots": [
@@ -22,10 +22,8 @@
     "novel_assistant/development_plans",
     "novel_assistant/retrieval/vector_index",
     "novel_assistant/research_workspace",
-    "设定相关/generated_character_index.md",
-    "设定相关/generated_wiki_world_reference.md",
-    "第一卷/generated_volume_01_reference.md",
-    "第一卷/generated_open_threads.md"
+    "设定集",
+    "归档"
   ],
   "source_registry": "novel_assistant/knowledge_base/sources.json",
   "manuscript_status_registry": "novel_assistant/knowledge_base/manuscript_status.json",
@@ -53,10 +51,10 @@
   "voice_audit_markdown_output": "novel_assistant/reports/voice_library/last_voice_audit.md",
   "voice_audit_json_output": "novel_assistant/reports/voice_library/last_voice_audit.json",
   "wiki_projection_outputs": {
-    "character_index": "设定相关/generated_character_index.md",
-    "world_reference": "设定相关/generated_wiki_world_reference.md",
-    "volume_01_reference": "第一卷/generated_volume_01_reference.md",
-    "open_threads": "第一卷/generated_open_threads.md"
+    "character_index": "设定集/01_人物.md",
+    "world_reference": "设定集/02_世界规则与物件.md",
+    "volume_01_reference": "设定集/03_势力地点与制度.md",
+    "open_threads": "设定集/04_剧情线与事件.md"
   },
   "canon_relations_output": "novel_assistant/retrieval/index/canon_assertions.jsonl",
   "canon_relations_json_output": "novel_assistant/retrieval/index/canon_assertions.json",

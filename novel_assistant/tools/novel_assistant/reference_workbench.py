@@ -415,7 +415,7 @@ def infer_support_role(raw: dict[str, Any], source_type: str) -> str:
     url_text = str(raw.get("url") or "")
     tags = {tag.lower() for tag in normalize_list(raw.get("tags"))}
 
-    if source_type in INTERNAL_CANON_TYPES or "project_canon" in tags or "novel_assistant/knowledge_base" in path_text or "设定相关/" in path_text:
+    if source_type in INTERNAL_CANON_TYPES or "project_canon" in tags or "novel_assistant/knowledge_base" in path_text:
         return "project_canon"
     if source_type in PROJECT_DRAFT_TYPES or "project_draft" in tags or "第一卷/正文" in path_text or "manuscript" in path_text.lower():
         return "project_draft"

@@ -23,10 +23,8 @@ DISALLOWED_PREFIXES = [
     "novel_assistant/development_plans",
     "novel_assistant/research_workspace",
     "novel_assistant/retrieval/vector_index",
-    "设定相关/generated_character_index.md",
-    "设定相关/generated_wiki_world_reference.md",
-    "第一卷/generated_volume_01_reference.md",
-    "第一卷/generated_open_threads.md",
+    "设定集",
+    "归档",
 ]
 
 

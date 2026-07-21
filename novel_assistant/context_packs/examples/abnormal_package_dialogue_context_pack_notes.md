@@ -11,8 +11,8 @@
 - `novel_assistant/knowledge_base/wiki/characters/volume_01_minor_characters.md`
 - `novel_assistant/knowledge_base/foreshadowing/volume_01.json` 中的异常封包
 - `novel_assistant/knowledge_base/timelines/volume_01.json` 中第一章钩子
-- `第一卷/正文/01_石桥镇.md` 结尾
-- `第一卷/正文/02_科尔维诺.md` 绝笔信细纲
+- `归档/第一卷旧稿/正文/01_石桥镇.md` 结尾
+- `归档/第一卷旧稿/正文/02_科尔维诺.md` 绝笔信细纲
 - `novel_assistant/knowledge_base/style_samples/style_guide.md`
 
 连续性边界：

@@ -3,7 +3,7 @@
   "principle": "Markdown, JSON, and YAML files remain the trusted source. Relation files, search indexes, reports, context packs, and future vector stores are derived layers that must be rebuildable from trusted source files.",
   "truth_model": {
     "trusted_source": [
-      "original manuscript and setting files",
+      "active Wiki pages and confirmed structured knowledge cards",
       "confirmed knowledge_base cards",
       "source registry and canon policy files"
     ],
@@ -134,22 +134,12 @@
   ],
   "source_path_defaults": [
     {
-      "path_prefix": "设定相关/",
-      "canon_layer": "hard_setting",
-      "canon_status": "stable"
-    },
-    {
       "path_prefix": "第一卷/正文/",
       "canon_layer": "draft_continuity",
       "canon_status": "current_draft"
     },
     {
       "path_prefix": "第一卷/大纲.md",
-      "canon_layer": "plot_planning",
-      "canon_status": "planned"
-    },
-    {
-      "path_prefix": "第一卷/后续章节规划.md",
       "canon_layer": "plot_planning",
       "canon_status": "planned"
     },

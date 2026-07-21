@@ -7,7 +7,7 @@ scope: backstory
 aliases: [第四次远征, 远征军洗劫精灵首都, 第四次远征惨败, 精灵首都劫掠]
 tags: [imperial_history, elf_empire, southern_chaos_front, vilia_origin, aurelia_backstory]
 links: [char_aurelia, loc_vilia, loc_chaos_wasteland, faction_universal_church, world_authorities_and_chaos, term_holy_war_expedition]
-source_refs: [设定相关/01_A_Geopolitics.md, 设定相关/01_C_Vilia_University.md, 作者对话纠正:2026-06-08]
+source_refs: [归档/旧版设定/01_A_Geopolitics.md, 归档/旧版设定/01_C_Vilia_University.md, 作者对话纠正:2026-06-08]
 updated: 2026-06-08
 ---
 # 第四次远征

@@ -5,10 +5,10 @@ kind: institution
 status: stable
 scope: volume_01
 aliases: [维利亚, 南方大学, 维利亚纹章学, 维利亚仪式学, 奥术应用系]
-tags: [institution, royal_university, war_college, robe_nobility, academic_network, ritual_magic, heraldry]
-links: [char_ryan, char_sylvia, char_lorenz, char_victor, char_anastasius, faction_southern_diocese, faction_inquisition, faction_imperial_high_nobility, term_aether_curse, term_suppressant, world_public_magic_and_mages]
-source_refs: [novel_assistant/knowledge_base/entities.json, novel_assistant/knowledge_base/glossary/glossary.json, 设定相关/01_C_Vilia_University.md, 设定相关/04_A_Imperial_Politics.md, 第一卷/大纲.md, 作者对话确认:2026-06-05, 作者对话纠正:2026-06-06, 作者对话确认:2026-06-08, 作者对话确认:2026-06-12, 作者对话确认:2026-07-02]
-updated: 2026-07-02
+tags: [institution, royal_university, war_college, robe_nobility, academic_network, ritual_magic, heraldry, technology_history, infrastructure]
+links: [char_ryan, char_sylvia, char_lorenz, char_victor, char_anastasius, faction_southern_diocese, faction_inquisition, faction_imperial_high_nobility, term_aether_curse, term_suppressant, world_public_magic_and_mages, world_magic_technology_history]
+source_refs: [novel_assistant/knowledge_base/entities.json, novel_assistant/knowledge_base/glossary/glossary.json, 归档/旧版设定/01_C_Vilia_University.md, 归档/旧版设定/04_A_Imperial_Politics.md, 第一卷/大纲.md, 作者对话确认:2026-06-05, 作者对话纠正:2026-06-06, 作者对话确认:2026-06-08, 作者对话确认:2026-06-12, 作者对话确认:2026-07-02, 作者对话确认:2026-07-07]
+updated: 2026-07-07
 ---
 # 维利亚大学
 
@@ -21,6 +21,8 @@ updated: 2026-07-02
 - 下院培养战争技术人才和技术参谋，不直接培养封建统帅。高级指挥权仍主要来自贵族身份、家族军务、封建义务链和皇权/侯爵任命。
 - 维利亚不是法师的唯一来源，也不是全帝国魔法教育的总源头；它是现代派/应用奥术被皇权收编、教材化、考试化和军用调派的中心，也会把古老纹章、法阵和仪式传统纳入公开研究。
 - 维利亚现代派的学术合法性来自启蒙理性：自然学说必须公开论证、反复修正并追求真实。军务、考试和采购可以利用这套体系，但不能反过来把“更有效”当成真理本身。
+- 在 [[world_magic_technology_history|魔法技术史]] 中，维利亚属于战争、银行与大学标准化阶段的核心机构。它整理魔法技术、提高可靠性，也会因为皇权、军务和金融需求成为许可与认证机器。
+- 维利亚的制度化提高了安全性，也提高了进入门槛。现代派在这里既是求真的学术共同体，也是上层现代性被登记、采购、维护和垄断的技术官僚入口。
 - 维利亚市不是蒙费兰大公国的领地。它应写成自由城市、皇室直辖城市，或二者混合的特许城市；蒙费兰大公国是周边重要保护者和利益相关者，不是城市主人。
 - 维利亚可以比真实历史更早讨论线列、燧发枪、炮兵协同和标准化军制；这是魔法、数学和实验工坊共同加速理论孵化的结果，但不代表帝国军队已经普遍装备或成熟执行。
 - 边境贵族继承人进入上院，首要目的不是学习打仗，而是获得中央承认的继承履历、帝国上层人脉和能应对文书围猎的法理语言。
@@ -36,6 +38,8 @@ updated: 2026-07-02
 维利亚所在的南方政治圈与 [[faction_imperial_high_nobility|蒙费兰大公国]]、自由城市商人、火器工坊、银行家和 [[faction_southern_diocese|南方教区温和派]] 互相牵连。维利亚不是某个大公的私产，但周边高等贵族会把维利亚的特许、学术空间和商业信用视为自身利益的一部分。
 
 维利亚的“先进”主要体现在自然学说、测量、沙盘、实验工坊和少数精锐试验上，不等于帝国普通军队已经完成后世军制。它能提前看见战争会向火力、队列、筑城、补给和技术参谋倾斜，但财政、材料、训练、军纪、封建指挥合法性和贵族荣誉仍会拖慢普及。
+
+在更大的技术史中，维利亚更接近标准化机构，而非全民魔法工业的源头。通话柜、影像设备、大学医院、魔法车维护、冷库、温室和自动工坊进入维利亚语境后，会被拆成材料规格、事故档案、执照、版本和维修责任。这种整理让技术变得更可靠，也让技术更容易被皇权、银行、军务和贵族合同掌握。
 
 ## 上院：圣乔治学院
 

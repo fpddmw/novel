@@ -9,7 +9,6 @@ Planning files are not runtime skills, not story context, and not retrieval trut
 - `wiki_automation_and_projection_v1.md`: the current Wiki-first automation track. It consolidates the previous graph, activation, retrieval, projection, persistence, RAG, and historical-loop ideas into one maintained direction.
 - `assistant_usability_audit_2026_06_01.md`: the latest practical audit of what still limits the assistant in ordinary creative use. It records current gaps around Wiki coverage, graph noise, broad creative retrieval, style lint, online history, and generated-detail accountability.
 - `reference_workbench_v1.md`: the current implementation note for the general reference bridge: Codex web lookup when useful, temporary source ledgers, synthesis reports, and persistence boundaries across history, modern reality, science fiction, professional procedure, and pure worldbuilding support.
-- `historical_workbench_v1.md`: superseded compatibility note for the earlier historical research bridge. Keep it as background while new work should update `reference_workbench_v1.md`.
 
 ## Current Direction
 
@@ -18,7 +17,7 @@ The project now uses this source-of-truth hierarchy:
 1. Wiki Markdown and confirmed knowledge files are trusted source material.
 2. Relationship graph, search index, vector cache, context packs, reports, and projection files are derived views.
 3. Possible persistence items go first into `reports/persistence_inbox/`, not into the knowledge base.
-4. Author-facing generated files under `设定相关/generated_*.md` and `第一卷/generated_*.md` are exported reading views, not editable truth.
+4. Author-facing generated files under `设定集/` are exported reading views, not editable truth.
 
 ## Cleaned Up
 

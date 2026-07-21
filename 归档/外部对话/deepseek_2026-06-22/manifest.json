@@ -1,0 +1,17 @@
+{
+  "archive_id": "deepseek_share_pt3qq2b9t3a2xmj956_2026-06-22",
+  "source_label": "DeepSeek share pt3qq2b9t3a2xmj956",
+  "archived_at": "2026-06-22T03:20:21.801Z",
+  "message_count": 52,
+  "primary_document": "deepseek_share_离线整理文档.md",
+  "boundary": "external material archive; organized document is the reading entry; not canon; not knowledge_base; not retrieval truth; use only for audit/reconstruction when explicitly requested",
+  "files": [
+    "README.md",
+    "deepseek_share_离线整理文档.md",
+    "rebuild_extraction.md",
+    "raw_api_response.json",
+    "conversation.md",
+    "user_messages.md",
+    "assistant_messages.md"
+  ]
+}

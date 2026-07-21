@@ -6,7 +6,7 @@ status: stable
 scope: volume_01
 aliases: [圣躯遗骸, 圣骸粉末, 老教皇遗骸粉末, 彼得二世残灰]
 links: [event_fifth_expedition, term_suppressant, char_anastasius, faction_southern_diocese, term_aether_curse, world_civilization_authority]
-source_refs: [设定相关/00_B_Divine_Magic.md, 设定相关/01_B_The_Church.md, 设定相关/04_B_Church_Politics.md, 作者对话确认:2026-06-07, 作者对话确认:2026-06-11]
+source_refs: [归档/旧版设定/00_B_Divine_Magic.md, 归档/旧版设定/01_B_The_Church.md, 归档/旧版设定/04_B_Church_Politics.md, 作者对话确认:2026-06-07, 作者对话确认:2026-06-11]
 updated: 2026-06-11
 ---
 # 圣躯残灰

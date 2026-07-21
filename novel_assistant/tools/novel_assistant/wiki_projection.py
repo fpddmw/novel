@@ -120,14 +120,19 @@ def page_line(page: dict[str, Any], *, include_sections: bool = False) -> list[s
         f"- 别名：{aliases}",
         f"- Wiki 来源：`{page.get('path')}`",
         "",
-        page.get("summary") or clean_excerpt(page.get("text", "")),
-        "",
     ]
     if include_sections:
-        for heading in ("稳定基线", "第一卷开局边界", "当前稿边界", "日常功能", "公共可见性", "可用机制", "写作边界"):
-            content = section_after_heading(page.get("text", ""), heading)
-            if content:
-                lines.extend([f"**{heading}**", "", content, ""])
+        body = page.get("text", "").strip()
+        body = re.sub(r"\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]", lambda m: m.group(2) or m.group(1), body)
+        body_lines = body.splitlines()
+        if body_lines and re.match(r"^#\s+", body_lines[0]):
+            body_lines = body_lines[1:]
+        body = "\n".join(body_lines).strip()
+        body = re.sub(r"^(#{2,5})\s+", lambda m: "#" + m.group(1) + " ", body, flags=re.MULTILINE)
+        if body:
+            lines.extend([body, ""])
+    else:
+        lines.extend([page.get("summary") or clean_excerpt(page.get("text", "")), ""])
     return lines
 
 
@@ -150,10 +155,10 @@ def projection_outputs(config: dict[str, Any]) -> dict[str, str]:
     return config.get(
         "wiki_projection_outputs",
         {
-            "character_index": "设定相关/generated_character_index.md",
-            "world_reference": "设定相关/generated_wiki_world_reference.md",
-            "volume_01_reference": "第一卷/generated_volume_01_reference.md",
-            "open_threads": "第一卷/generated_open_threads.md",
+            "character_index": "设定集/01_人物.md",
+            "world_reference": "设定集/02_世界规则与物件.md",
+            "volume_01_reference": "设定集/03_势力地点与制度.md",
+            "open_threads": "设定集/04_剧情线与事件.md",
         },
     )
 
@@ -496,23 +501,23 @@ def export_all() -> dict[str, str]:
     outputs = projection_outputs(config)
     groups = {
         "character_index": (
-            "Wiki 人物索引",
-            [page for page in pages if page.get("kind") == "character"],
+            "Wiki 人物",
+            [page for page in pages if page.get("kind") in {"character", "character_group", "person"}],
             True,
         ),
         "world_reference": (
-            "Wiki 世界与机制参考",
-            [page for page in pages if page.get("kind") in {"location", "mechanism", "world_reference", "practice", "institution", "social_role", "term"}],
+            "Wiki 世界规则与物件",
+            [page for page in pages if page.get("kind") in {"mechanism", "world_reference", "practice", "term", "object", "artifact"}],
             True,
         ),
         "volume_01_reference": (
-            "第一卷 Wiki 参考",
-            [page for page in pages if page.get("scope") == "volume_01"],
+            "Wiki 势力、地点与制度",
+            [page for page in pages if page.get("kind") in {"faction", "location", "institution", "social_role"}],
             True,
         ),
         "open_threads": (
-            "第一卷剧情线与开放线程",
-            [page for page in pages if page.get("kind") in {"plot_thread", "thread", "event"}],
+            "Wiki 剧情线与事件",
+            [page for page in pages if page.get("kind") in {"plot_thread", "thread", "event", "plot_device"}],
             True,
         ),
     }

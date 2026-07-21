@@ -9,7 +9,7 @@ status_note: Style discipline and manuscript-derived examples guide prose judgem
 可信来源：
 
 - `创作指令.md`
-- `第一卷/正文/04_石桥镇间章.md`
+- `归档/第一卷旧稿/正文/04_石桥镇间章.md`
 
 ## 核心风格
 
