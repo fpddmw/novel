@@ -6,9 +6,9 @@ status: stable
 scope: volume_01
 aliases: [东境商路, 北方互市路, 东境军粮路, 醇谷商路, 十字堡商路, 边境互市节点]
 tags: [trade, eastern_border, logistics, mellowvale, kreuzburg, frontier_market]
-links: [faction_wayne, loc_mellowvale, faction_second_prince, faction_corvino, char_edmund, char_elena, world_eastern_mage_ecology, world_imperial_pressure_on_east, institution_eastern_frontier_church_compact]
-source_refs: [作者对话确认:2026-06-06, 作者对话确认:2026-07-19, 作者对话确认:2026-07-21, 作者对话纠正:2026-07-21, 归档/旧版设定/03_A_Eastern_Politics.md, 归档/旧版设定/03_C_Eastern_Economy_and_Response.md]
-updated: 2026-07-21
+links: [faction_wayne, faction_vesaran_steppe, loc_mellowvale, faction_second_prince, faction_corvino, char_edmund, char_elena, world_eastern_mage_ecology, world_eastern_steppe_frontier_order, world_imperial_pressure_on_east, institution_eastern_frontier_church_compact]
+source_refs: [作者对话确认:2026-06-06, 作者对话确认:2026-07-19, 作者对话确认:2026-07-21, 作者对话纠正:2026-07-21, 作者对话确认:2026-07-23, 归档/旧版设定/03_A_Eastern_Politics.md, 归档/旧版设定/03_C_Eastern_Economy_and_Response.md]
+updated: 2026-07-23
 ---
 # 东境商路与边境节点
 
@@ -26,7 +26,7 @@ updated: 2026-07-21
 
 **东境纵贯军粮路**从十字堡进入东境腹地，经侯爵工作庄园、晨星堡外围军道，最终通往醇谷。这条路是商队、军粮、信使、巡防、侯爵命令和封臣义务共同使用的边境纵深路。晨星堡在这里是军事锁钥；商队通常依赖它的防御半径和军道秩序通过，大额交易则由十字堡承担。
 
-**北方互市路**从醇谷延伸到草原互市点，再接入库尔干草原的季节性部落路线。草原人通常不深入十字堡，帝国商人也不会随意深入草原，因此醇谷承担最后一个帝国秩序点和第一个草原接触点的功能。
+**北方互市路**从醇谷延伸到草原互市点，再接入维萨兰草原的季节性部落路线。草原人通常不深入十字堡，帝国商人也不会随意深入草原，因此醇谷承担最后一个帝国秩序点和第一个草原接触点的功能。
 
 **东部资源支线**连接十字堡、侯爵工作庄园和东境各资源领地，供应铁、盐、木炭、亚麻、军需和手工业材料。它服务东境内部供应链，不必经过醇谷。主要节点包括拉默斯堡矿冶区、圣阿芒河谷纺织区、阿尔特哈尔盐矿和拉文斯霍尔特林炭领；西北支线通向布赖滕海德草场。
 
@@ -49,6 +49,8 @@ updated: 2026-07-21
 制度上，互市条约把草原贸易压缩到可监管口岸。草原人需要粮食、盐、铁器和布；帝国需要战马、牲畜、皮毛和草原情报。双方都不能让贸易完全自由流动，因此需要醇谷这种可见、可税、可巡逻、可调解的边境节点。
 
 封建上，戴拉蒙家因东境大战军功受封，布雷克男爵同时承担侯爵信任的边境执行职责。戴拉蒙家是维恩侯爵安置在北方门户的军事代理人和互市监管人。
+
+这套口岸制度同时属于 [[world_eastern_steppe_frontier_order|东境—维萨兰边疆秩序]]。道路、堡垒、渡口、土地文书和互市许可既能让地方居民得到更快的救援、稳定粮价、保护合法交易和恢复荒废农庄，也会改变草原诸部的季节迁徙、物资获得和政治依附。两种后果来自同一套设施，不要求某个东境行动者以伤害维萨兰为真实目的；具体卷别中哪些工程正在恢复、哪条通道处于临界点，不在本商路页固定。
 
 ## 戴拉蒙家的义务与权力
 

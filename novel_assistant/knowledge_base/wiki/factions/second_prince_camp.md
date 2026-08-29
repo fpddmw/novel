@@ -5,7 +5,7 @@ kind: faction
 status: stable
 scope: volume_01
 aliases: [利奥波德阵营, 中央集权派, 二皇子府]
-links: [char_lorenz, faction_wayne, loc_mellowvale, faction_imperial_high_nobility, world_imperial_pressure_on_east, term_mellowvale_chaos_bear, institution_eastern_frontier_church_compact]
+links: [char_lorenz, faction_wayne, loc_mellowvale, faction_imperial_high_nobility, world_imperial_pressure_on_east, institution_eastern_frontier_church_compact]
 source_refs: [novel_assistant/knowledge_base/factions/factions.json, 归档/旧版设定/03_B_Economic_Pressure.md, 归档/旧版设定/04_A_Imperial_Politics.md, 作者对话确认:2026-06-06, 作者对话确认:2026-06-07, 作者对话确认:2026-07-21]
 updated: 2026-07-21
 ---
@@ -35,7 +35,7 @@ updated: 2026-07-21
 
 ## 信息边界
 
-二皇子阵营可以作为读者逐步意识到的结构性压力，但不应提前把完整幕后路线交给莱恩或普通商队成员。
+二皇子阵营可以作为读者逐步意识到的结构性压力，但不应提前把完整幕后路线交给尤利安或普通商队成员。
 
 写这条线时，不要把二皇子简化成“中央集权派”。老国王和太子也会把增强皇权作为推进改革、集中资源、发展技术和统一标准的工具；区别在于他们把皇权当手段，而利奥波德把皇权本身当目的，追求的是没有中间层制约的绝对权力。
 

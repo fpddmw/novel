@@ -37,4 +37,4 @@ Export pack types:
 - Generated context packs and export packs are disposable support.
 - They are excluded from retrieval indexing.
 - They must not be treated as confirmed setting.
-- If a response introduces new canon, wait for explicit author approval and then use `canon_sync_after_approval`.
+- If a response introduces new canon, wait for explicit author approval and then use `canon_sync.py` or perform the smallest confirmed source edit before rebuilding derived layers.

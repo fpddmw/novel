@@ -1,100 +1,107 @@
-# Agent Orchestration
+# Writing Orchestration
 
-This document defines the runtime shape for the writing assistant.
+本文是普通创作请求的运行入口。旧的 skill 中心模式、角色扮演多代理模式和固定门禁均已退役。
 
-The old skill-centered runtime is retired. Ordinary creative work now starts from `novel_assistant/creative_agents/`, especially `main_coordinator.md` and `collaboration_protocol.md`.
+## 一、先确定产物
 
-## Runtime Model
+开始前先判断作者要的是什么：
 
-The assistant uses three active agent classes:
+- 剧情讨论：比较方向、因果、人物立场、代价与后续空间；
+- 总体规划：安排章节或阶段性事件、关系和情绪曲线；
+- 叙事性细纲：按小说阅读顺序连续写出行动、感知、信息、关系和情绪推进；
+- 正文：完成可阅读文本，承担最终语言、段落、节奏与留白；
+- 审阅：检查真实感、立场、知识边界、逻辑、人设和叙事效果；
+- 设定或资料问题：确认底层机制、史料支撑和可入文方式；
+- 同步：处理作者明确确认的持久化内容。
 
-- `main_coordinator`: understands the user's request, controls scope, gathers context, uses tools, calls character action agents, and integrates the final product.
-- `character_action`: roleplays one active character inside the current scene and produces situated action, not advice.
-- `final_pass_gate`: performs a short pass/fail check after integration and never repairs weak text.
+不让上一轮产物惯性改变当前请求。剧情讨论不自动变成分镜，细纲不写成功能要点，审阅不擅自修改，同步不从模糊讨论中推断授权。
 
-No other standing creative agents are created by default. Time pressure, information flow, physical continuity, institution pressure, historical reference, mechanism support, atmosphere, detail choice, and narrative presentation are internal responsibilities of the main coordinator.
+作者明确要求“讲一个故事”或完整大纲时，先直接交付按阅读顺序展开的连续故事。方案分类、机械结构表、问题清单和方法反思只在确实帮助作者选择时少量使用，不得占据产物位置。
 
-## Operating Path
+## 二、确定当前规模
 
-For ordinary creative writing requests, read in this order:
+选择能够完整回答当前请求的规模。小问题可以只处理一轮交锋、一个局部机制或一段转折；作者要求一章、一日或一场完整战斗时，就要处理完整的事件与情绪运动。
 
-1. `novel_assistant/LANGUAGE_POLICY.md`
-2. `novel_assistant/creative_agents/collaboration_protocol.md`
-3. `novel_assistant/creative_agents/main_coordinator.md`
-4. `novel_assistant/creative_agents/character_action.md` when active characters need to drive the unit
-5. `novel_assistant/creative_agents/final_pass_gate.md` before delivery when a generated unit is being accepted
-6. useful Wiki pages, manuscript material, relation assertions, timelines, knowledge boundaries, or tools only when they can change the current unit
+规模的判断标准是：交付后作者能否继续写作或做出选择。不因为防止扩张就把完整章节压缩成一个微动作，也不从一个局部问题擅自扩成全卷重构。
 
-The user should not need to name tools, skills, or agents.
+## 三、只取会改变判断的上下文
 
-## Core Stance
+优先确认：
 
-Work slowly. One response may discuss a large question, but generation should advance through the smallest useful creative unit at action-outline granularity: one concrete action turn, one avoidance or concealment, one object-handling choice, one exchange with physical consequence, one relationship pressure turn, one information release/withholding, one paragraph-level scene movement, or one local design decision.
+- 当前视角人物以及他此刻能够知道、看见、听见和推断的内容；
+- 在场人物的关系、立场、想做的事、顾虑和实际职责；
+- 时间、地点、身体、物件、职业、制度和公共场合带来的限制；
+- 当前正文或细纲已经发生什么；
+- 哪些属于稳定正典，哪些只是规划、参照或待定方案；
+- 哪些信息现在不能揭露，哪些基本信息必须让读者及时理解。
 
-Character action is the first source of story life. A character action agent should decide what the character notices, touches, avoids, says, withholds, misreads, or physically does in the current reality. Dialogue is only one possible action.
+上下文是材料和约束，不是答案。不把资料包复述给作者，也不把人物档案逐条兑现到场景中。
 
-When multi-agent tools are used, subagents must be character action agents for named or specific present people. Do not create agents for atmosphere, trade texture, caravan body, scene detail, dialogue, history, or outline support. Those are coordinator responsibilities or direct tool/material uses.
+## 四、让故事从人物与现实中生长
 
-The main coordinator may use project knowledge, historical reference, world mechanisms, style samples, or tools, but those materials support the character and scene. They do not become the scene's protagonist unless the user's request is explicitly about setting or mechanism design.
+先看人物正在过怎样的生活、履行什么责任、对什么好奇或不适、与谁已经有什么关系。事件由这些现实互相影响而发生。
 
-The final pass gate only judges whether a unit can stand. It does not polish, explain, or patch. If the unit fails, discard the failed unit and regenerate from the failing boundary.
+人物行动包括观察、误判、迟疑、回避、工作、沉默、身体反应、社交选择和实际后果，不等同于密集对话或机械动作链。不先决定要展示善良、聪明、幽默、警惕或某种能力，再安排专用事件证明标签。
 
-## Context Discipline
+欲望、阻碍、转折和后果可以作为内部检查工具，不可把故事写成一串被次第提出和回答的问题。细纲页面上应当看见人在经历事情，而不是作者在操作齿轮。
 
-Context exists to make the current unit more alive and more correct. It should not become a dossier.
+同时避免把“符合生活逻辑”误当成“已经形成小说”。连续工作、赶路、吃饭、包扎、办手续或普通交谈可以非常自然，但若每件事立刻解决，没有任何处境、关系、认识、选择或后果继续向下作用，章节仍然没有运动。自然感需要托住变化，不能替代变化。
 
-When context matters, the main coordinator should identify:
+## 五、处理慢热、主角与群像
 
-- product type requested by the user;
-- current smallest unit;
-- active characters and their knowledge boundaries;
-- relationship pressure and immediate practical pressure;
-- hard canon or current-draft constraints;
-- what cannot be revealed yet;
-- whether the answer needs direct prose, roleplay material, discussion, outline refinement, brainstorm, or tool-backed reference.
+慢热前期可以没有每章推进的卷级主线，但必须持续提供可读性：新环境、人物魅力、关系移动、小型期待、能力试用、生活质感和局部后果。这些内容应彼此积累，使读者对人物、关系、能力或下一步处境形成继续阅读的理由。不因为缺少强主线就强行制造追捕、任务、局部异常或突发冲突。
 
-Gather only material that can change the unit. Relation assertions, Wiki pages, manuscript excerpts, timelines, chapter plans, and tool reports are evidence, not answers. Stable canon constrains contradiction. Current draft constrains the present manuscript but can change if the draft changes. Plans and outlines are intentions, not commands. Temporary samples and reports are not truth.
+群像人物保留自己的生活、行动和高光，并在同一时间内与主角各自行动。小说主要通过当前视角可感的行动、交往和后果分批兑现他们的故事，不必分别写完后再拼接。
 
-## Generation Discipline
+尤利安不能只是别人高光的见证者。他需要同时工作、好奇、试验、交往、误判、逃避或承担，并使一部分处境因他而改变。恢复主角性不能靠削弱次要人物，也不能把所有事件改造成向主角发布的任务。
 
-Do not produce long outlines, broad option lists, or large prose blocks by default. More content is not more mature.
+## 六、开篇执行
 
-For brainstorms, offer one or two mature directions only when they differ in cause, pressure, cost, relationship movement, or later space.
+先判断开篇所处的叙事位置。检查人物人生中最有重量的决定、离开、获得身份、关系改变或生活断裂是否已经全部被放进过去完成时；如果正文从变化结束、人物已经适应以后开始，应重新比较是否需要前移入口，或确认当前场景自身确有足够的故事运动。这里不要求灾难式断裂，普通消息、安排、决定、告别、职责变化和关系重新命名也可以成为开端。
 
-For outline refinement, do not stop at abstract beats. Default to action-outline units: what a character does, what they want it to look like, what they are hiding or testing, what immediate reality they interact with, and what small consequence carries forward. Higher-level beats are allowed only as scaffolding before developing the next action-outline unit.
+开篇可以从简短景色和当下运动起笔，随后以较高密度交代读者理解此刻所必需的身份、前史、关系与实际压力。这些信息分布在景物、物件、称呼、职责、交往、身体感受和心理联想中，不各自形成说明段，也不能用信息交代充分掩盖当下没有事情发生。
 
-For prose, call character action first when characters are present. The final prose should integrate action, speech, silence, perception, and practical consequence.
+不强制为开篇配置冲突，但开篇仍需产生第一章规模的事件、状态变化或持续期待。它可以来自生活本来会有的事务及其后果，不必表现为对抗、谜题或危险。不要为了弥补平静而设计比试、挑衅、修理任务、显眼救场、神秘物件异动或专供能力展示的“局部异常”。
 
-For multi-agent prose or outline work, do not ask subagents for seed lists. Define one current action-outline unit, then ask each relevant character what they do in that exact unit.
+人物、世界与核心能力的辨识度应通过实际处境被读者感到。若某项能力在开篇自然进入，优先让它在人物真实生活和行动中发生作用，再按当前需要交代；不要只把物件拿出来解释，也不要反过来为展示能力制造一场本不存在的事故。重要人物的名字、亮相和作者预知的重要性不能单独承担章末钩子，钩子来自已经发生的关系变化、未完后果或新的处境。
 
-For revision, replace the failed unit. Do not preserve a weak line or detail by adding psychology, symbolism, terminology, historical explanation, or mechanism after the fact.
+## 七、按产物写作
 
-For setting, history, mechanism, or institutional questions, the main coordinator may use tools directly. It should return usable mechanisms, confidence, limits, and scene entry points, not a lecture and not a new standing agent.
+叙事性细纲与正文基本锁定当前视角。叙事只确认视角人物有依据确认的事实；他人内心通过可见行动和有依据推测进入。
 
-## Tool Boundary
+叙事性细纲是可以近似一比一转译成正文的压缩小说：它写清行动、信息、关系、感受和现实变化，但不追求成品修辞、逐句对白和表演性微动作。
 
-Backend tools prepare evidence. They do not decide the creative answer.
+正文中，心理通过景物、物件、称呼、交往和人物正在做的事流入叙述。尤利安的联想可以从前世到今生、从知识到私人记忆，允许偏移、停顿和无结论。思想性句子优先保留真问题和探索过程，不修成可摘录格言。
 
-Useful tools remain available:
+第一卷的尤利安是照教科书自学的魔法初学者。医生学徒是他的真实身份、生活来历和有限实务能力，不是主要人物卖点，不发展成持续医学升级线。
 
-- `context_pack.py` for compact project context;
-- `reference_workbench.py` for temporary source ledgers and synthesis when external or internal reference support matters;
-- `historical_workbench.py` only as a compatibility wrapper around historical/material-culture reference work;
-- `voice_lookup.py` and `voice_audit.py` as evidence scanners, not voice judges;
-- `style_lint.py` as a surface scanner, not a narrative execution reviewer;
-- `detail_accountability.py` as a support scanner, not a mandatory review step;
-- `canon_sync.py` and `rebuild_all.py` only after explicit canon confirmation.
+## 八、战斗规划
 
-The main coordinator uses these tools directly when they add value. It should compress tool output into the current unit's constraints and not hand raw reports to character action agents.
+战斗大纲先讲人物经历：日常秩序如何被危险打断，人物首先看见什么、担心谁、想保住什么，他的初始办法怎样生效或失败，能力如何以出乎意料的方式介入，最终是什么具体的人、关系或承诺使他继续行动。
 
-## Persistence
+大纲不使用“战场划分、动员、突破、反突破、独立时钟、胜负条件”的军棋报告代替小说。确定会改变人物感受、能力认知和后续因果的经过、转折、选择和结果；逐招动作、精确调度与技术性攻防留给细纲和正文。
 
-Temporary exploration stays temporary. Brainstorming, roleplay output, sample prose, diagnostics, source notes, review comments, and generated packets do not enter `knowledge_base/` or retrieval truth.
+## 九、自行复查
 
-Only explicit author confirmation or an unambiguous correction to stable project truth can start canon synchronization.
+交付前内部检查：
 
-After confirmed canon edits, rebuild derived layers with:
+- 是否匹配作者要求的产物和规模；
+- 页面上是否真有人在生活和经历事情，而非作者功能被依次执行；
+- 是否把自然、细腻、信息充分或生活质感误当成了故事运动；事情是否全部当场闭合，读者对下一步没有任何有根据的期待；
+- 开篇是否错过了人物生活真正开始变化的时刻，把最有重量的动词全部留在前史；若选择较晚入口，当前场景是否拥有独立成立的事件与变化；
+- 慢热段落是否仍有新鲜经验、人物魅力、关系移动或小型期待；
+- 尤利安是否有自己的行动与读者记忆，次要人物又是否仍保留完整生活；
+- 是否越过当前视角和人物知识边界；
+- 心理是否与景物、物件、称呼和交往同时发生，还是被补成另一段解释；
+- 是否过度追求精简、对称、数字、机锋和可摘录句子；
+- 世界观是否形成可感生活，而非说明块、名词堆积或故意隐瞒基本信息；
+- 战斗是否还是人物故事，而非军事流程报告；
+- 高潮和伏笔回收是否兑现了前期承诺的规模。
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\rebuild_all.py
-```
+若核心部分失败，从失败边界重做，不靠补心理、补象征、补术语或补一个巧妙句子维持原结构。检查结果通常不作为固定报告展示。
+
+## 十、工具与持久化
+
+检索、历史资料、工艺研究、声口扫描和连续性报告只提供证据与约束，不替代小说正在发生的事。
+
+脑暴、诊断、角色试演、样张、历史摘记和临时报告默认保留在对话或临时层。作者明确确认稳定内容后才进入 Wiki 或结构化知识库；作者要求彻底修订时，检查并重写所有仍会输出旧判断的活动来源，不只追加一条局部禁令。

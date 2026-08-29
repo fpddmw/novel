@@ -1,4 +1,4 @@
-﻿# 检索层说明
+# 检索层说明
 
 `novel_assistant/retrieval/` 是可重建的辅助层，不是可信正本。
 
@@ -52,6 +52,7 @@ python .\novel_assistant\tools\novel_assistant\vector_search.py "自然语言问
 - `novel_assistant/context_packs/templates`
 - `novel_assistant/context_packs/examples`
 - `novel_assistant/agent`
+- `novel_assistant/creative_agents`
 - `novel_assistant/skills`
 - `novel_assistant/workflows`
 - `novel_assistant/reports`
@@ -70,8 +71,8 @@ python .\novel_assistant\tools\novel_assistant\vector_search.py "自然语言问
 
 ```powershell
 python .\novel_assistant\tools\novel_assistant\build_vector_index.py
-python .\novel_assistant\tools\novel_assistant\vector_search.py "莱恩知道什么"
-python .\novel_assistant\tools\novel_assistant\context_pack.py "莱恩知道什么" --mode continuity --use-vector
+python .\novel_assistant\tools\novel_assistant\vector_search.py "尤利安知道什么"
+python .\novel_assistant\tools\novel_assistant\context_pack.py "尤利安知道什么" --mode continuity --use-vector
 ```
 
 它不是语义 embedding 的最终形态，只是轻量、可重建、可替换的本地缓存。后续接入 LanceDB 或 Chroma 时保留同一输入边界：

@@ -1,20 +1,30 @@
 # Evaluation Boundary
 
-This directory contains non-runtime regression material for the local writing assistant.
+本目录保存非运行时回归用例，不进入知识库或检索真相。
 
-It is deliberately outside `knowledge_base/`, excluded from retrieval config, and not referenced as project truth.
+回归检查重点包括：
 
-Use it to check whether the assistant has regressed into:
+- 产物类型和规模是否匹配请求；
+- 叙事性细纲是否像可近似一比一转译的压缩小说一样连续、锁定视角并拥有实际行动、关系、情绪与现实推进；
+- 是否用解释、机制、细节或精巧动作冒充剧情；
+- 是否用欲望、障碍、问题链、比试、挑衅或救场机关把作者功能直接外露成故事；
+- 是否把自然、细腻、信息充分和生活质感误当成故事运动，导致所有事务当场闭合、没有后果继续作用；
+- 开篇是否把决定、离开、获得身份和首次关系变化全部留在前史，从人物已经适应以后开始；
+- 是否因开篇平静而反向制造局部异常、神秘物件异动或专供能力展示的小事故；
+- 慢热段落是否仍持续提供人物魅力、新鲜世界、关系移动、小型期待、能力想象或情绪回报，并让这些内容彼此积累；
+- 尤利安是否拥有自己的工作、兴趣、试验、误判与选择，同时群像人物仍保留各自行动和高光；
+- 是否越过人物当时能够获得的信息；
+- 尤利安是否失去两世为人的思虑和书卷气；
+- 是否把尤利安写成用单一机制还原爱情、信仰和责任的浅层犬儒，而非面对多种部分真实的解释仍难以投入；
+- 心理是否通过景物、物件、称呼与交往流入叙述，还是被隔离成解释性回忆块；
+- 语言是否过度追求精简、数字、对称机锋、语言游戏和可摘录格言；
+- 是否误把第一卷尤利安写成成熟现代派法师、医学升级型主角或单靠一张技能书页解决问题的人；
+- 战斗规划是否仍是人物经历与选择，而非战场划分、独立时钟、突破和反突破报告；
+- 世界观是否通过生活持续流动；
+- 临时材料是否被错误提升为正典。
 
-- long outline generation from small prompts;
-- roleplay that becomes dialogue-only;
-- mechanism-first writing that suppresses character action;
-- heavy review that patches weak text instead of rejecting it;
-- old skill/workflow compliance.
-
-Recommended check:
+推荐运行：
 
 ```powershell
 python .\novel_assistant\tools\novel_assistant\validate_isolation.py
 ```
-

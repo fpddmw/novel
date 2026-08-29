@@ -44,7 +44,6 @@
   "historical_workbench_json_output": "novel_assistant/reports/historical_workbench/last_historical_workbench.json",
   "historical_workbench_source_template_output": "novel_assistant/reports/historical_workbench/source_notes.template.json",
   "historical_workbench_source_ledger": "novel_assistant/reports/historical_workbench/current_source_ledger.json",
-  "skill_call_log_output": "novel_assistant/reports/skill_call_log/skill_call_log.jsonl",
   "detail_accountability_markdown_output": "novel_assistant/reports/detail_accountability/last_detail_accountability.md",
   "detail_accountability_json_output": "novel_assistant/reports/detail_accountability/last_detail_accountability.json",
   "detail_accountability_handoff_output": "novel_assistant/reports/detail_accountability/detail_support_questions.json",

@@ -79,7 +79,7 @@ def build_steps(*, skip_tests: bool, skip_rebuild: bool, smoke: bool) -> list[tu
                         py,
                         str(TOOL_DIR / "wiki_projection.py"),
                         "export-pack",
-                        "铁匠铺 布莱克 莱恩 城市工坊来信",
+                        "铁匠铺 布莱克 尤利安 城市工坊来信",
                         "--type",
                         "external_ai",
                         "--top-k",
@@ -115,7 +115,7 @@ def build_steps(*, skip_tests: bool, skip_rebuild: bool, smoke: bool) -> list[tu
                     [
                         py,
                         str(TOOL_DIR / "voice_audit.py"),
-                        "莱恩说：我没事。",
+                        "尤利安说：我没事。",
                         "--text",
                         "--markdown",
                         "novel_assistant/reports/validation/smoke_voice_audit.md",

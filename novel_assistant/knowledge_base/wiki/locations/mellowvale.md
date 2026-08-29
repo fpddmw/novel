@@ -5,9 +5,9 @@ kind: location
 status: stable
 scope: volume_01
 aliases: [醇谷镇, 戴拉蒙男爵领]
-links: [faction_wayne, faction_second_prince, faction_inquisition, char_breke_dellamon, char_sylvia, char_lorenz, world_eastern_trade_routes, world_eastern_mage_ecology, institution_eastern_frontier_church_compact, institution_mellowvale_church_network, world_imperial_pressure_on_east]
-source_refs: [novel_assistant/knowledge_base/entities.json, 归档/旧版设定/03_A_Eastern_Politics.md, 作者对话确认:2026-06-06, 作者对话确认:2026-06-07, 作者对话确认:2026-07-19, 作者对话确认:2026-07-20, 作者对话确认:2026-07-21, 作者对话纠正:2026-07-21]
-updated: 2026-07-21
+links: [faction_wayne, faction_vesaran_steppe, faction_second_prince, faction_inquisition, char_breke_dellamon, char_sylvia, char_lorenz, world_eastern_trade_routes, world_eastern_steppe_frontier_order, world_eastern_mage_ecology, institution_eastern_frontier_church_compact, institution_mellowvale_church_network, world_imperial_pressure_on_east]
+source_refs: [novel_assistant/knowledge_base/entities.json, 归档/旧版设定/03_A_Eastern_Politics.md, 作者对话确认:2026-06-06, 作者对话确认:2026-06-07, 作者对话确认:2026-07-19, 作者对话确认:2026-07-20, 作者对话确认:2026-07-21, 作者对话纠正:2026-07-21, 作者对话确认:2026-07-23]
+updated: 2026-07-23
 ---
 # 醇谷
 
@@ -29,6 +29,8 @@ updated: 2026-07-21
 
 醇谷应有货栈、粮仓、门楼、镇卫、互市登记处、马市、草原商人停留区、翻译、牙人、契约书记员、多个教会设施和旧防护设施。这些东西不是装饰，而是地方贸易、安全、救济、文书和公共秩序的实际执行节点。
 
+醇谷也是 [[world_eastern_steppe_frontier_order|东境—维萨兰边疆秩序]] 最可见的地方接口之一。货栈和粮仓让歉收时仍有周转与救济，巡路、门楼和警报让商旅、医生与援军能够到达，登记和担保让守规矩的草原商人有地方追索欠款与赎回货物；对镇民而言，这些不是统治话术，而是避免村庄弃耕、市场衰败和下一次袭击无人响应的生活条件。同一批门禁、巡路、土地记录和战略物资许可，也会把维萨兰人的季节迁徙压进帝国能够登记和撤销的形式，在草原一侧产生土地、通行和政治依附后果。
+
 醇谷的地方治理也不等于男爵一人发令。男爵府军务与家政、市场与互市办事人员、镇卫和巡路人、持有小庄园或塔楼义务的低阶骑士、自由农与民兵头人、货栈和商旅善会、教会各堂所共同组成日常执行网络。布雷克拥有最终的男爵权威，却必须依靠这些人提供钱、记录、道路知识、兵员、粮食和社会信用。
 
 醇谷承担风险和日常执行，十字堡掌握账本、大钱和帝国文书。这种分工使醇谷容易受到现金流、认证、债务和维护预算变化的直接影响；某一卷中压力如何落到市场、镇卫和公共设施，由对应卷别材料说明。
@@ -43,4 +45,4 @@ updated: 2026-07-21
 
 写醇谷时，不要把它写成贫穷落后的边境村，也不要写成十字堡式商业城市。它应是条约制造出来的边境市场镇：有制度、有旧繁荣、有专业分工，但这些制度依赖侯爵权威、巡逻安全、互市合法性、十字堡结算体系和戴拉蒙家的执行力。
 
-第一卷中莱恩为何进入醇谷、谁已经驻留、婚礼产生什么法律冲突以及危机如何展开，以《第一卷大纲》和《素材池》为准。
+第一卷中尤利安为何进入醇谷、谁已经驻留、婚礼产生什么法律冲突以及危机如何展开，以《第一卷大纲》和《素材池》为准。

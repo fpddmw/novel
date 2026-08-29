@@ -1,61 +1,32 @@
 # novel_assistant
 
-`novel_assistant/` is the local writing-assistant layer for `西幻史诗`.
+`novel_assistant/` 是《西幻史诗》的本地写作辅助层。
 
-The runtime has been rebuilt around three agent classes:
+当前运行时采用单一写作协调者。旧 skill 中心模式和逐人物角色扮演多代理模式均已退役。普通创作入口是：
 
-- `main_coordinator`: understands the author's goal, controls the smallest useful creative unit, gathers compact context, uses tools directly, calls character action agents, and integrates the final product.
-- `character_action`: one instance per active character; roleplays situated action inside the scene, including observation, speech, silence, physical handling of reality, avoidance, misreading, and immediate consequence.
-- `final_pass_gate`: a short pass/fail check after integration. It never repairs weak text.
+- `LANGUAGE_POLICY.md`
+- `agent/orchestration.md`
+- `knowledge_base/wiki/meta/author_preferences.md`
+- `knowledge_base/style_samples/style_guide.md`（正文任务）
 
-The old skill-centered model is retired as a runtime. Skills and workflows are not default operating paths.
+## 目录
 
-Multi-agent creative work must use character action agents only. Do not create subagents for atmosphere, caravan texture, history, dialogue, outline, scene detail, logistics, or economy. The coordinator handles those as context, tools, or judgement, then passes only the current situational pressure to the relevant character.
+- `agent/`：当前写作运行说明。
+- `knowledge_base/`：Wiki、人物卡、势力卡、时间线、知识边界和其它可信来源。
+- `retrieval/`：可重建的关系、搜索、图谱和向量缓存。
+- `context_packs/`：针对具体问题生成的临时上下文包。
+- `tools/novel_assistant/`：检索、查证、同步、重建和验证工具。
+- `reports/`：临时报告，不是正典。
+- `evaluation/`：非运行时回归用例。
+- `development_plans/`：历史开发记录。
+- `creative_agents/`、`skills/`、`workflows/`：退役说明，不是运行入口。
 
-## Main Areas
+## 基本边界
 
-- `LANGUAGE_POLICY.md`: Chinese for creative judgement and author-facing synthesis; English for machine-facing interfaces; bilingual source search when useful.
-- `agent/`: runtime entry point. `agent/orchestration.md` points ordinary creative work to the new creative-agent layer.
-- `creative_agents/`: active collaboration protocol and agent class definitions.
-- `knowledge_base/`: confirmed project knowledge, Wiki pages, canon policy, entities, characters, factions, timelines, knowledge boundaries, information debts, and source records.
-- `retrieval/`: derived relation assertions, search index, story graph, vector manifest, and local vector cache. These are rebuildable caches.
-- `context_packs/`: temporary context-pack and export-pack mechanism.
-- `tools/novel_assistant/`: rebuild, retrieval, sync, report, reference, and validation tools used directly by the main coordinator when helpful.
-- `reports/`: temporary generated reports and workbench outputs.
-- `evaluation/`: non-runtime regression cases.
-- `development_plans/`: development notes and audits.
-- `skills/` and `workflows/`: removed runtime centers; only README retirement notices remain.
+创作先匹配产物类型和规模。人物行动、视角、知识边界、情绪、世界机制与现实条件由同一写作协调者综合判断。工具提供材料，不决定答案。
 
-## Operating Rule
-
-Normal creative work should not start by selecting a skill. It should start by identifying the author's requested product and the smallest useful unit.
-
-Character action is the first source of story life. Project knowledge, historical reference, mechanism support, and tool output support that action; they should not replace it.
-
-Do not preserve weak material by adding psychology, symbolism, terminology, historical explanation, or mechanism after the fact. If a generated unit fails, discard the failed unit and regenerate from the failed boundary.
-
-Do not ask character action agents for seed lists or trait displays. Define one current action-outline unit and ask what this person does now.
-
-## Truth Boundary
-
-Markdown/JSON/YAML source files are trusted truth. Relation assertions, search indexes, vector caches, generated context packs, reports, and evaluation files are derived or temporary.
-
-Temporary roleplay output, brainstorms, diagnostics, historical checks, samples, and review notes do not enter `knowledge_base/` or retrieval truth unless the author explicitly confirms them as stable project material.
-
-After confirmed canon edits:
+临时脑暴、样张、诊断、查证和上下文包不进入知识库。确认正典修改后运行：
 
 ```powershell
 python .\novel_assistant\tools\novel_assistant\rebuild_all.py
 ```
-
-## Export Packs
-
-Use `wiki_projection.py export-pack` when the current material needs to leave the local agent layer as a compact collaboration packet:
-
-```powershell
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "问题文本" --type scene
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "剧情/大纲问题" --type plot
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "外部 AI 写作任务" --type external_ai
-```
-
-`scene` exports an action-outline packet, `plot` exports a plot/discussion packet, and `external_ai` exports a stricter drafting packet for another AI. All outputs are temporary files under `context_packs/generated/` by default and are not canon.

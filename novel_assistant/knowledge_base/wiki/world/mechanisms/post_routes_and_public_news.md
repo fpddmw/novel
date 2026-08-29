@@ -6,8 +6,8 @@ status: reference
 scope: worldbuilding
 aliases: [邮差日, 固定邮班, 驿车, 邮路, 公共消息]
 links: [loc_steinbruck, loc_staernheim, thread_volume_01_opening_package, world_market_town_and_manor_lordship]
-source_refs: [作者对话确认:2026-06-30, "历史参照: Cambridge Campop, pre-industrial walking and everyday travel", "历史参照: late medieval and early modern postal routes"]
-updated: 2026-06-30
+source_refs: [作者对话确认:2026-06-30, 作者对话确认:2026-08-14, "历史参照: Cambridge Campop, pre-industrial walking and everyday travel", "历史参照: late medieval and early modern postal routes"]
+updated: 2026-08-14
 ---
 # 固定邮路与公共消息
 
@@ -23,7 +23,7 @@ updated: 2026-06-30
 
 小镇与区域城市之间的距离，应同时区分“日常生活距离”和“制度/消息距离”。对普通农户来说，超过一天往返范围的地方已经不属于日常市场；对邮骑、领主管事、商贩、采购人和携带文书的人来说，两日步行距离仍能形成稳定影响。
 
-以 [[loc_steinbruck|石桥镇]] 和 [[loc_staernheim|施塔恩海姆]] 为参照，较稳的尺度是：道路距离约 38-45 公里，普通步行或骡车约两日；快马、驿骑或紧急信使可压到半日至一日；雨雪、泥路、绕行、货车和病人会显著拖慢。这个距离让施塔恩海姆不会变成石桥镇农户日常赶集处，却能解释药材采购、邮袋、商队消息、官文和涤罪庭压力为什么能进入石桥镇。
+以 [[loc_steinbruck|石桥镇]] 和 [[loc_staernheim|施塔恩海姆]] 为参照，较稳的尺度是：道路距离约 38-45 公里，普通步行或骡车约两日；快马、驿骑或紧急信使可压到半日至一日；雨雪、泥路、绕行、货车和病人会显著拖慢。这个距离让施塔恩海姆不会变成石桥镇农户日常赶集处，却能解释药材采购、邮袋、商队消息、官文和教会内部变化如何间接影响石桥镇。
 
 ## 融入行文
 

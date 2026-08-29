@@ -30,3 +30,6 @@ novel_assistant/reports/**
 # Wiki projections and generated reading references
 第一卷/generated_*.md
 设定相关/generated_*.md
+
+# Claude Code local settings
+.claude/settings.local.json

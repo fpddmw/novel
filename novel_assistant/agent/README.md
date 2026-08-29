@@ -1,12 +1,5 @@
 # Agent Layer
 
-The agent layer now delegates ordinary creative work to `novel_assistant/creative_agents/`.
+普通创作由单一写作协调者完成。入口见 `orchestration.md`。
 
-Read `orchestration.md` for the runtime entry point. The old skill-centered model has been retired: skills may remain as archived craft notes or tool references, but they no longer define the default writing workflow.
-
-Runtime summary:
-
-- main coordinator controls target, context, tool use, pace, and integration;
-- character action agents create situated character behavior;
-- final pass gate accepts or rejects the current unit without repairing it.
-
+旧 skill 运行时和角色扮演多代理运行时都已退役。人物行动仍是创作判断的核心材料，但不再通过逐人物代理、角色试演或独立通过门组织。

@@ -5,6 +5,7 @@ import tempfile
 import unittest
 import json
 from pathlib import Path
+from unittest import mock
 
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -55,7 +56,27 @@ class ToolMechanismTests(unittest.TestCase):
         )
 
     def test_chapter_plan_records_are_capped_by_planning_source(self) -> None:
-        built = build_canon_relations.build()
+        chapter_path = ROOT / "novel_assistant/knowledge_base/chapter_plans/volume_01.json"
+        original_load_json = build_canon_relations.load_json
+        fixture = {
+            "volume": "第一卷",
+            "chapters": [
+                {
+                    "number": 1,
+                    "title": "测试章",
+                    "status": "current_draft",
+                    "function": "测试章节功能",
+                    "hook": "测试钩子",
+                    "location": "测试地点",
+                }
+            ],
+        }
+
+        def load_fixture(path: Path):
+            return fixture if path == chapter_path else original_load_json(path)
+
+        with mock.patch.object(build_canon_relations, "load_json", side_effect=load_fixture):
+            built = build_canon_relations.build()
         chapter_plan_path = "novel_assistant/knowledge_base/chapter_plans/volume_01.json"
         hit = next(
             item
@@ -71,7 +92,21 @@ class ToolMechanismTests(unittest.TestCase):
         self.assertEqual(hit["source_status_adjustment"]["to_layer"], "plot_planning")
 
     def test_chapter_plan_source_fields_use_array_indices(self) -> None:
-        built = build_canon_relations.build()
+        chapter_path = ROOT / "novel_assistant/knowledge_base/chapter_plans/volume_01.json"
+        original_load_json = build_canon_relations.load_json
+        fixture = {
+            "volume": "第一卷",
+            "chapters": [
+                {"number": 1, "title": "第一章", "function": "功能一", "hook": "钩子一"},
+                {"number": 2, "title": "第二章", "function": "功能二", "hook": "钩子二"},
+            ],
+        }
+
+        def load_fixture(path: Path):
+            return fixture if path == chapter_path else original_load_json(path)
+
+        with mock.patch.object(build_canon_relations, "load_json", side_effect=load_fixture):
+            built = build_canon_relations.build()
         chapter_plan_path = "novel_assistant/knowledge_base/chapter_plans/volume_01.json"
         fields_for_chapter_two = {
             item["source_field"]
@@ -84,7 +119,27 @@ class ToolMechanismTests(unittest.TestCase):
         self.assertNotIn("chapters[2].function", fields_for_chapter_two)
 
     def test_story_graph_node_primary_authority_stays_with_primary_source(self) -> None:
-        build_story_graph.build()
+        chapter_path = ROOT / "novel_assistant/knowledge_base/chapter_plans/volume_01.json"
+        original_load_json = build_story_graph.load_json
+        fixture = {
+            "volume": "第一卷",
+            "chapters": [
+                {
+                    "number": 1,
+                    "title": "测试章",
+                    "status": "current_draft",
+                    "function": "测试章节功能",
+                    "hook": "测试钩子",
+                    "location": "测试地点",
+                }
+            ],
+        }
+
+        def load_fixture(path: Path):
+            return fixture if path == chapter_path else original_load_json(path)
+
+        with mock.patch.object(build_story_graph, "load_json", side_effect=load_fixture):
+            build_story_graph.build()
         nodes_path = ROOT / "novel_assistant/retrieval/index/story_graph_nodes.jsonl"
         chapter_one = next(
             item

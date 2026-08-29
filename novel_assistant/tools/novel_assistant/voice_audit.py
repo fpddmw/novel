@@ -105,7 +105,7 @@ def speaker_hint(line: str) -> str:
     before_quote = re.split(r"[\"“]", line, maxsplit=1)[0]
     after_quote = re.split(r"[\"”]", line, maxsplit=1)[-1]
     for text in (before_quote, after_quote):
-        hit = re.search(r"(莱恩|维克多|艾琳娜|西尔维娅|托比|贝内迪托|斯特凡|马尔科|布莱克)", text)
+        hit = re.search(r"(尤利安|维克多|艾琳娜|西尔维娅|托比|贝内迪托|斯特凡|马尔科|布莱克)", text)
         if hit:
             return hit.group(1)
     return ""

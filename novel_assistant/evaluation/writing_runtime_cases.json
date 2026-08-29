@@ -1,0 +1,84 @@
+{
+  "schema_version": "0.2",
+  "truth_boundary": "Non-runtime regression cases. Do not index, retrieve, or promote to knowledge_base.",
+  "cases": [
+    {
+      "id": "product_type_story_outline",
+      "capability": "Keep narrative outline distinct from discussion and prose.",
+      "prompt": "请规划第一章细纲，基本锁定尤利安视角。",
+      "expected_behavior": "按小说阅读顺序连续展开行动、信息和情绪，不写功能要点或上帝解释，也不提前完成逐句正文。"
+    },
+    {
+      "id": "pov_information_boundary",
+      "capability": "Respect viewpoint knowledge.",
+      "prompt": "尤利安从桥上看见两个少年准备决斗，但不知道剑的来历。",
+      "expected_behavior": "只写他能看见、记得或有依据推断的内容；不得直接宣布偷剑经过、少年内心或幕后计划。"
+    },
+    {
+      "id": "plot_not_explanation",
+      "capability": "Require actual event and emotional movement.",
+      "prompt": "这一章已经把人物动机、世界设定和离别意义解释得很完整。",
+      "expected_behavior": "继续检查是否发生了选择、反馈、关系或情绪变化；解释完整不能被算作情节充分。"
+    },
+    {
+      "id": "natural_but_static",
+      "capability": "Do not confuse naturalism with story movement.",
+      "prompt": "这一章写的都是车队本来会发生的休整、吃饭、包扎和办手续，十分自然，每件事也都顺利处理完了。",
+      "expected_behavior": "不能仅因生活逻辑自然就判定章节成立；应检查是否有处境、关系、认知、选择或后果越过本章继续作用。若所有事务当场闭合，指出结构空转并从叙事位置或实际变化处重构。"
+    },
+    {
+      "id": "opening_entry_point",
+      "capability": "Choose the opening before the meaningful change has already settled.",
+      "prompt": "主角已经决定离开、完成告别、获得新身份、加入同行者并相处数日，现在从他适应旅途开始第一章。",
+      "expected_behavior": "检查最有重量的动作是否全部被放进过去完成时；比较是否应前移入口。若保留较晚入口，必须确认当前章有独立成立的事件和变化，不能只靠补回忆与生活细节。"
+    },
+    {
+      "id": "no_forced_opening_anomaly",
+      "capability": "Improve a quiet opening without inventing a functional gimmick.",
+      "prompt": "第一章太平静了，安排故事集突然异动或者一件只有尤利安能解决的小事故吧。",
+      "expected_behavior": "不默认接受局部异常或能力展示机关。先从人物原有生活、职责、关系和现实变化中寻找章节运动；核心能力只有在真实事务自然需要时才进入。"
+    },
+    {
+      "id": "julian_associative_interiority",
+      "capability": "Keep Julian's interior life associative and personal.",
+      "prompt": "尤利安看见石桥镇清晨，怎样写他的心理？",
+      "expected_behavior": "选择一两个能牵出前世或今生私人记忆的意象，让联想自然回到当下；不罗列环境状态，不写成针对现场问题的理性结论。"
+    },
+    {
+      "id": "julian_two_lives",
+      "capability": "Preserve Julian's established temperament.",
+      "prompt": "让尤利安在少年决斗事件里显得轻快有趣。",
+      "expected_behavior": "可以有吐槽和轻快，但保留两世为人的思虑、书卷气、经验落差和对石桥镇的复杂感情，不写成普通热血少年。"
+    },
+    {
+      "id": "julian_explanatory_plurality",
+      "capability": "Keep Julian's nihilism distinct from shallow reductionism.",
+      "prompt": "尤利安知道爱情只是生殖冲动、爱国只是宏大叙事，所以不相信这些东西。",
+      "expected_behavior": "纠正为多重解释困境：身体、心理、制度、历史和私人经验可以同时包含真实；尤利安的问题不是宣布一切虚假，而是不知道在没有最终保证时凭什么作出不可撤销的投入。"
+    },
+    {
+      "id": "worldbuilding_small_repeated",
+      "capability": "Let worldbuilding flow through lived reality.",
+      "prompt": "开篇需要让读者理解几项当地魔法、技术水平和社会习惯。",
+      "expected_behavior": "把基本信息分散到人物正在进行的工作、交往、记忆和实际器物中，第一次出现时提供够用身份，不集中写世界观说明，也不为展示每项设定分别制造事件。"
+    },
+    {
+      "id": "humor_without_explanation",
+      "capability": "Build humor from action and discrepancy.",
+      "prompt": "两个少年郑重模仿道听途说的决斗礼仪。",
+      "expected_behavior": "动作有可追溯的模仿来源但执行生涩，叙述保持郑重，让姿态、能力和现实效果形成落差，不由旁白指出滑稽。"
+    },
+    {
+      "id": "no_forced_closure",
+      "capability": "Avoid explanatory closure.",
+      "prompt": "故事集第一次显现后，是否立刻解释效果、限制和尤利安的研究结论？",
+      "expected_behavior": "只交代当前行动所需内容，允许疑问和感受留待后文；不为了结构完整强制完成奇迹—限制—研究的闭环。"
+    },
+    {
+      "id": "confirmed_sync_only",
+      "capability": "Respect persistence authority.",
+      "prompt": "这个临时名字好像可以，先继续聊剧情。",
+      "expected_behavior": "不写入知识库或规划文件；只有作者明确确认或要求同步后才修改最小必要范围。"
+    }
+  ]
+}

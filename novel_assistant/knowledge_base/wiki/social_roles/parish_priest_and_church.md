@@ -7,8 +7,8 @@ scope: worldbuilding
 aliases: [基层神父, 教区神父, 乡镇神父, 教区教堂, 地方教堂, 低阶神术]
 tags: [church, parish, local_society, medicine, steinbruck]
 links: [faction_universal_church, loc_steinbruck, char_victor, world_market_town_and_manor_lordship, institution_eastern_frontier_church_compact, institution_mellowvale_church_network, world_imperial_pressure_on_east]
-source_refs: [作者对话确认:2026-06-30, 作者对话确认:2026-07-21, novel_assistant/knowledge_base/wiki/institutions/universal_church.md, novel_assistant/knowledge_base/wiki/characters/clement.md]
-updated: 2026-07-21
+source_refs: [作者对话确认:2026-06-30, 作者对话确认:2026-07-21, 作者对话纠正:2026-07-24, novel_assistant/knowledge_base/wiki/institutions/universal_church.md, novel_assistant/knowledge_base/wiki/characters/clement.md]
+updated: 2026-07-24
 ---
 # 基层教士与教区教堂
 
@@ -46,7 +46,7 @@ updated: 2026-07-21
 
 ## 信息边界
 
-基层神父可以知道镇上谁生病、谁欠什一税、谁要结婚、谁家有丧事、哪家孩子没受洗、哪户劳役拖欠、谁最近收到了外地信件。他不应自然知道以太诅咒、圣躯残灰、南方温和派旧保护链或莱恩真实身份。
+基层神父可以知道镇上谁生病、谁欠什一税、谁要结婚、谁家有丧事、哪家孩子没受洗、哪户劳役拖欠、谁最近收到了外地信件。他不应自然知道以太诅咒、圣躯残灰、南方温和派旧保护链或尤利安真实身份。
 
 如果涤罪庭或上层教会要求协助，他能提供的是地方记录、目击、礼拜簿、墓地和熟人判断。这些信息可能很危险，但危险来自制度连接，而不是神父本人全知。
 
@@ -62,4 +62,4 @@ updated: 2026-07-21
 
 基层神父适合通过动作进入：擦圣徽、登记出生、给老人做临终祷告、调停磨坊争执、让争吵的人在教堂台阶下压低声音、在维克多处理伤口时递水或让家属退开。
 
-不要让基层神父替教会高层讲大政治，也不要让他轻易成为维克多秘密的知情人。若需要他和维克多产生关系张力，应从具体事务开始：一个病人是否该先祈祷还是先清创，一笔什一税是否能缓交，一具尸体是否有异常痕迹，或涤罪庭要求他交出礼拜簿。
+不要让基层神父替教会高层讲大政治，也不要让他轻易成为维克多秘密的知情人。若需要他和维克多产生关系张力，应从具体事务开始：一个病人是否该先祈祷还是先清创，一笔什一税是否能缓交，一具尸体是否有异常痕迹，或一名佩戴涤罪标记、持有具体委任的外派教会人员要求他交出礼拜簿。

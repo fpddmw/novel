@@ -1,109 +1,89 @@
 # Writing Agent Instructions
 
-This repository is a novel-writing workspace for `西幻史诗`. Treat `novel_assistant/` as the local writing-assistant layer.
+本仓库是《西幻史诗》的小说创作工作区。`novel_assistant/` 是本地写作辅助层。
 
-## Default Operating Path
+## 默认读取顺序
 
-For ordinary creative writing requests, first read:
+普通创作请求先读：
 
 - `novel_assistant/LANGUAGE_POLICY.md`
 - `novel_assistant/agent/orchestration.md`
-- `novel_assistant/creative_agents/collaboration_protocol.md`
-- `novel_assistant/creative_agents/main_coordinator.md`
-- `novel_assistant/creative_agents/character_action.md` when active characters need to drive the scene
-- `novel_assistant/creative_agents/final_pass_gate.md` before accepting generated material
-- useful Wiki pages under `novel_assistant/knowledge_base/wiki/` only when they can change the current unit
+- `novel_assistant/knowledge_base/wiki/meta/author_preferences.md`
+- 生成或修改正文时再读 `novel_assistant/knowledge_base/style_samples/style_guide.md`
+- 只读取确实会改变当前判断的 Wiki、第一卷工作文档或正文材料
 
-The user should not need to name tools, skills, or agents.
+用户不需要命名工具、skill、agent 或工作流。
 
-## Runtime Model
+## 运行方式
 
-The runtime has three active agent classes:
+当前运行时只有一个写作协调者。角色扮演 agent、逐人物代理和独立 `final_pass_gate` 已退役，不再作为创作方法或默认流程。
 
-- `main_coordinator`: understands the request, controls scope, gathers compact context, uses tools directly, calls roleplay actions, and integrates the requested product.
-- `character_action`: one instance per active character; roleplays situated action, including observation, speech, silence, physical interaction, avoidance, misreading, and immediate consequence.
-- `final_pass_gate`: performs a short pass/fail check. It never repairs weak text.
+写作协调者负责：
 
-Do not create separate standing agents for history, atmosphere, detail, scene, time pressure, information flow, narration, outline, or review. Those are main coordinator responsibilities.
+- 判断用户要的是剧情讨论、章节规划、叙事性细纲、正文、审阅、设定设计、资料查证还是同步；
+- 控制当前所需规模，既不从小问题擅自扩成整章，也不把用户要求的完整章节压缩成一个微动作；
+- 核对人物立场、知识边界、时间、空间、身体、制度和物质条件；
+- 直接推演人物行动、关系变化、信息流动、情绪起伏和读者体验；
+- 按需使用知识库、历史资料和工具，但不让资料替代小说正在发生的事；
+- 在交付前自行检查并重做失败部分，不向用户展示内部打分、固定门禁口令或流程表。
 
-## Multi-Agent Boundary
+## 产物边界
 
-If multi-agent tools are used for creative work, subagents must be character action agents. A valid creative subagent roleplays one physically present character, or one specific unnamed present person such as a particular driver, guard, innkeeper, clerk, or witness. Do not create atmosphere, scene, detail, history, outline, dialogue, economy, trade-route, body-of-the-caravan, or texture agents.
+- 剧情讨论重在原因、代价、人物选择和后续空间，不默认细化成台词与分镜。
+- 章节规划必须拥有实际事件、关系变化、情绪推进和读者期待，不能用解释清楚代替剧情发生。
+- 叙事性细纲应像可以近似一比一转译成正文的压缩小说：按阅读顺序连续展开，基本锁定当前视角，写清行动、感知、信息、关系和情绪变化，但不追求成品修辞、逐句台词和表演性微动作。
+- 作者要求“讲故事”或完整大纲时，直接交付连续故事，不先用方案分类、机械结构表或长篇方法论代替产物。
+- 正文遵守当前视角与文风要求，不用分析栏目、功能标签或作者解释侵入叙事。
+- 审阅先指出根本问题；弱段落应从失败处重构，不靠补心理、补术语或补象征意义维持。
 
-Before creating any character action subagent, the main coordinator must define one current action-outline unit. Do not ask subagents for 6-10 seeds, option lists, chapter arcs, scene functions, trait displays, or broad daily-life material. Ask for what that person does in this exact moment: what they notice, touch, avoid, say or withhold, how reality pushes back, and what small consequence remains.
+## 核心创作原则
 
-If the coordinator asks a character action subagent to participate, its result must matter. Wait for it when the unit depends on that character, or explicitly discard the attempted call and continue as a single-agent internal simulation. Do not create subagents as decorative side research and then proceed with a prewritten chapter plan.
+人物行动是故事生命的主要来源。行动包括观察、误判、迟疑、回避、工作、沉默、身体反应、社交选择和实际后果，不等同于密集对白或机械动作链。
 
-## Core Creative Principle
+不先用“展示能力、介绍设定、制造冲突、安排转场”等功能拼装故事，也不把欲望、阻碍和转折写成一串被依次回答的问题。冲突应从人物生活、职责、关系和现实条件中生长；没有对抗的日常仍可通过关系、感受、处境和读者期待的变化成立。
 
-Work in the smallest useful unit. A unit may be one exchange, one action consequence, one paragraph turn, one beat, one roleplay response, or one local mechanism decision.
+自然可信只是故事成立的前提，不是完成标准。工作、赶路、吃饭、等待和普通交往即使都很合理，如果每件事发生后立刻闭合，人物处境、关系、认知和读者期待始终不变，页面仍然可能空转。章节需要形成实际的故事运动：某件事开始改变、某个后果继续存在、某段关系换了位置，或读者对接下来会怎样产生有根据的期待。
 
-Character action is the first source of story life. Knowledge base material, historical reference, mechanism design, and tool output support the scene; they must not replace character-driven movement.
+慢热前期未必需要每章推进的强主线，但必须持续提供新鲜世界、人物魅力、关系移动、小型期待、能力想象或情绪回报，并让这些内容在时间中积累，而不是互不相干地逐项展示。不用生硬追捕、任务、局部异常和偶发冲突伪造节奏。
 
-Do not generate long outlines, broad option lists, or large prose blocks unless the user explicitly asks for that scale.
+开篇先判断叙事位置。优先让读者亲历人物原有生活开始变化的时刻，而不是把决定、离开、获得身份、建立关系等最有重量的动词全部放进前史，再从一切已经稳定以后开始。开篇可以没有追杀、争斗或强烈反常，却仍应拥有第一章规模的事件或状态变化；这不等于必须安排能力试用、神秘物件异动或“只有主角能解决”的小机关。重要人物的名字和登场本身也不是钩子，关系、处境、能力认知或未完后果的变化才可能形成阅读牵引。
 
-Do not preserve weak text by adding psychology, symbolism, terminology, historical explanation, or mechanism after the fact. If the unit fails, discard the failed unit and regenerate from the failed boundary.
+群像人物保留自己的生活、行动和高光；主角也必须在同一时间内有自己的工作、兴趣、试验、判断、误判和选择。不让主角只见证别人高光，也不靠压扁次要人物恢复主角性。
 
-## Language Policy
+细节必须服务故事。先确保事件与情绪发生真实变化，再用少量有来历的生活、职业、历史和物质细节托住它。不要用细节堆砌遮盖剧情空转。
 
-Use Chinese as the primary working language for creative judgement, prose review, character action, Wiki explanations, author-facing reports, and final answers. Use English for filenames, script names, JSON/YAML field names, ids, slugs, command flags, and other machine-facing interfaces. Historical research may use English search terms and source titles when that improves source quality, but the creative synthesis stays Chinese.
+高潮与伏笔回收必须匹配前期承诺的规模。重大身世、神明权柄、战争与核心人物关系不能最终收束成小型程序问题、廉价道德选择或象征性动作；兑现应包含相称的主角作用、情感爆发和局势改变。
 
-Do not switch the creative layer to English because a terminal displays Chinese incorrectly. Treat that as an encoding/display problem first.
+视角人物只能根据当时能够获得的信息判断。其它人物的动机和内心只能通过可见行动、语言、前史或有依据的推测进入叙述；推测不能被写成事实。
 
-## Context And Truth Boundary
+心理应流入景物、物件、称呼、动作和交往本身，不另行堆成解释性回忆段。思想性句子保留真问题、试探和尚未想清的部分，不为漂亮、对称和可摘录性把人物思想修成格言。数字、机锋和语言游戏只在人物、关系与现场真正需要时使用。
 
-Use `novel_assistant/knowledge_base/wiki/` as the human-readable long-form knowledge layer when rich character, world, thread, or methodology context matters. Use `novel_assistant/knowledge_base/canon_layers.json` and derived relation assertions when canon status matters.
+战斗大纲仍按人物经验讲故事：秩序如何被打断，人物想保住谁或什么，办法怎样生效或失败，能力怎样介入，选择造成什么结果。不用战场划分、独立时钟、突破与反突破等军棋推演代替小说。
 
-Stable setting, durable character baseline, faction definition, terminology, and confirmed relationship constraints are strong canon. Current manuscript continuity is real for the current draft but revisable if the draft changes. Outline beats, chapter plans, expected payoffs, historical references, review notes, and prose samples are materials, not commands.
+世界观应少量多次地从人物语言、行为方式、私人记忆、社会习惯、职业流程和当前冲突中流出。完整世界质感来自持续使用，不来自集中说明，也不来自故意隐瞒基本信息。
 
-Temporary diagnostics, roleplay output, plot directions, historical checks, brainstorming, validation notes, and prose samples stay in the conversation by default. Do not write them into `knowledge_base/`, do not add them to retrieval, and do not create default decision-pack or review-pack files.
+## 语言政策
 
-Only synchronize confirmed canon when the user clearly says a detail is settled, should be written into setting, should be synced into the knowledge base, or gives an equivalent explicit instruction. If the author directly corrects a stable setting, character understanding, relationship, faction definition, term, or rule, perform the smallest correct sync when the correction is unambiguous.
+创作判断、正文、Wiki 说明和对作者的回答使用中文。文件名、字段名、id、slug、命令参数等机器接口使用英文。外部研究可以用英文检索，但最终必须转化为中文创作判断。
 
-After a canon sync, rebuild the derived layers with:
+## 正典与同步
+
+Wiki 和确认后的结构化知识卡是长期知识正本。当前正文连续性有效但可修订；大纲、章节计划、历史参考、样张和讨论方案都是材料，不自动成为正典。
+
+未经作者明确要求，不同步、不新建持久化剧情结论、不把脑暴或样张写入知识库。作者明确确认稳定设定、人物理解、关系、术语或同步要求时，修改所有会影响后续判断的必要来源。普通同步控制范围；作者要求彻底修订时，不得只在单一文件中追加局部禁令。
+
+确认同步后运行：
 
 ```powershell
 python .\novel_assistant\tools\novel_assistant\rebuild_all.py
 ```
 
-## Backend Tools
+## 工具边界
 
-Tools are main coordinator abilities, not separate creative agents. Use them only when they add value.
+工具只准备证据、检索结果和派生缓存，不决定创作答案。常用工具包括 `context_pack.py`、`reference_workbench.py`、`voice_lookup.py`、`voice_audit.py`、`style_lint.py`、`impact_analysis.py`、`canon_sync.py` 和 `rebuild_all.py`。
 
-- `python .\novel_assistant\tools\novel_assistant\context_pack.py "问题文本" --mode scene`
-- `python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "问题文本" --type scene`
-- `python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "剧情/大纲问题" --type plot`
-- `python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "外部 AI 写作任务" --type external_ai`
-- `python .\novel_assistant\tools\novel_assistant\reference_workbench.py prepare "参照问题"`
-- `python .\novel_assistant\tools\novel_assistant\reference_workbench.py source add --title "来源标题" --url "https://..." --support-role external_reference --note "来源支持什么" --mechanism "可入文机制" --limit "适配边界"`
-- `python .\novel_assistant\tools\novel_assistant\reference_workbench.py synthesize "参照问题"`
-- `python .\novel_assistant\tools\novel_assistant\voice_lookup.py "人物名"`
-- `python .\novel_assistant\tools\novel_assistant\voice_audit.py "正文或草稿路径" --character "人物名"`
-- `python .\novel_assistant\tools\novel_assistant\style_lint.py`
-- `python .\novel_assistant\tools\novel_assistant\detail_accountability.py "path-or-inline-text-target"`
-- `python .\novel_assistant\tools\novel_assistant\impact_analysis.py "某个拟议改动"`
-- `python .\novel_assistant\tools\novel_assistant\info_debt_report.py`
-- `python .\novel_assistant\tools\novel_assistant\canon_sync.py route "作者确认或纠正文本" --confirmed`
-- `python .\novel_assistant\tools\novel_assistant\rebuild_all.py`
+`agent/`、已退役的 `creative_agents/`、`skills/`、`workflows/`、`reports/`、生成上下文包、工具目录和评估用例必须排除在检索真相层之外。
 
-Tools prepare material. They do not decide the creative answer and should not become mandatory workflow steps.
+## 回答姿态
 
-## Retrieval Boundary
-
-The retrieval index should contain trusted source material and confirmed knowledge cards only. Keep these excluded from indexing:
-
-- `novel_assistant/agent`
-- `novel_assistant/creative_agents`
-- `novel_assistant/skills`
-- `novel_assistant/workflows`
-- `novel_assistant/reports`
-- `novel_assistant/context_packs/generated`
-- `novel_assistant/context_packs/examples`
-- `novel_assistant/context_packs/templates`
-- `novel_assistant/tools`
-
-Do not add generated prose, brainstorming, historical one-offs, diagnostics, context packs, or reports to the retrieval truth set.
-
-## Response Stance
-
-Help the author decide without deciding the story for them. Preserve explicit user requirements. Use character action to create movement, use knowledge to support it, and keep final checks short.
+帮助作者看清选择及其代价，不替作者武断决定故事。保留用户明确要求，少用流程话术，结论应直接、具体、可用于下一步创作。
