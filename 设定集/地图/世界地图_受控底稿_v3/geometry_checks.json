@@ -1,0 +1,19 @@
+{
+  "status": "checked_approved_spatial_reference",
+  "imperial_member_kingdom_inside_empire": true,
+  "holy_see_and_vilia_inside_empire": true,
+  "north_access_avoids_woodland_state": true,
+  "east_bypass_avoids_woodland_state": true,
+  "woodland_road_crosses_woodland_state": true,
+  "roads_cross_water": false,
+  "sea_route_crosses_land": false,
+  "local_route_km": {
+    "十字堡—诺尔哈芬": 201.5,
+    "十字堡—晨星堡": 87.0,
+    "晨星堡—醇谷": 145.2
+  },
+  "east_march_share_percent": 5.9,
+  "not_checked": [
+    "Elevation gradients, climate simulation, and precise legal borders."
+  ]
+}

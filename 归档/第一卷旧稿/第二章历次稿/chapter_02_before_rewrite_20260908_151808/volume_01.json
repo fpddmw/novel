@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.3",
+  "canon_layer": "plot_planning",
+  "canon_status": "planned",
+  "status_note": "2026-09-08 第一章已依确认方向重写，当前细纲待作者审阅；新增具体经历不自动成为长期设定。其余章节状态按各卷入口。",
+  "volume": "第一卷",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "出远门",
+      "status": "outline_draft",
+      "path": "第一卷/正文/chapter_01_rewrite_20260908.md",
+      "location": "石桥镇、施塔恩海姆、入境前的送嫁旅途",
+      "function": "不太悲伤的告别与采购返运后入队；见识贯穿主观旅途回忆，知识、相处与星空承载后半章重心。",
+      "hook": "未固定收束。关系由同行中真实交往延续；书页无异常预兆。",
+      "path_role": "working_outline",
+      "draft_path": "第一卷/正文/chapter_01_rewrite_20260908.md",
+      "status_note": "已按作者要求重写原文件，上一稿备份、更早稿件保留；本轮细纲待审阅。",
+      "planning_path": "第一卷/chapter_01_direction_20260908.md"
+    },
+    {
+      "number": 2,
+      "title": "赴宴途中",
+      "status": "outline_draft",
+      "path": "第一卷/细纲/chapter_02_rework_20260908.md",
+      "location": "关口接应与十字堡的旅途回忆；当前醇谷迎候场地",
+      "function": "强主观回忆西尔维娅出场、星星说法与学院相识、图册消费和十字堡停留；同行逐渐熟悉，回忆追上迎亲演出与真实袭击。",
+      "hook": "车夫中箭，尤利安开始拖救；演出期间没有故事集异常暗示。"
+    },
+    {
+      "number": 3,
+      "title": "迎亲遇袭（暂名）",
+      "status": "needs_rewrite",
+      "path": "第一卷/细纲/chapter_03_revision_20260906.md",
+      "path_role": "outdated_reference",
+      "planning_path": "第一卷/大纲.md",
+      "status_note": "旧稿保留，既有试验与主动选篇前提作废。承接重制版第二章，首次回应在危局发生。",
+      "location": "十字堡之后、接近醇谷的戴拉蒙控制区",
+      "function": "保留前中后段共同遇袭的总体条件，尤利安及早行动；危局首次出现发光书页、幻觉与现实交织及实际回应，具体战斗尚未重写。",
+      "hook": "具体篇目、效果、伤亡和公事箱结果未定，不从旧断桥稿继承；首次回应时尤利安不知永久代价。"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.3",
+  "canon_layer": "plot_planning",
+  "canon_status": "planned",
+  "status_note": "2026-09-09 第三章按作者认可方案重写待审；第二章同步援军日记、演出人员与中枪结尾。书页镜头向读者展示，人物卷末才认出来源。旧稿完整备份。",
+  "volume": "第一卷",
+  "volume_outline_path": "第一卷/大纲.md",
+  "volume_outline_note": "2026-09-13 新建卷级叙述大纲；下列章节内容及采用、暂留、待审状态不变。原章节详案随原大纲重命名保留。",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "出远门",
+      "status": "outline_draft",
+      "path": "第一卷/正文/chapter_01_rewrite_20260908.md",
+      "location": "石桥镇、施塔恩海姆、入境前的送嫁旅途",
+      "function": "不太悲伤的告别与采购返运后入队；见识贯穿主观旅途回忆，知识、相处与星空承载后半章重心。",
+      "hook": "未固定收束。关系由同行中真实交往延续；书页无异常预兆。",
+      "path_role": "working_outline",
+      "draft_path": "第一卷/正文/chapter_01_rewrite_20260908.md",
+      "status_note": "作者明确指出现稿仍有同类问题，暂留不要求立即返工；不是质量认可或成功范例。旧稿均保留。",
+      "planning_path": "第一卷/chapter_01_direction_20260908.md"
+    },
+    {
+      "number": 2,
+      "title": "赴宴途中",
+      "status": "outline_draft",
+      "path": "第一卷/细纲/chapter_02_confirmed_20260908.md",
+      "location": "关口接应与十字堡的旅途回忆；当前醇谷迎候场地",
+      "function": "从车上图册回想关口初见、海光与施法疑问、自由意志和大学交谈；十字堡买书、银价与停留；回到迎亲传奇、骑术和车夫中枪。",
+      "hook": "车夫中枪，尤利安开始拖救；演出期间没有故事集异常暗示。",
+      "path_role": "working_outline",
+      "planning_path": "第一卷/情节与事件详案.md",
+      "status_note": "保留采用正文与魔法交流；本轮补普通援军日记、受邀演出人员，将车夫改为中枪；原文完整备份。"
+    },
+    {
+      "number": 3,
+      "title": "迎亲遇袭（暂名）",
+      "status": "outline_draft",
+      "path": "第一卷/细纲/chapter_03_rewrite_20260908.md",
+      "path_role": "working_outline",
+      "planning_path": "第一卷/情节与事件详案.md",
+      "status_note": "按作者认可的战斗经过重写待审；剑术、受邀演出人员、书页镜头与地方援军核查已落实。具体动作、伤亡、装备与电影取材仍属本稿细节。",
+      "location": "十字堡之后、接近醇谷的戴拉蒙控制区",
+      "function": "无敌方法师；绑架与劫掠造成全队危局。尤利安以防身剑术、身体优势和雷鸣波配合护卫救人，各主要人物同时抵抗和接应。未知骑兵逆转全场，地方援军随后赶到并核查骑兵归属。",
+      "hook": "读者看见笔记本翻页发光，人物未察觉；战后地方援军不知先到骑兵的来历，疑问保留至卷末婚礼危局再揭晓。",
+      "draft_path": "第一卷/细纲/chapter_03_rewrite_20260908.md"
+    }
+  ]
+}

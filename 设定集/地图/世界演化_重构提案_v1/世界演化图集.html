@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>诸国与古老疆域 · 六期演化</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f0e5,#202724);--fg:light-dark(#25352e,#ebe8df);--line:light-dark(#c8c5b6,#536259);--sel:light-dark(#304c41,#b8d0bd);--selfg:light-dark(#fff,#1d2b22)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:"Microsoft YaHei",sans-serif;line-height:1.8}main{max-width:1440px;margin:auto;padding:24px}h1{font-size:28px;font-weight:500;margin:0}p{margin:10px 0 18px}nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}button{font:inherit;color:inherit;border:1px solid var(--line);background:transparent;padding:8px 14px;border-radius:4px;cursor:pointer}button[aria-pressed="true"]{background:var(--sel);color:var(--selfg);border-color:var(--sel)}a{color:inherit;text-underline-offset:4px}figure{margin:0}figure img{width:100%;height:auto;display:block}figcaption{padding:12px 0;max-width:960px}footer{border-top:1px solid var(--line);margin-top:20px;padding-top:16px;display:flex;flex-wrap:wrap;gap:20px}.note{font-size:14px;opacity:.8}@media(max-width:600px){main{padding:14px}h1{font-size:22px}button{padding:8px 10px}}
+</style>
+</head>
+<body><main>
+<h1>诸国与古老疆域</h1>
+<p class="note">已撤回的世界地图试稿 · 地理比例、国家划分与历史未获采用。当前先讨论政治，再重绘地图。</p>
+<nav aria-label="选择历史时期">
+<button type="button" data-stage="0" aria-pressed="false">山川与生境</button>
+<button type="button" data-stage="1" aria-pressed="false">诸神与早期诸国</button>
+<button type="button" data-stage="2" aria-pressed="false">神战与断裂</button>
+<button type="button" data-stage="3" aria-pressed="false">飞升后的重建</button>
+<button type="button" data-stage="4" aria-pressed="false">诸国扩张</button>
+<button type="button" data-stage="5" aria-pressed="true">小说当代</button>
+</nav>
+<figure>
+<a id="full" href="05_小说当代.png" target="_blank" rel="noopener"><img id="map" src="05_小说当代.png" width="3200" height="2540" alt="小说当代：人类帝国位于北方河谷，东境在其东北；三片木精灵诸邦、东西矮人国家与东湾高等精灵帝国各有历史来历。"></a>
+<figcaption id="caption" aria-live="polite">当代格局：帝国沿古代河谷扩张，东境逐步纳入边区；北湖、山麓和东林的精灵诸邦经历不同，山国与迁居城市同时存在。色块表示主要统治范围或诸邦分布。</figcaption>
+</figure>
+<footer>
+<a href="世界演化_六期并列.png" target="_blank" rel="noopener">六期并列对照</a>
+<a href="世界演化说明.md">历史推演与当代关系</a>
+
+</footer>
+</main>
+<script>
+(()=>{
+const stages=[
+['00_山川与生境.png','山川与生境：洛瑟山系分隔北流的塔伦河与南向河谷；湖群、森林、内海港湾和草原先于后来的疆界存在。'],
+['01_诸神与早期诸国.png','多个文明中心：湖冠诸国、塔伦诸城、东西山国与东湾港市共同存在。人类居于古代城市、边地和独立诸邦之中。色块表示政治文化活动区。'],
+['02_神战与断裂.png','河冠王廷要求盟国接受共同神权，湖国拒诏；长汛与战争破坏低地城市。居民北上投亲，或经南向河谷与海路迁往东湾；部分山国封门撤离。红箭头标出主要迁徙方向。'],
+['03_飞升后的重建.png','北湖保留旧王统，南麓形成新的精灵共同体；河谷幸存人口修复农业与道路，东湾港市联合立国。矮人迁居城市与仍然强盛的山地国家并存。'],
+['04_诸国扩张的时代.png','河谷王国逐渐形成帝国并向东设边区；西方诸侯建立巴隆，山口南端形成自由港市。东湾帝国征服林地诸邦，战争与盟约改变土地归属。'],
+['05_小说当代.png','当代格局：帝国沿古代河谷扩张，东境逐步纳入边区；北湖、山麓和东林的精灵诸邦经历不同，山国与迁居城市同时存在。色块表示主要统治范围或诸邦分布。']
+];
+const map=document.getElementById('map'), full=document.getElementById('full'), caption=document.getElementById('caption');
+document.querySelectorAll('button[data-stage]').forEach(button=>button.addEventListener('click',()=>{
+const stage=Number(button.dataset.stage), [source,description]=stages[stage];
+map.src=source;full.href=source;map.alt=description;caption.textContent=description;
+document.querySelectorAll('button[data-stage]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+}));
+})();
+</script>
+</body></html>

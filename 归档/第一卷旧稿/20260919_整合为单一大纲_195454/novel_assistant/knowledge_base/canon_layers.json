@@ -1,0 +1,261 @@
+{
+  "schema_version": "0.1",
+  "principle": "Markdown, JSON, and YAML files remain the trusted source. Relation files, search indexes, reports, context packs, and future vector stores are derived layers that must be rebuildable from trusted source files.",
+  "truth_model": {
+    "trusted_source": [
+      "active Wiki pages and confirmed structured knowledge cards",
+      "confirmed knowledge_base cards",
+      "source registry and canon policy files"
+    ],
+    "derived_cache": [
+      "novel_assistant/retrieval/index/search_index.json",
+      "novel_assistant/retrieval/index/canon_assertions.jsonl",
+      "novel_assistant/retrieval/index/canon_assertions.json",
+      "novel_assistant/retrieval/index/vector_manifest.json",
+      "novel_assistant/retrieval/vector_index",
+      "novel_assistant/context_packs/generated",
+      "novel_assistant/reports"
+    ],
+    "rule": "If a derived cache disagrees with a trusted source, the trusted source wins and the cache must be rebuilt."
+  },
+  "canon_statuses": [
+    {
+      "id": "stable",
+      "meaning": "A confirmed setting, character baseline, world rule, faction definition, term, or durable relationship constraint.",
+      "sync_rule": "May enter the relation layer and be used as a strong anti-contradiction boundary."
+    },
+    {
+      "id": "current_draft",
+      "meaning": "A fact that has happened in the current manuscript draft or a continuity fact implied by written scenes.",
+      "sync_rule": "May enter the relation layer as current continuity, but remains revisable if the manuscript changes."
+    },
+    {
+      "id": "outline_draft",
+      "meaning": "A beat or state from a detailed outline or key-scene draft that has not fully become manuscript continuity.",
+      "sync_rule": "May be retrieved as planning evidence, not enforced as a hard rule."
+    },
+    {
+      "id": "planned",
+      "meaning": "A future plot plan, expected payoff, chapter function, or provisional route.",
+      "sync_rule": "Keep visible as planning material; do not treat as a fixed canon boundary."
+    },
+    {
+      "id": "reference",
+      "meaning": "Historical, material-culture, style, or craft reference used to enrich judgement.",
+      "sync_rule": "Do not harden unless the author confirms a setting rule or source record."
+    },
+    {
+      "id": "pending_confirmation",
+      "meaning": "A possible update that the author has not clearly confirmed as stable project truth.",
+      "sync_rule": "Keep in the conversation by default. If persistence is explicitly requested, mark it pending and exclude it from stable relation queries."
+    },
+    {
+      "id": "temporary",
+      "meaning": "Brainstorming, sample prose, review notes, generated context packs, tool reports, or one-off research discussion.",
+      "sync_rule": "Never enter knowledge_base or relation outputs by default."
+    },
+    {
+      "id": "deprecated",
+      "meaning": "A prior fact or plan kept only to explain historical project drift.",
+      "sync_rule": "Exclude from active relation queries unless the user is auditing changes."
+    }
+  ],
+  "canon_layers": [
+    {
+      "id": "hard_setting",
+      "contains": "Confirmed world rules, magic and technology rules, institutional rules, geography, chronology anchors, and material constraints.",
+      "default_status": "stable"
+    },
+    {
+      "id": "character_baseline",
+      "contains": "Durable role, temperament, capability boundaries, voice tendencies, scene rules, and character-specific prohibitions.",
+      "default_status": "stable"
+    },
+    {
+      "id": "relationship_baseline",
+      "contains": "Stable relationship state, interaction pattern, trust boundary, hierarchy, debt, or known emotional route.",
+      "default_status": "stable"
+    },
+    {
+      "id": "faction_definition",
+      "contains": "Faction identity, interests, institutional logic, operating method, public role, and durable conflict posture.",
+      "default_status": "stable"
+    },
+    {
+      "id": "terminology",
+      "contains": "Names, aliases, glossary definitions, naming rules, and term usage constraints.",
+      "default_status": "stable"
+    },
+    {
+      "id": "draft_continuity",
+      "contains": "Events, positions, knowledge states, and relationship changes that have occurred in the current manuscript draft.",
+      "default_status": "current_draft"
+    },
+    {
+      "id": "knowledge_boundary",
+      "contains": "Who knows, does not know, misreads, or underestimates a fact at a manuscript or outline position.",
+      "default_status": "current_draft"
+    },
+    {
+      "id": "information_boundary",
+      "contains": "Foreshadowing, information debts, reveal timing, reader knowledge, character knowledge, and payoff risks.",
+      "default_status": "current_draft"
+    },
+    {
+      "id": "plot_planning",
+      "contains": "Chapter functions, outline beats, future route designs, expected payoffs, and planned set pieces.",
+      "default_status": "planned"
+    },
+    {
+      "id": "style_reference",
+      "contains": "Confirmed style discipline and manuscript-derived style samples.",
+      "default_status": "reference"
+    },
+    {
+      "id": "historical_reference",
+      "contains": "External or analogical historical mechanisms used as creative material.",
+      "default_status": "reference"
+    },
+    {
+      "id": "temporary_workspace",
+      "contains": "Reports, generated context packs, brainstorming notes, diagnostics, and sample prose.",
+      "default_status": "temporary"
+    },
+    {
+      "id": "pending_confirmation",
+      "contains": "Author-facing minimal confirmations waiting for a clear yes/no or a concrete correction.",
+      "default_status": "pending_confirmation"
+    },
+    {
+      "id": "canon_governance",
+      "contains": "Layer definitions, source registry, entity dictionary, rebuild policy, and synchronization boundary rules.",
+      "default_status": "stable"
+    }
+  ],
+  "source_path_defaults": [
+    {
+      "path_prefix": "第一卷/正文/",
+      "canon_layer": "draft_continuity",
+      "canon_status": "current_draft"
+    },
+    {
+      "path_prefix": "第一卷/情节与事件详案.md",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned"
+    },
+    {
+      "path_prefix": "第一卷/大纲.md",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/characters/",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/factions/",
+      "canon_layer": "faction_definition",
+      "canon_status": "stable"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/glossary/",
+      "canon_layer": "terminology",
+      "canon_status": "stable"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/timelines/",
+      "canon_layer": "draft_continuity",
+      "canon_status": "current_draft"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/timeline_positions/",
+      "canon_layer": "draft_continuity",
+      "canon_status": "current_draft"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/knowledge_boundaries/",
+      "canon_layer": "knowledge_boundary",
+      "canon_status": "current_draft"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/info_debts/",
+      "canon_layer": "information_boundary",
+      "canon_status": "current_draft"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/foreshadowing/",
+      "canon_layer": "information_boundary",
+      "canon_status": "current_draft"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/chapter_plans/",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/style_samples/",
+      "canon_layer": "style_reference",
+      "canon_status": "reference"
+    }
+  ],
+  "sync_decision": {
+    "direct_sync_when_clear": [
+      "The author explicitly states that a setting, character trait, relationship, rule, faction definition, term, or correction is settled as canon.",
+      "The author directly corrects the assistant's understanding of an existing stable fact.",
+      "The author asks the assistant to update, write into, sync, record as official, or treat as the new version."
+    ],
+    "ask_minimal_confirmation_when": [
+      "The statement sounds like a possible stable correction but could still be brainstorming.",
+      "The change would overwrite a stable card, source registry entry, or relation assertion.",
+      "The change turns a future plan into a hard world rule or durable character baseline."
+    ],
+    "do_not_sync_by_default": [
+      "Plot exploration, candidate outlines, unchosen options, sample-only details, one-off historical mechanisms, review findings, generated dialogue, and diagnostic labels.",
+      "New names, locations, objects, customs, or lines that appear only inside AI-generated prose samples.",
+      "Tool reports and generated context packs."
+    ],
+    "after_sync": [
+      "Edit the smallest trusted source file or knowledge card.",
+      "Preserve source_refs and canon status.",
+      "Run the rebuild command so relation and retrieval caches reflect the change."
+    ]
+  },
+  "relation_layer": {
+    "outputs": [
+      "novel_assistant/retrieval/index/canon_assertions.jsonl",
+      "novel_assistant/retrieval/index/canon_assertions.json"
+    ],
+    "assertion_fields": [
+      "id",
+      "subject",
+      "predicate",
+      "object",
+      "assertion",
+      "canon_layer",
+      "canon_status",
+      "scope",
+      "source_path",
+      "source_field",
+      "source_refs",
+      "updated_at"
+    ],
+    "query_order": [
+      "stable",
+      "current_draft",
+      "outline_draft",
+      "planned",
+      "reference"
+    ],
+    "boundary": "The relation layer is precise retrieval support. It may warn against contradictions, but it does not freeze plot planning into permanent canon."
+  },
+  "rebuild": {
+    "command": "python .\\novel_assistant\\tools\\novel_assistant\\rebuild_all.py",
+    "steps": [
+      "rebuild canon assertions",
+      "rebuild JSON search index",
+      "rebuild vector manifest",
+      "rebuild local vector cache"
+    ]
+  }
+}

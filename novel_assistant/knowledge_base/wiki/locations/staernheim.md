@@ -5,9 +5,9 @@ kind: location
 status: stable
 scope: volume_01
 aliases: [商路城市, 东境前补给站]
-links: [char_ryan, char_elena, loc_steinbruck, faction_corvino, faction_inquisition, world_post_routes_and_public_news]
-source_refs: [novel_assistant/knowledge_base/entities.json, 作者对话确认:2026-06-30, 作者对话确认:2026-07-19, 作者对话确认:2026-07-20, "历史参照: Cambridge Campop, pre-industrial walking and everyday travel"]
-updated: 2026-07-20
+links: [char_ryan, char_elena, loc_steinbruck, faction_corvino, faction_inquisition, world_post_routes_and_public_news, loc_eastern_geography]
+source_refs: [novel_assistant/knowledge_base/entities.json, 作者对话确认:2026-06-30, 作者对话确认:2026-07-19, 作者对话确认:2026-07-20, "历史参照: Cambridge Campop, pre-industrial walking and everyday travel", 作者彻底重构授权:2026-09-25, 作者东境形成地形与命名同步授权:2026-09-26]
+updated: 2026-09-26
 ---
 # 施塔恩海姆
 
@@ -23,8 +23,8 @@ updated: 2026-07-20
 
 这个距离意味着：对普通农户来说，施塔恩海姆已经是远程行动，需要明确目的、费用和时间代价；对维克多的药材采购、邮路消息、区域运输、官文抵达和涤罪庭压力来说，它仍然足够近，能把外部世界的变化传到石桥镇。
 
-施塔恩海姆已经确定是区域采购和交通节点。它究竟位于通往灰山山口的帝国入境主路本身，还是通过支路接入，仍须在地图与道路设定中压实。
+施塔恩海姆已经确定是区域采购和交通节点。它究竟位于通往哈尔登山口的帝国入境主路本身，还是通过支路接入，仍须在地图与道路设定中压实。
 
 ## 剧情发展边界
 
-尤利安在施塔恩海姆的采购、候选排除、灰色场所冲突、与艾琳娜的接触、身份转换和离城方式，均属于第一卷剧情状态，以《第一卷大纲》和《素材池》为准。本页不固定人物在此时的知识、行动顺序或事件结果。
+第一卷整体待重写。尤利安是否在此办理采购、结清住宿、加入同行队伍或接触其他人物，均由新的路线与事件安排确定。本页保留区域采购和交通节点的稳定功能，不把旧送嫁队临时医护、入队登记或身份转换安排作为已经发生的经历。

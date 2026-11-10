@@ -1,0 +1,62 @@
+[
+  {
+    "path": "第一卷/大纲.md",
+    "sha256": "d60329892726f251bc4c7ed3b4f4d05eea6f97f276ed96ca6071eba36123e547"
+  },
+  {
+    "path": "第一卷/README.md",
+    "sha256": "bceb574c26bc0b7969e28915ec5062f671397b34924ffd64108089a9db1a4108"
+  },
+  {
+    "path": "AGENTS.md",
+    "sha256": "224381f508d6fc8b985cda645e6a7f05bcf464bfbbe0d0fe0b3dbc0ee0c66210"
+  },
+  {
+    "path": "README.md",
+    "sha256": "ae6c690739c04ba58e68f161b39132c7352764ad62202a967a8e11d0205dfec7"
+  },
+  {
+    "path": "新版大纲.md",
+    "sha256": "035d700b557f1dee701a596e9b3d00e7bc7eeab1680ce779eff69f3bd28770f7"
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/benedetto.md",
+    "sha256": "aa4e2a1cef9706745ce3d39e6f1e9cb19c9ec8c8589aa818e2a98a2e6a355f30"
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/lorenz.md",
+    "sha256": "9e35c2649b831bf7f4fd220bc3fc6d37f3dd63864a3ffadb0dd9b6bd6aa90e8d"
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/corvino_house.md",
+    "sha256": "ead93649171e0c9398110168e6d7d8dc2a7099b7951f9b0aa2008ae5d8751fe4"
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/eastern_noble_houses.md",
+    "sha256": "a32b79be91dfbae35591ee2ebfdcb3597926190940d15bfb512798b53210729a"
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/imperial_high_nobility.md",
+    "sha256": "379460bfc5fe54ac55bf1e3af4a687a57789265597509119e6a83325c725be9f"
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/second_prince_camp.md",
+    "sha256": "383d1ced7de4aa094907635a82b14e4720e3988909f4bc84307920711c3a9ac4"
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/wayne_marquisate.md",
+    "sha256": "0440127ffcb9ab89c482cd6025dbb20b5ffca46ca1580c0586bf4eda66eb85f2"
+  },
+  {
+    "path": "novel_assistant/knowledge_base/chapter_plans/volume_01.json",
+    "sha256": "f2060ba9103769c427e02aa66c986370a1405a45f02552ed77a567eb50d727bb"
+  },
+  {
+    "path": "novel_assistant/knowledge_base/sources.json",
+    "sha256": "096ac85e0d6198266b83d9e469e1a2bcbcb36a1d0587a4d7dba85747da178b32"
+  },
+  {
+    "path": "novel_assistant/tools/novel_assistant/config.json",
+    "sha256": "6da97a1e4243ffb7d11b1dc605e4668d17af72ea2528f160d04d84ef0fcf290d"
+  }
+]

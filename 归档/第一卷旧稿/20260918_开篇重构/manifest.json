@@ -1,0 +1,622 @@
+[
+  {
+    "bytes": 92368,
+    "path": "同步前快照/新版大纲.md",
+    "sha256": "A8A87DD6F799D86D7577A92558F47135B257F2341CC033380953A7CEE915C3EF"
+  },
+  {
+    "bytes": 2608,
+    "path": "同步前快照/README.md",
+    "sha256": "E41E84C9EDCD3FD8A10B4E690C09B54879401D9E3F4DAAD6AD523941DDA91C12"
+  },
+  {
+    "bytes": 330,
+    "path": "同步前快照/novel_assistant/PROJECT_GUIDE.md",
+    "sha256": "65E86F2926C4E1C370887982525E9FFFE8A4878BAFB3015C0563139EB46C92ED"
+  },
+  {
+    "bytes": 1650,
+    "path": "同步前快照/novel_assistant/README.md",
+    "sha256": "956E831385F9FAB3179B413FA09FBA9C97EE932CC83457F274BE5CE5DC6840D0"
+  },
+  {
+    "bytes": 10312,
+    "path": "同步前快照/novel_assistant/knowledge_base/canon_layers.json",
+    "sha256": "4339F13655F46919A2FC58850F48D318852D066307D5571B73F656E461BD5577"
+  },
+  {
+    "bytes": 19266,
+    "path": "同步前快照/novel_assistant/knowledge_base/entities.json",
+    "sha256": "FA64CD2666B0532060D84BE4671B5525600689F1372A5FEF1709433BFD6212B2"
+  },
+  {
+    "bytes": 667,
+    "path": "同步前快照/novel_assistant/knowledge_base/manuscript_status.json",
+    "sha256": "D6887B49B99C6EF361A3E7D89AB544ED49923494C1B3825D121439EB30C0FD05"
+  },
+  {
+    "bytes": 9753,
+    "path": "同步前快照/novel_assistant/knowledge_base/README.md",
+    "sha256": "FA611F91E3160B9722C418A0A4A862EA2DB6F22E27ABBDB1EDB9B58A2052B6FC"
+  },
+  {
+    "bytes": 14323,
+    "path": "同步前快照/novel_assistant/knowledge_base/sources.json",
+    "sha256": "C0910BB8CAB06FAE2F6282C2C4483265685689B27844CEE4EFCA15D4B8AE3230"
+  },
+  {
+    "bytes": 3291,
+    "path": "同步前快照/novel_assistant/knowledge_base/chapter_plans/volume_01.json",
+    "sha256": "6B4EA3504FC1B09BA0EE696354B80F73BD38B7C29AC3E477EC9B0C4C40B0436E"
+  },
+  {
+    "bytes": 3409,
+    "path": "同步前快照/novel_assistant/knowledge_base/characters/edmund.json",
+    "sha256": "88C02B56A980F5B80177D4061875AFF41375D29AEFFD631619C1EB48CBBF91C7"
+  },
+  {
+    "bytes": 2927,
+    "path": "同步前快照/novel_assistant/knowledge_base/characters/elena.json",
+    "sha256": "2A9A33333237BDEF7DEB43394BFF6B3C3E4B8FBC04E93A1995D270861FBBE82F"
+  },
+  {
+    "bytes": 24016,
+    "path": "同步前快照/novel_assistant/knowledge_base/characters/ryan.json",
+    "sha256": "4C4F2CFBF578B6647C0534533F4BE352CFBE9B024DDE18BFC1C7488EE678B740"
+  },
+  {
+    "bytes": 7072,
+    "path": "同步前快照/novel_assistant/knowledge_base/characters/sylvia.json",
+    "sha256": "54CF8B1D2886397E2FDD575F60ABEE08E715F8D479C9B1FC9D5BC1F19A3B65FD"
+  },
+  {
+    "bytes": 3971,
+    "path": "同步前快照/novel_assistant/knowledge_base/characters/victor.json",
+    "sha256": "DB36B0D01D19FF4FACEEBB3E189527D95B7791AC9B908A947C74F5301BF69AE8"
+  },
+  {
+    "bytes": 25880,
+    "path": "同步前快照/novel_assistant/knowledge_base/factions/factions.json",
+    "sha256": "FF0464A4F56D495DF6A407920BC20965A69B0BC60DB811DA5FE5777DA37D13C9"
+  },
+  {
+    "bytes": 306,
+    "path": "同步前快照/novel_assistant/knowledge_base/foreshadowing/volume_01.json",
+    "sha256": "8EEE7F5D62347E18E7896DA0B4D0ABB50A5AEC74DBF5AF7339025EA1F4EF442B"
+  },
+  {
+    "bytes": 14049,
+    "path": "同步前快照/novel_assistant/knowledge_base/glossary/glossary.json",
+    "sha256": "664B712FD71ABF8C8E1BC8A99CCDEC6195E1CFBEDCCBCFA29595565A8D62AB31"
+  },
+  {
+    "bytes": 447,
+    "path": "同步前快照/novel_assistant/knowledge_base/info_debts/volume_01.json",
+    "sha256": "51854B6C2F2945A340137E97F99D1E3A36D5D42216839FD3673CE7FA94FAB8E4"
+  },
+  {
+    "bytes": 399,
+    "path": "同步前快照/novel_assistant/knowledge_base/knowledge_boundaries/volume_01.json",
+    "sha256": "B714B3390254F59B174044CE139362272651660F0E9A031F5ADEB801ED43D1E8"
+  },
+  {
+    "bytes": 6128,
+    "path": "同步前快照/novel_assistant/knowledge_base/style_samples/style_guide.md",
+    "sha256": "9445C4E373C782D4988138C09469F0D1122D05113C07B8C48E26FB9EAD16A566"
+  },
+  {
+    "bytes": 819,
+    "path": "同步前快照/novel_assistant/knowledge_base/timelines/volume_01.json",
+    "sha256": "27849D575A0585DC962A3E34FB097C857B6055B044B2C1A5DC8695AA3792421F"
+  },
+  {
+    "bytes": 382,
+    "path": "同步前快照/novel_assistant/knowledge_base/timeline_positions/volume_01.json",
+    "sha256": "C59BF820F5807E237BA189F426D80BF02F53D1808D36197522AED604DE718D9A"
+  },
+  {
+    "bytes": 10298,
+    "path": "同步前快照/novel_assistant/knowledge_base/voice_library/characters.json",
+    "sha256": "89384309E45ECD5FB0F12E11A617A256CE94253BB566801452A5893538311A57"
+  },
+  {
+    "bytes": 14298,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/README.md",
+    "sha256": "BFBC6496BC6A3EA024E550B3551016C03D5C54A03C78CE0E93E9BFCF17F53BFD"
+  },
+  {
+    "bytes": 11308,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/anastasius.md",
+    "sha256": "AB7E5806081EFA672B37B049E955216A133B1F721BD7DF369C47B9E56A7303A2"
+  },
+  {
+    "bytes": 13968,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/aurelia.md",
+    "sha256": "4EDCA43BDA4810420B2C34CEF8DCFCF4F78B5CD63AB3C8E1DC72A95B087D59B8"
+  },
+  {
+    "bytes": 8637,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/baron_breke_dellamon.md",
+    "sha256": "64DB47FE6C34E8DD80C4781C42FF5C53E47FC286AF668308785E7C30CAB987F9"
+  },
+  {
+    "bytes": 3153,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/benedetto.md",
+    "sha256": "6CCCAE5C080A99F134D655FA60034AC41359BCF2BC9F0F8CB6DBB39F0AD58BD5"
+  },
+  {
+    "bytes": 7480,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/edmund.md",
+    "sha256": "804A6623205E1FB01D46845D35FC8F5DC46AB4D4CE29829E1DDC9D7C7CE13E5D"
+  },
+  {
+    "bytes": 7289,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/elena.md",
+    "sha256": "E08E6B01C7DE0BD94501A07FA3BC3BBC74D9DEA6300AC40A146FA4AAD50BF002"
+  },
+  {
+    "bytes": 9598,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/evelyn.md",
+    "sha256": "6E736645326AF03A4D323635C9BD9C0C8713858D73CC11D9F87D8243F42A10C6"
+  },
+  {
+    "bytes": 2303,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/katerina.md",
+    "sha256": "8D12E8B5A1A6741824BA7635BA108A9698CCD79E259B7345687ACDE9F0911C3E"
+  },
+  {
+    "bytes": 14705,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/lorenz.md",
+    "sha256": "C40EAF82D56AC51DD21A43A04DCF35D5CD328A1B73E82865A2DF603BF92F996D"
+  },
+  {
+    "bytes": 7320,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/michele.md",
+    "sha256": "3F7CCCA061ABD0AECC14D14361186ED3F2D06577AB99C9F307DDCE96BA9F7468"
+  },
+  {
+    "bytes": 9358,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/pasos.md",
+    "sha256": "84D4D4564748DAE8259B9C5039AE359A8D9772EC573B80DB24C6FF42FC657626"
+  },
+  {
+    "bytes": 37027,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/ryan.md",
+    "sha256": "C8C3E2B2EC7A00BB816ED26C46A5FBBFEB164868C11784C0373491F8CB6C9A93"
+  },
+  {
+    "bytes": 3824,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/stefan.md",
+    "sha256": "5DF778C6E198BA07F5D3E397D8F2485A6FCBDE4800B246945231E098E7C8D5FF"
+  },
+  {
+    "bytes": 24493,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/sylvia.md",
+    "sha256": "8A0D6DE8F9C9C319D050ED858BFA9EE30CEE3182AB282FE87A7F33185EC7D598"
+  },
+  {
+    "bytes": 11629,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/urzan_nahrel.md",
+    "sha256": "6E93AB4EBB1C732BFEBDA84CB7A39B5429F61030BDCD4F6D368EBC248B3B4DD4"
+  },
+  {
+    "bytes": 15398,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/victor.md",
+    "sha256": "E8960FB5C47734CDA49F69B961DD00A4781075DED63F05C7213D219F1AF153B6"
+  },
+  {
+    "bytes": 2243,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/characters/volume_01_minor_characters.md",
+    "sha256": "F3CC5556604972C3F663B2548A5205D632970A46484667CD4A436B6A111C3AD9"
+  },
+  {
+    "bytes": 12631,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/events/fifth_expedition.md",
+    "sha256": "4D0DFE948F00797CA97CA54C14EC70D42FF8720AE1E25E800D9FB4B51B1FD513"
+  },
+  {
+    "bytes": 12231,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/events/fourth_expedition.md",
+    "sha256": "D96E9AFB568C4248A86C862403DAA987FD6CC05436C0977B2251A479D047507F"
+  },
+  {
+    "bytes": 4041,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/factions/chaos_cult.md",
+    "sha256": "0DCDEA1B404AAD309EE5A4D80429A24500CF52C1FC36D6AF7CB715F7BEC852CC"
+  },
+  {
+    "bytes": 3653,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/factions/corvino_house.md",
+    "sha256": "D942BB4D7531C8BE08ACA063162D73911C521DFB86241944BB4C99B2C227A70A"
+  },
+  {
+    "bytes": 7294,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/factions/eastern_noble_houses.md",
+    "sha256": "CE6E0EC0E29302B2C705D3E3C2C115DC7555AFBDDA96E91A04A4554A1F2FA615"
+  },
+  {
+    "bytes": 6186,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/factions/imperial_high_nobility.md",
+    "sha256": "DD85282E4BBDAFC9DC74AD9551DDA66F504398692D388990E95D23C7A38915B5"
+  },
+  {
+    "bytes": 8436,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/factions/inquisition.md",
+    "sha256": "A1E2F4E2B3B1E11D0AFF02A65235B01D09510106B0DDE49594BA9482FFCC9DEE"
+  },
+  {
+    "bytes": 6926,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/factions/pasos_troupe.md",
+    "sha256": "F555F5CF456141A85824ABC903EF5961B3A236ECF3FA1E5B7142E376DD4C18AF"
+  },
+  {
+    "bytes": 5962,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/factions/second_prince_camp.md",
+    "sha256": "BE8EC99241AE60FA129F68BE4C59B0EE3277F5598AC36830E5D9BD0FEE9788BB"
+  },
+  {
+    "bytes": 3717,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/factions/southern_diocese_moderates.md",
+    "sha256": "1205B0A73E73E95AE694DB6D0B889620596CD52AA0D0877A5FF944D134CBA1CD"
+  },
+  {
+    "bytes": 2592,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/factions/tuhelan_tribe.md",
+    "sha256": "C729ED99F07DB3868AAE2DF1C785493E70E3FE78AF381555EA7B43AC280309FF"
+  },
+  {
+    "bytes": 8174,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/factions/vesaran_steppe.md",
+    "sha256": "6809D17AD603B117E69F66244B64569E6A1480E0422D9FCF5E389F301FC30BB1"
+  },
+  {
+    "bytes": 8915,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/factions/wayne_marquisate.md",
+    "sha256": "BC90954B2BEB0881306AD7DC8F54E11A16C29BA42471B6CB88BC0093B189C8F0"
+  },
+  {
+    "bytes": 8781,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/institutions/eastern_frontier_church_compact.md",
+    "sha256": "0499480E5F3D0937FB4A9CE28970D9EA2A70166DC45C23F03B20AA8571E50200"
+  },
+  {
+    "bytes": 5991,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/institutions/mellowvale_church_network.md",
+    "sha256": "23562B2B0DD68DCA27CFDB1DE441220E7F1E51A88506E17D9FB337121810DB93"
+  },
+  {
+    "bytes": 8069,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/institutions/universal_church.md",
+    "sha256": "B8AC3CE67B658D5CBD6213A682E861E2726D9CAC9E3D0D255D49E1A962937280"
+  },
+  {
+    "bytes": 25524,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/institutions/vilia_student_guild.md",
+    "sha256": "7003E97CEC1D26D9BFA1F7892F5601B320E57AAA218467354A8A6DC58CDD6B8F"
+  },
+  {
+    "bytes": 31137,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/institutions/vilia_university.md",
+    "sha256": "4B82CEABA104036BA0D44232D852EBA2DC72B2FAF387553138E0D05D3DFABE36"
+  },
+  {
+    "bytes": 13799,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/locations/chaos_wasteland.md",
+    "sha256": "4255A4EA841D1ADBFDF622B5C0F59F94BCA31772D7DB4FFB6EF9BDFCA9FDCAD1"
+  },
+  {
+    "bytes": 5897,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/locations/mellowvale.md",
+    "sha256": "44BE33D2972ACFF268CEA629EC2E7405809A8CFA68100E40301C75B6941126AA"
+  },
+  {
+    "bytes": 2247,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/locations/staernheim.md",
+    "sha256": "2BA9AFAED0C9C9E3D965CE415055C112F9D576ED673FAC90B4C121B585ACE401"
+  },
+  {
+    "bytes": 17253,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/locations/steinbruck.md",
+    "sha256": "F0D2E59CA2FF30FA2AACD6A3243A6780C26E616BAB5F7663843FE745FB08BB29"
+  },
+  {
+    "bytes": 4664,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/meta/agent_memory_policy.md",
+    "sha256": "591A239775D3C4F412AFF20563C405AAE9D61F78072BF76C2967FDB64EBB5368"
+  },
+  {
+    "bytes": 2734,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/meta/author_preferences.md",
+    "sha256": "213E4C11977B32814DF19923783F45E2739503638D6C1FE21A200138AF63A852"
+  },
+  {
+    "bytes": 15644,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/meta/creative_preferences.md",
+    "sha256": "EAB30D839EBEE2F9BAA8B1420FA1E761EF8F86BDE9FF079838FB42DDABA3D5BD"
+  },
+  {
+    "bytes": 8274,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/meta/story_collection_style_reference.md",
+    "sha256": "ACCEACA993CC1CF7733BB9CC9B9CC30914782346A493C52B562F428754B8D3C0"
+  },
+  {
+    "bytes": 5974,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/meta/worldbuilding_preferences.md",
+    "sha256": "7CC535095AE468EC7848F80F842640A31E00AD91AAFD625DE42FB169E32D2D51"
+  },
+  {
+    "bytes": 6008,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/social_roles/parish_priest_and_church.md",
+    "sha256": "1D1AA5B126891364308BE37E67364044CCA0EC577212E0726583F7B615FD28AC"
+  },
+  {
+    "bytes": 2043,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/social_roles/README.md",
+    "sha256": "24B701E60B60679B413AD76C1F1A6EFC28C20397BFE2198797307D951639F56F"
+  },
+  {
+    "bytes": 4238,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/social_roles/rural_households_and_manor_tenants.md",
+    "sha256": "851A544A2CF672CF76CAE0EC18ABEBF7158582D295C533B1E0E5CFFCC923FADB"
+  },
+  {
+    "bytes": 4128,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/social_roles/town_craft_household.md",
+    "sha256": "E35153C33B808595005D4DE7BE46EF7F7F5D1934CB78F0BC3075CDA54C3D524E"
+  },
+  {
+    "bytes": 5167,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/threads/volume_01_opening_package.md",
+    "sha256": "B06FDFDC8B7A944516AE5709A0EDE35FA207EB4A595810278A395055DF69A4A7"
+  },
+  {
+    "bytes": 10961,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/life_order/eastern_agricultural_calendar.md",
+    "sha256": "475FC0D5972D74D36B982E72273945C6F10B7388D7A5F7D2FC0ABDDD9FFE23A3"
+  },
+  {
+    "bytes": 12752,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/life_order/general_principles.md",
+    "sha256": "E075CC509C8E622D9244FDE63712E68D3CFACD97D2274C6910BD09DD2B2E4241"
+  },
+  {
+    "bytes": 9481,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/life_order/parish_calendar_and_registers.md",
+    "sha256": "AA9E747FC6D25513CCDF7E0C2F73377E708129850E7273E0F9C7D3F6AE3E9717"
+  },
+  {
+    "bytes": 10809,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/life_order/village_office_court_and_market.md",
+    "sha256": "06B9B04AE209110DE747272D4F8D16C7E565E5555155A49B1F60F5B1CAE50B76"
+  },
+  {
+    "bytes": 3624,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/aether_curse_and_suppressant.md",
+    "sha256": "B566E9940361DA4B5AC92FCD3976E14C6F06A72912FAD13AE9795FA5A2F79107"
+  },
+  {
+    "bytes": 3260,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/aether_curse.md",
+    "sha256": "807FDF30FA0E7BAA39B1DD0E2C367FF29D0944F63C5CDF859BC48C6DD6A1F074"
+  },
+  {
+    "bytes": 18010,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/authorities_and_chaos.md",
+    "sha256": "909766C9E0248800F7608F35CA3C05E6162A30E0042BC8A1B54555FD997C3983"
+  },
+  {
+    "bytes": 10472,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/civilization_authority.md",
+    "sha256": "687850BA6BEA076BA7B4B5671218164F711F9639D63870C18576E70BA45C3880"
+  },
+  {
+    "bytes": 11999,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/eastern_mage_ecology.md",
+    "sha256": "5F8405C1B0273432CAE59FBD50DDEEF03627BC502192E76F08DE607B384DA74D"
+  },
+  {
+    "bytes": 10045,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/eastern_steppe_frontier_order.md",
+    "sha256": "8A7209FE86997F7E7685017AB5E0D4022F0A14579B88F166B25E83A8F2B4FDE8"
+  },
+  {
+    "bytes": 10203,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/eastern_trade_routes.md",
+    "sha256": "BF38604E10CB9707C19E0624CC111DFA40136F9571A693914811CEBDFED5EF3E"
+  },
+  {
+    "bytes": 7034,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/geographical_knowledge_and_maritime_expansion.md",
+    "sha256": "C1CDAE229EED128D740CC02D0E04BC534336AF80314143153C62A8C0B429EB17"
+  },
+  {
+    "bytes": 11015,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/holy_war_expeditions.md",
+    "sha256": "AA286C08C922B39A244DF12317AD0BDA3CEEC07CF9BC0C45551F319C74EE58AA"
+  },
+  {
+    "bytes": 21539,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/imperial_pressure_on_east.md",
+    "sha256": "18957403D0FF15A9E4EC0A57B6EEC817F4B5BB3972A439891041FEB96140CF3D"
+  },
+  {
+    "bytes": 17017,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/magic_technology_history.md",
+    "sha256": "64F50D4B8289245A58A79E740B49703A2D036BD814AD45B4EEB73AC105611DD0"
+  },
+  {
+    "bytes": 11160,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/market_town_and_manor_lordship.md",
+    "sha256": "8F5A23D17270715D3D6605BD0EBE5F98DF54EFFAB74E74F76287DB96CF3AF956"
+  },
+  {
+    "bytes": 2339,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/post_routes_and_public_news.md",
+    "sha256": "2A6FE57DB5A545BB48F060B6FDE9428F670D9A17B87439CA9F852C71DFC6ACF8"
+  },
+  {
+    "bytes": 32745,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/mechanisms/public_magic_and_mages.md",
+    "sha256": "0626E5B827C772FB8958DA5F1C185A945EEDF8C5CA723DBB2A293E8AEB4AF289"
+  },
+  {
+    "bytes": 2860,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/objects/life_staff_and_necromancy_ring.md",
+    "sha256": "C9634A8AE09F84D12CFC7CB5C8D26D87860D0B9F82454916C4F1E473499A9577"
+  },
+  {
+    "bytes": 2379,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/objects/sacred_ashes.md",
+    "sha256": "E683695B2AB2C08143547B3D596D21E5333871478FC329F2C5F2828BDCFB7818"
+  },
+  {
+    "bytes": 18407,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/objects/story_collection.md",
+    "sha256": "3EC0DC37B333F78114F64096C86C1B1DD5D84E177F92A31B9037AD91BE39779F"
+  },
+  {
+    "bytes": 4115,
+    "path": "同步前快照/novel_assistant/knowledge_base/wiki/world/objects/suppressant.md",
+    "sha256": "7B6BBD3A10965627F5706B8350647609F049CCDC51E7C655EA3BECD5B2D50894"
+  },
+  {
+    "bytes": 4687,
+    "path": "同步前快照/novel_assistant/tools/novel_assistant/config.json",
+    "sha256": "12EC68F589694B1E67AAD9AE5EBEE3C9D966F25564A398C0A90275D89553C79D"
+  },
+  {
+    "bytes": 34260,
+    "path": "同步前快照/第二卷/大纲.md",
+    "sha256": "76B818335699A0BE8B9CC1FC3DEC1A9FFD65FD10D73DAAD3E197E8FD835080AE"
+  },
+  {
+    "bytes": 33571,
+    "path": "同步前快照/第二卷/情节与事件详案.md",
+    "sha256": "D7BB616A91257347D7B81C4AC8C1678FB45EC796EE100172CEA78EC1E627D879"
+  },
+  {
+    "bytes": 7392,
+    "path": "同步前快照/第二卷/pending_threads.md",
+    "sha256": "9DED4CF29373DC88B95FC4AD1BD89CB0AFAC04048B095FB3F8FEB4FBD4F07CEE"
+  },
+  {
+    "bytes": 7693,
+    "path": "同步前快照/第二卷/README.md",
+    "sha256": "F81C789A9D2D4589699DF336247CE85589F7A25CC6C59AD5F3510E7F9AB811E7"
+  },
+  {
+    "bytes": 10867,
+    "path": "同步前快照/第二卷/sylvia_election_brief.md",
+    "sha256": "D87D66840E2B08C13BF21AAED5C56FF171DBD4B70769092EA331EB8F770B7D39"
+  },
+  {
+    "bytes": 167357,
+    "path": "同步前快照/设定集/01_人物.md",
+    "sha256": "9AB965DC3FE53A234C83532F36D7D8EF1CACF6F0E853F3A44D351FCAE7428B20"
+  },
+  {
+    "bytes": 216886,
+    "path": "同步前快照/设定集/02_世界规则与物件.md",
+    "sha256": "AC3D8C0633CC3C36681B9D912511521DC3752D41DE5F1426884B6D99F1B5A866"
+  },
+  {
+    "bytes": 160142,
+    "path": "同步前快照/设定集/03_势力地点与制度.md",
+    "sha256": "1A5E36D195B8063AF58B7817F9A8BE290043F58E79D86CFD4985B4B67C0157CB"
+  },
+  {
+    "bytes": 28951,
+    "path": "同步前快照/设定集/04_剧情线与事件.md",
+    "sha256": "10E6E96D21182881151B285CAFC734E98D89E8ED39C2FFF9F0B9219D3003F24F"
+  },
+  {
+    "bytes": 723,
+    "path": "同步前快照/设定集/README.md",
+    "sha256": "BACBF9BFA19798BA34EC44ED0440F3A18786D6BBFDACA58A6D0295A5ACB4AB0F"
+  },
+  {
+    "bytes": 15640,
+    "path": "第一卷/大纲.md",
+    "sha256": "B3312C5D0745BC199F9506831A9972F23F96245484CA42820B3616186D1C8D23"
+  },
+  {
+    "bytes": 169745,
+    "path": "第一卷/情节与事件详案.md",
+    "sha256": "9CBF11DB73750147C4E678E1F3DC01F1A95B304FAEEF3035408B621EC62BF079"
+  },
+  {
+    "bytes": 8976,
+    "path": "第一卷/生活底账.md",
+    "sha256": "D619D800A5B9224EE7DBFD80C61A9E9CE4494A0A43B4B408A7566D7A8562AD9C"
+  },
+  {
+    "bytes": 44769,
+    "path": "第一卷/素材池.md",
+    "sha256": "7FDB5CC8102670D31AA538F6B0625A05263B89D6EF6027907CCE0853B434DEB7"
+  },
+  {
+    "bytes": 4305,
+    "path": "第一卷/chapter_01_direction_20260908.md",
+    "sha256": "65B5FE470A7CDE42D7B3BB0A65889EF478D46273411DD04E11B474FF87DD44E5"
+  },
+  {
+    "bytes": 5670,
+    "path": "第一卷/README.md",
+    "sha256": "86543349BF8DAF037A92349425652219EA42125045BF8321157AE2B0B4B1EF00"
+  },
+  {
+    "bytes": 10065,
+    "path": "第一卷/正文/第一章.md",
+    "sha256": "EBD4BE1516E5EBD5899373F8E8CA93A8938DCB07C0D294258B6DD43BA7AD52FB"
+  },
+  {
+    "bytes": 32921,
+    "path": "第一卷/正文/chapter_01_rewrite_20260908.md",
+    "sha256": "8A0286697156EDB4B7D9E41013866C0D1F930D5FF209B990DBE6CFAE372791F8"
+  },
+  {
+    "bytes": 17419,
+    "path": "第一卷/正文/chapter_01_trial_20260908.md",
+    "sha256": "0799A3D033C2A08D3F23D898874B41DF7029FFA317DF3C2AF3F961AD2C7E50A2"
+  },
+  {
+    "bytes": 15188,
+    "path": "第一卷/正文/chapter_02_rewrite_20260908.md",
+    "sha256": "BA9FDC4C0F61069361F3E90C78092F85622F8CF358E9F76B8C60CBA3200C2DD9"
+  },
+  {
+    "bytes": 17115,
+    "path": "第一卷/细纲/第一章.md",
+    "sha256": "FBAF19F937FCB56FFE0F5BBF3653355E4C4E96A8D9DB6B53DF049908E63A670A"
+  },
+  {
+    "bytes": 13767,
+    "path": "第一卷/细纲/chapter_01_rework_20260908.md",
+    "sha256": "0876255AF1258229F69DBBBDD3D1267A1F7936720F7198C7F75BDF9894051A39"
+  },
+  {
+    "bytes": 18676,
+    "path": "第一卷/细纲/chapter_02_confirmed_20260908.md",
+    "sha256": "728E21FF2FC81B69E7E6100973E10187BA9CAE7CA2899446735DB5FBD3BCB602"
+  },
+  {
+    "bytes": 19680,
+    "path": "第一卷/细纲/chapter_02_rework_20260908.md",
+    "sha256": "22860C7C8242664DF81DDA7C8D14BC8BFD284EB619380BE4192D33222FE24131"
+  },
+  {
+    "bytes": 23168,
+    "path": "第一卷/细纲/chapter_02_rework_v2_20260908.md",
+    "sha256": "71DBBF87274688928F0A2CE5BE0BBA26A64E0E66418559915D0CDD1749C2F865"
+  },
+  {
+    "bytes": 18018,
+    "path": "第一卷/细纲/chapter_03_revision_20260906.md",
+    "sha256": "6D26BF801A5C6D63F39815EA1E6092FF168887609BF705BBD4AA4165FD811BF3"
+  },
+  {
+    "bytes": 18267,
+    "path": "第一卷/细纲/chapter_03_rewrite_20260908.md",
+    "sha256": "AB5232298DCDDC8AD774F5EB8E49853567E7313A751EE947E682F3582D640C0A"
+  }
+]

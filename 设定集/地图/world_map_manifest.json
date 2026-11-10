@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "id": "map_known_world",
+  "role": "approved_spatial_reference",
+  "approved_on": "2026-09-29",
+  "authorization": "作者世界地图v3确认及同步授权:2026-09-29",
+  "current_version": "v3",
+  "current_asset": "设定集/地图/世界地图_受控底稿_v3/世界政治底稿_v3.png",
+  "authoritative_sources": [
+    "novel_assistant/knowledge_base/wiki/locations/world_geography.md",
+    "novel_assistant/knowledge_base/wiki/world/mechanisms/world_political_order.md",
+    "novel_assistant/knowledge_base/wiki/factions/dwarven_realms.md",
+    "novel_assistant/knowledge_base/wiki/factions/elven_polities.md",
+    "novel_assistant/knowledge_base/wiki/factions/southern_states.md",
+    "novel_assistant/knowledge_base/wiki/locations/eastern_geography.md"
+  ],
+  "assets": [
+    {
+      "path": "设定集/地图/世界地图_受控底稿_v3/世界政治底稿_v3.png",
+      "sha256": "2869d6788b3a12fe701b0d1bb80a97b0f2ec841a62ce1ed889c3bcd7eb17e610"
+    },
+    {
+      "path": "设定集/地图/世界地图_受控底稿_v3/世界政治底稿_v3.svg",
+      "sha256": "e2dd15225250a48d439ace6ef4c12e975d1c66341e6460de528c33383b1991c9"
+    },
+    {
+      "path": "设定集/地图/世界地图_受控底稿_v3/世界地形底稿_v3.png",
+      "sha256": "c3e33ea3fa69abe8f89ed36b5e37f89d6d20e7bb7a5aac864795e1cda8e6eacf"
+    },
+    {
+      "path": "设定集/地图/世界地图_受控底稿_v3/世界地形底稿_v3.svg",
+      "sha256": "dd280efbb0663ed40bcb1e1f62f3bd3c24ca671c3f0a8b5e591fe332f295ceb1"
+    },
+    {
+      "path": "设定集/地图/世界地图_受控底稿_v3/维利亚与南方通道_v3.png",
+      "sha256": "22868ae157f779b4ff18731b45c04a3aa158565cdcd39dded7f589c7255933e4"
+    },
+    {
+      "path": "设定集/地图/世界地图_受控底稿_v3/维利亚与南方通道_v3.svg",
+      "sha256": "a6716ae0a6c0a8294272f93a002f681959e7eee06d2f238623363d11b8f17427"
+    }
+  ],
+  "coordinate_source": "设定集/地图/世界地图_受控底稿_v3/map_data.json",
+  "generator": "设定集/地图/世界地图_受控底稿_v3/build_map.py",
+  "interpretation": {
+    "text_source_precedence": true,
+    "geographic_scope": "known_world_region_not_globe",
+    "approved": [
+      "overall_land_and_sea_layout",
+      "major_regions_relative_positions",
+      "central_dwarf_kingdom_imperial_membership",
+      "independent_wood_elf_kingdom_southwest_of_vilia",
+      "north_access_and_two_southern_routes",
+      "holy_see_in_imperial_human_territory"
+    ],
+    "precise_legal_borders": false,
+    "unnamed_places": "working_labels",
+    "joining_treaties_and_dynastic_chronology": "not_defined",
+    "east_march_local_reference": "设定集/地图/map_manifest.json"
+  },
+  "previous_versions": [
+    {
+      "version": "v1",
+      "status": "withdrawn",
+      "path": "设定集/地图/世界演化_重构提案_v1/README.md"
+    },
+    {
+      "version": "v2",
+      "status": "historical_draft",
+      "path": "设定集/地图/世界地图_受控底稿_v2/README.md"
+    }
+  ],
+  "illustration": {
+    "version": "v1",
+    "path": "设定集/地图/世界_羊皮纸地图_v1.png",
+    "role": "visual_reference",
+    "created_on": "2026-09-29",
+    "authorization": "作者白河及白河伯国恢复并地图更新重绘授权:2026-09-29",
+    "based_on_spatial_version": "v3",
+    "sha256": "75fb45f89f9177cbbc9a291fb2fffb34e256d7b9882ed416586636510fe24cf4",
+    "generation_records": [
+      "novel_assistant/reports/imagegen/地图更新重绘_20260929_prompt.md",
+      "novel_assistant/reports/imagegen/世界图局部校正_20260929_prompt.md"
+    ],
+    "interpretation": {
+      "working_translation_labels": true,
+      "landscape_detail": "illustrative",
+      "distances_and_precise_layout_source": "v3_controlled_draft",
+      "image_not_scale_calibrated": true
+    }
+  }
+}

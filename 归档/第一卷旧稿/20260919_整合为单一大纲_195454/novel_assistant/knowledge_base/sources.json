@@ -1,0 +1,335 @@
+{
+  "schema_version": "0.2",
+  "principle": "Wiki 与确认后的结构化知识卡是活动正本；旧正文、旧大纲和设定原稿只用于追溯与回收。关系断言、检索索引、阅读导出和向量缓存都是派生层。",
+  "field_notes": {
+    "canon_layer": "材料主要服务的正典层。单个文件内仍可有更细的记录级状态，关系层重建脚本会继续区分。",
+    "canon_status": "该文件作为整体进入检索时的默认状态。stable/current_draft 可作为较强边界；outline_draft/planned 只作为规划材料；reference 只作为风格或机制参考。",
+    "index_policy": "trusted_source 可进入活动检索；derived_cache 是可重建派生输出；reference_only 仅供追溯，不进入活动检索。"
+  },
+  "canonical_sources": [
+    {
+      "path": "第二卷/sylvia_election_brief.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-16 作者明确要求同步竞选线创作目标与交接说明：保存七项效果与写法、树下场面原始描述及纠正、已定基础和未采用剧情边界。创作要求已确认，连续情节尚未获采用，不作已发生事实或全书通用偏好。"
+    },
+    {
+      "path": "第二卷/大纲.md",
+      "type": "volume_outline",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "第二卷学院篇活动大纲；已确认的入学段与仍待重构的全年线路在文内分区保存。"
+    },
+    {
+      "path": "第二卷/README.md",
+      "type": "volume_workspace_guide",
+      "canon_layer": "canon_governance",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "第二卷工作区边界与材料状态说明。"
+    },
+    {
+      "path": "第二卷/情节与事件详案.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-15 综合同步：生命权杖、天文与新船两条已展开主线，以及西尔维娅公共生活和竞选线的采用方向。各节明确保留尚未设计的动机、事件、制度细则与未采用方案；不作为已发生正文或全部固定的未来经过。"
+    },
+    {
+      "path": "第二卷/pending_threads.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "第二卷待续讨论与未定事项，采用部分链接到详案或 Wiki；候选与未采用内容不得当作既定剧情。"
+    },
+    {
+      "path": "第一卷/README.md",
+      "type": "volume_workspace_guide",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-19本轮同步开篇镇压、精锐反扑与醇谷承接；长期沃尔夫冈线撤换，已采用条件与未定候选分开，尚非正文。"
+    },
+    {
+      "path": "第一卷/大纲.md",
+      "type": "volume_outline",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-19本轮同步开篇镇压、精锐反扑与醇谷承接；长期沃尔夫冈线撤换，已采用条件与未定候选分开，尚非正文。"
+    },
+    {
+      "path": "第一卷/情节与事件详案.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-19本轮同步开篇镇压、精锐反扑与醇谷承接；长期沃尔夫冈线撤换，已采用条件与未定候选分开，尚非正文。"
+    },
+    {
+      "path": "第一卷/开篇三章工作方案.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-19作者授权同步：开篇方向、问审与交涉、机动法师及随队看管理由、精锐反扑、骑兵救场与醇谷承接。已定条件和未定候选分列，尚非细纲。"
+    },
+    {
+      "path": "第一卷/素材池.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-19本轮同步开篇镇压、精锐反扑与醇谷承接；长期沃尔夫冈线撤换，已采用条件与未定候选分开，尚非正文。"
+    },
+    {
+      "path": "第一卷/行动线/README.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-19本轮同步开篇镇压、精锐反扑与醇谷承接；长期沃尔夫冈线撤换，已采用条件与未定候选分开，尚非正文。"
+    },
+    {
+      "path": "第一卷/行动线/乌尔赞与草原.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-18纠正过度归档：既有独立行动与生活材料恢复；新开篇及侯爵方案的接口单独标注，原有候选与未定项保持状态。"
+    },
+    {
+      "path": "第一卷/行动线/地方支线与婚礼生活.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-18纠正过度归档：既有独立行动与生活材料恢复；新开篇及侯爵方案的接口单独标注，原有候选与未定项保持状态。"
+    },
+    {
+      "path": "第一卷/行动线/帕索斯与教团.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "独立行动继续采用；2026-09-19仅更新开局袭击委托边界的交叉引用，不合并两案。"
+    },
+    {
+      "path": "第一卷/行动线/洛伦兹.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "既有独立行动继续采用；2026-09-19明确其不参与开局刺杀且不知执行计划，后续知情须有来源。"
+    },
+    {
+      "path": "第一卷/侯爵改革与南方合作.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-19作者确认技术合作的战略需求、生产经营收益及政治支持机制；具体合同、预算、规模和工坊选址仍待定。"
+    },
+    {
+      "path": "第一卷/行动线/地方贵族与袭击案.md",
+      "type": "planning_material",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-19本轮采用：开篇镇压酝酿中的贵族叛乱、精锐最后反扑、婚礼高压稳定与草原进攻被击退。撤换长期沃尔夫冈线，首领身份、具体责任链及处置待定。"
+    }
+  ],
+  "knowledge_cards": [
+    {
+      "path": "novel_assistant/knowledge_base/canon_layers.json",
+      "type": "canon_policy",
+      "canon_layer": "canon_governance",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "正典层级、同步边界和派生层规则。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/sources.json",
+      "type": "source_registry",
+      "canon_layer": "canon_governance",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "来源文件和知识卡的默认层级。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/manuscript_status.json",
+      "type": "manuscript_status_registry",
+      "canon_layer": "canon_governance",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "正文状态与关系图谱抽取权威层级；不存储剧情结论。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/entities.json",
+      "type": "entity_dictionary",
+      "canon_layer": "terminology",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "检索使用的人名、地名、势力、术语词典。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/characters/ryan.json",
+      "type": "character_card",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/characters/victor.json",
+      "type": "character_card",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/characters/sylvia.json",
+      "type": "character_card",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "卡内未来状态由关系层按字段继续区分为 planned。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/characters/elena.json",
+      "type": "character_card",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "卡内未来状态由关系层按字段继续区分为 planned。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/factions/factions.json",
+      "type": "faction_card",
+      "canon_layer": "faction_definition",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "势力定义为稳定层；第一卷使用方式按 planned 断言输出。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/timelines/volume_01.json",
+      "type": "timeline",
+      "canon_layer": "draft_continuity",
+      "canon_status": "current_draft",
+      "index_policy": "trusted_source",
+      "notes": "当前只保留不依赖旧章节编排的稳定前史；新卷内时间线待重构确认。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/foreshadowing/volume_01.json",
+      "type": "foreshadowing",
+      "canon_layer": "information_boundary",
+      "canon_status": "deprecated",
+      "index_policy": "trusted_source",
+      "notes": "旧第一卷伏笔表已清空；新伏笔待新大纲确认后重建。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/info_debts/volume_01.json",
+      "type": "info_debt",
+      "canon_layer": "information_boundary",
+      "canon_status": "deprecated",
+      "index_policy": "trusted_source",
+      "notes": "旧第一卷信息债已清空；新信息债待剧情节点确认后重建。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/knowledge_boundaries/volume_01.json",
+      "type": "knowledge_boundary",
+      "canon_layer": "knowledge_boundary",
+      "canon_status": "deprecated",
+      "index_policy": "trusted_source",
+      "notes": "旧章节知识边界已清空；稳定秘密边界仍由 Wiki 保存。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/glossary/glossary.json",
+      "type": "glossary",
+      "canon_layer": "terminology",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "术语定义与使用规则；剧情装置类条目由关系层标为 planned。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/chapter_plans/volume_01.json",
+      "type": "chapter_plan",
+      "canon_layer": "plot_planning",
+      "canon_status": "planned",
+      "index_policy": "trusted_source",
+      "notes": "2026-09-19同步新开篇、技术合作及贵族袭击案入口；旧前三章归档，新章节尚未划分。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/style_samples/style_guide.md",
+      "type": "style_reference",
+      "canon_layer": "style_reference",
+      "canon_status": "reference",
+      "index_policy": "trusted_source"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/timeline_positions/volume_01.json",
+      "type": "timeline_position",
+      "canon_layer": "draft_continuity",
+      "canon_status": "deprecated",
+      "index_policy": "trusted_source",
+      "notes": "旧正文已降级，当前没有活动章节位置。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/voice_library/characters.json",
+      "type": "voice_library",
+      "canon_layer": "character_baseline",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "人物声口倾向和互动边界；样句不自动变成台词规则。"
+    }
+  ],
+  "derived_outputs": [
+    {
+      "path": "novel_assistant/retrieval/index/search_index.json",
+      "type": "json_search_index",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_index.py"
+    },
+    {
+      "path": "novel_assistant/retrieval/index/canon_assertions.jsonl",
+      "type": "canon_relation_jsonl",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_canon_relations.py"
+    },
+    {
+      "path": "novel_assistant/retrieval/index/story_graph_nodes.jsonl",
+      "type": "story_graph_nodes_jsonl",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_story_graph.py"
+    },
+    {
+      "path": "novel_assistant/retrieval/index/story_graph_edges.jsonl",
+      "type": "story_graph_edges_jsonl",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_story_graph.py"
+    },
+    {
+      "path": "novel_assistant/retrieval/index/manuscript_relation_candidates.jsonl",
+      "type": "manuscript_relation_candidate_jsonl",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_story_graph.py",
+      "notes": "正文工作稿自动抽取候选；用于维护审阅，不进入主关系图。"
+    },
+    {
+      "path": "novel_assistant/retrieval/index/vector_manifest.json",
+      "type": "vector_manifest",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_vector_manifest.py"
+    },
+    {
+      "path": "novel_assistant/retrieval/vector_index/local_hash_index.json",
+      "type": "vector_index",
+      "index_policy": "derived_cache",
+      "rebuild_command": "python .\\novel_assistant\\tools\\novel_assistant\\build_vector_index.py"
+    }
+  ]
+}

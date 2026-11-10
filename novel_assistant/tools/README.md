@@ -10,6 +10,7 @@ python .\novel_assistant\tools\novel_assistant\build_index.py
 python .\novel_assistant\tools\novel_assistant\build_vector_manifest.py
 python .\novel_assistant\tools\novel_assistant\build_vector_index.py
 python .\novel_assistant\tools\novel_assistant\rebuild_all.py
+python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-all --check
 python .\novel_assistant\tools\novel_assistant\context_pack.py "问题文本" --mode scene --use-vector
 python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "剧情/大纲问题" --type plot
 python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "外部 AI 写作任务" --type external_ai
@@ -21,6 +22,8 @@ python .\novel_assistant\tools\novel_assistant\vector_search.py "自然语言问
 `build_story_graph.py` rebuilds the derived graph used for relationship hints. Working-draft manuscript extractions are written to `novel_assistant/retrieval/index/manuscript_relation_candidates.jsonl` as review candidates, not mixed into the main graph.
 
 `build_index.py` rebuilds the JSON keyword/entity/tag index from trusted sources.
+
+`rebuild_all.py` also refreshes the four author-facing volumes under `设定集/`. `wiki_projection.py export-all` can refresh them independently; `export-all --check` compares directly with current Wiki sources without writing files or caches and returns exit code 1 when an export is stale. Unchanged exports retain their generation timestamps. Exports include secret objects, exclude pending/temporary/observing/deprecated pages and explicitly labelled candidate paragraphs, preserve adopted planning statuses, and rebase local links. Unknown kinds or statuses and source parsing errors stop the export instead of silently dropping material. Discussion alone never supplies export content.
 
 `build_vector_manifest.py` writes the input manifest for vector caches. `build_vector_index.py` creates the current lightweight local vector cache under `novel_assistant/retrieval/vector_index/`; that directory is derived and ignored. The local backend is a replaceable interface, not the final authority.
 

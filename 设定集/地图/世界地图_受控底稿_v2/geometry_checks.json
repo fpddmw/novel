@@ -1,0 +1,34 @@
+{
+  "status": "geometry_checked_spatial_proposal_not_canon",
+  "route_km": {
+    "十字堡—诺尔哈芬": 201.5,
+    "十字堡—晨星堡": 87.0,
+    "晨星堡—醇谷": 145.2
+  },
+  "eastern_march_share_of_proposed_empire_percent": 5.8,
+  "approx_proposed_area_km2": {
+    "empire": 2471000,
+    "east": 143000
+  },
+  "coastal_route_proposal_km": 7190,
+  "tributary_joins_checked": [
+    "north_west",
+    "north_east",
+    "sern",
+    "saint_amand"
+  ],
+  "imperial_site_placements_checked": [
+    "十字堡",
+    "诺尔哈芬",
+    "晨星堡",
+    "醇谷",
+    "圣座",
+    "维利亚"
+  ],
+  "sea_route_land_crossings": 0,
+  "limits": [
+    "Planar construction grid, not global geodetic scale.",
+    "Contours and political boundaries are authored proposals.",
+    "No climate, population or tectonic simulation is claimed."
+  ]
+}

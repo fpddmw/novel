@@ -2,9 +2,17 @@
   "schema_version": "0.1",
   "source_roots": [
     "创作指令.md",
+    "第一卷/README.md",
     "第一卷/大纲.md",
-    "第一卷/素材池.md",
-    "novel_assistant/knowledge_base"
+    "第二卷/README.md",
+    "第二卷/大纲.md",
+    "第二卷/情节与事件详案.md",
+    "第二卷/pending_threads.md",
+    "第二卷/sylvia_election_brief.md",
+    "novel_assistant/knowledge_base",
+    "第一卷/政治设计承接.md",
+    "第一卷/编年史设计/02_东境编年史_历史底稿.md",
+    "第一卷/编年史设计/03_书内编年史与摘录.md"
   ],
   "exclude_roots": [
     ".git",
@@ -23,7 +31,17 @@
     "novel_assistant/retrieval/vector_index",
     "novel_assistant/research_workspace",
     "设定集",
-    "归档"
+    "归档",
+    "novel_assistant/knowledge_base/chapter_plans/volume_01.json",
+    "novel_assistant/knowledge_base/foreshadowing/volume_01.json",
+    "novel_assistant/knowledge_base/info_debts/volume_01.json",
+    "novel_assistant/knowledge_base/knowledge_boundaries/volume_01.json",
+    "novel_assistant/knowledge_base/timelines/volume_01.json",
+    "novel_assistant/knowledge_base/timeline_positions/volume_01.json",
+    "novel_assistant/knowledge_base/wiki/threads/volume_01_opening_package.md",
+    "第一卷/细纲",
+    "第一卷/行动线",
+    "第一卷/素材池.md"
   ],
   "source_registry": "novel_assistant/knowledge_base/sources.json",
   "manuscript_status_registry": "novel_assistant/knowledge_base/manuscript_status.json",

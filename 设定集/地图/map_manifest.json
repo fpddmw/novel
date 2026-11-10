@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "id": "map_eastern_march",
+  "role": "current_visual_reference",
+  "authorization": "作者白河及白河伯国恢复并地图更新重绘授权:2026-09-29",
+  "current_version": "v5",
+  "current_asset": "设定集/地图/东境_羊皮纸地图_v5.png",
+  "authoritative_sources": [
+    "novel_assistant/knowledge_base/wiki/locations/eastern_geography.md",
+    "novel_assistant/knowledge_base/wiki/locations/kreuzburg_bishopric.md",
+    "novel_assistant/knowledge_base/wiki/locations/saint_amand_abbey.md",
+    "novel_assistant/knowledge_base/wiki/locations/kreuzburg.md"
+  ],
+  "generation_record": "novel_assistant/reports/imagegen/地图更新重绘_20260929_prompt.md",
+  "companion_diagram": {
+    "path": "设定集/地图/东境_领地教区与沿革示意.html",
+    "role": "schematic_reference",
+    "views": [
+      "political",
+      "diocese",
+      "history"
+    ],
+    "sha256": "1bb4a2a8617c42a9187072ad5d7ae6ee154100039971c49296f95fcec732d8bc",
+    "label_update": "2026-09-29：河名和伯国名均恢复为白河、白河伯国。"
+  },
+  "versions": [
+    {
+      "version": "v1",
+      "path": "设定集/地图/东境_羊皮纸地图_v1.png",
+      "status": "superseded",
+      "sha256": "9d3bffbd6621fdd5cd07b57f001b758af991129d43aec52e10b47b1cc1ff278b"
+    },
+    {
+      "version": "v2",
+      "path": "设定集/地图/东境_羊皮纸地图_v2.png",
+      "status": "superseded",
+      "sha256": "8b5aad71ce898016c9863ebb432405e8c64c480ecd3815504f39b91fe9ee4002"
+    },
+    {
+      "version": "v3",
+      "path": "设定集/地图/东境_羊皮纸地图_v3.png",
+      "status": "superseded",
+      "sha256": "a225b5a584fb89aca3d6a8fa99b5a6806b7bd9c0e106fc48c62bd4f5fdf47353"
+    },
+    {
+      "version": "v4",
+      "path": "设定集/地图/东境_羊皮纸地图_v4.png",
+      "status": "superseded",
+      "sha256": "9f9b46ef79506921bcac33d1bbf7e64cf933e95835120026811120d22202b084",
+      "note": "上一版作者确认的景观图；旧名标注由v5更新。"
+    },
+    {
+      "version": "v5",
+      "path": "设定集/地图/东境_羊皮纸地图_v5.png",
+      "status": "current",
+      "sha256": "b687d06a6065df71af0243f641d204dcebd916b56f7f93391ab66144f26d318a",
+      "created_on": "2026-09-29",
+      "authorization": "作者白河及白河伯国恢复并地图更新重绘授权:2026-09-29",
+      "note": "按作者授权恢复白河与白河伯国，校正旧标签；沿用v4景观及水系。"
+    }
+  ],
+  "interpretation": {
+    "text_source_precedence": true,
+    "calibrated_scale": false,
+    "precise_borders": false,
+    "latin_labels": "working_spellings",
+    "building_symbols": "illustrative",
+    "unnamed_tributaries": "illustrative",
+    "historical_images_indexed": false
+  },
+  "last_author_approved_version": "v4",
+  "previous_approval_on": "2026-09-26",
+  "updated_on": "2026-09-29",
+  "spatial_context": "设定集/地图/world_map_manifest.json",
+  "generation_records": [
+    "novel_assistant/reports/imagegen/地图更新重绘_20260929_prompt.md",
+    "novel_assistant/reports/imagegen/东境标签校正_20260929_prompt.md"
+  ]
+}

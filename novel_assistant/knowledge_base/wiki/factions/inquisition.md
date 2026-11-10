@@ -5,9 +5,9 @@ kind: faction
 status: stable
 scope: volume_01
 aliases: [涤罪集会, 格里高利追随者, 审判官]
-links: [char_ryan, char_victor, loc_steinbruck, loc_staernheim, loc_mellowvale, term_aether_curse, world_authorities_and_chaos, institution_eastern_frontier_church_compact, faction_wayne, faction_universal_church]
-source_refs: [novel_assistant/knowledge_base/factions/factions.json, 归档/旧版设定/04_B_Church_Politics.md, 归档/第一卷旧稿/正文/04_石桥镇间章.md, 作者对话确认:2026-06-11, 作者对话确认:2026-07-19, 作者对话确认:2026-07-20, 作者对话纠正:2026-07-21, 作者对话纠正:2026-07-24]
-updated: 2026-07-24
+links: [char_ryan, char_victor, loc_steinbruck, loc_staernheim, loc_mellowvale, term_aether_curse, world_authorities_and_chaos, institution_eastern_frontier_church_compact, faction_wayne, faction_universal_church, event_volume01_departure_and_dungeon, event_fugitive_relic_conspiracies]
+source_refs: [novel_assistant/knowledge_base/factions/factions.json, 归档/旧版设定/04_B_Church_Politics.md, 归档/第一卷旧稿/早期十五章版本/正文/04_石桥镇间章.md, 作者对话确认:2026-06-11, 作者对话确认:2026-07-19, 作者对话确认:2026-07-20, 作者对话纠正:2026-07-21, 作者对话纠正:2026-07-24, 作者彻底重构授权:2026-09-25, 作者采用Gemini第一卷方案及后续校准并授权同步:2026-10-18, 作者暂按帕索斯与教团重构讨论同步并指定恢复大人物演出原文:2026-10-20, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10]
+updated: 2026-11-10
 ---
 # 涤罪庭
 
@@ -70,9 +70,17 @@ updated: 2026-07-24
 
 因此东境对尤利安的价值需要重新表述：这里格里高利追随者的人脉较稀、行事需要更多地方配合，侯爵—教区责任链也能阻止含糊嫌疑轻易转化为强制行动。但若尤利安被具体证据指向，或在当场表现出混沌危险，东境的地方教会和侯爵体系同样会处置他。
 
-## 剧情发展边界
+## 第一卷｜石桥镇的来访〔planned〕
 
-石桥镇、施塔恩海姆和醇谷阶段分别有哪些格里高利追随者参与、他们凭什么正式职务或委任行动、掌握了多少线索，以及地方机构是否配合，均属于第一卷剧情状态，以《第一卷大纲》和《素材池》为准。本页不固定追查进度、人物描述、授权来源或阶段性压力上限。
+尤利安已经被维克多送出以后，涤罪庭的人来到石桥镇，将大主教失踪前发出、原应指明安全出路的预警交给维克多。信件的真实内容仅向维克多显现，他面对来访者装作不知情。来访者为什么持有并交付此信、知道多少、具有什么具体职务和委任，仍由作者后续说明；暂不与醇谷的外派人员合并身份。详见[[event_volume01_departure_and_dungeon|开篇承接]]。
+
+## 第一卷｜东境的追查〔planned方向〕
+
+教会首先因流窜邪教分子的活动和具体罪行受到惊动。地方教士、持正式委任的法官、案例专家和护卫按各自证据与职责介入；何时进入醇谷、调查哪一行为及涤罪派人员的具体配置未定。
+
+格里高利的核心圈可能研究其他神遗物，但这一候选不意味着所有教会人员都来找生命杖柄。其是否另有知情者、私下命令或派系行动，见[[event_fugitive_relic_conspiracies]]的未决范围。石桥镇送信者的目的仍由作者另行说明，不能合并为开局已经锁定尤利安的统一追捕。
+
+旧从禁物运输追入剧团、扣兽车、扩大拘押、要求停婚以及处置寄养血肉的经过撤回。强硬路线与地方照护、程序之间仍可能产生具体冲突，须在新事件中给出证据、权限和选择。
 
 ## 创作检查
 
@@ -84,3 +92,5 @@ updated: 2026-07-24
 4. 如果当地主教或世俗权力不合作，他还剩下哪些真正能力。
 
 涤罪集会的危险应来自共同理想如何通过人脉、保荐和现存机构逐步变成行动，而不是来自一枚并不存在的万能印章。
+
+石桥镇送信来访已作为开篇规划采用；施塔恩海姆是否另有成员行动、东境调查人员与送信者是否相识仍未定。各线的身份和知情范围分别落实。

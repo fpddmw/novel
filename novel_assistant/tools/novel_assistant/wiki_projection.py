@@ -3,15 +3,39 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 from datetime import datetime
 from pathlib import Path
 from typing import Any
+from urllib.parse import unquote, urlsplit, urlunsplit
 
 
 ROOT = Path(__file__).resolve().parents[3]
 CONFIG_PATH = Path(__file__).with_name("config.json")
 GENERATED_NOTICE = "本文件由 Wiki 导出生成，是阅读视图，不是正本。请回到 `novel_assistant/knowledge_base/wiki/` 维护内容。"
+PROJECTION_STATUSES = {"stable", "current_draft", "planned", "outline_draft", "reference"}
+PROJECTION_EXCLUDED_STATUSES = {"deprecated", "pending_confirmation", "temporary", "observing"}
+PROJECTION_GROUPS = {
+    "character_index": ("Wiki 人物", {"character", "character_group", "person"}),
+    "world_reference": (
+        "Wiki 世界规则与物件",
+        {"mechanism", "world_reference", "practice", "term", "object", "artifact", "secret_object"},
+    ),
+    "volume_01_reference": (
+        "Wiki 势力、地点与制度", {"faction", "location", "institution", "social_role"},
+    ),
+    "open_threads": ("Wiki 剧情线与事件", {"plot_thread", "thread", "event", "plot_device"}),
+}
+UNCONFIRMED_PARAGRAPH = re.compile(
+    r"pending_confirmation|待确认方案|待确认设计|尚待作者确认|配席提案|工作提案"
+)
+UNCONFIRMED_NOTICE = "（本段含明确标注的待确认提案，阅读版暂不收录；原文保留在本条 Wiki 来源中。）"
+MARKDOWN_LINK = re.compile(
+    r"(?P<prefix>!?\[[^\]\n]*\]\()"
+    r"(?P<target><[^>\n]+>|[^\s)\n]+)"
+    r"(?P<suffix>(?:[ \t]+(?:\"[^\"\n]*\"|'[^'\n]*'|\([^ )\n]*\)))?\))"
+)
 PACK_NOTICE = "本文件是临时创作协作包，用于剧情讨论、细纲动作层设计或外部 AI 写作协作；不是正本，不得自动进入 Wiki 或检索真相。"
 MANAGED_BLOCK_PATTERN = re.compile(
     r"<!--\s*wiki:begin\s+([A-Za-z0-9_\-]+)\s*-->(.*?)<!--\s*wiki:end\s+\1\s*-->",
@@ -110,20 +134,61 @@ def section_after_heading(text: str, heading: str, limit: int = 520) -> str:
     return clean_excerpt("\n".join(collected), limit)
 
 
-def page_line(page: dict[str, Any], *, include_sections: bool = False) -> list[str]:
+def relative_link(target: str, source_path: Path, output_path: Path) -> str:
+    """Keep local links attached to their source after merging pages."""
+    target = target.strip("<>")
+    url = urlsplit(target)
+    if url.scheme or url.netloc or target.startswith(("/", "\\")):
+        return target
+    destination = (source_path.parent / unquote(url.path)).resolve() if url.path else source_path.resolve()
+    relative = Path(os.path.relpath(destination, output_path.parent)).as_posix()
+    return urlunsplit(("", "", relative, url.query, url.fragment))
+
+
+def rewrite_relative_links(text: str, source_path: Path, output_path: Path) -> str:
+    def replace(match: re.Match[str]) -> str:
+        target = relative_link(match["target"], source_path, output_path)
+        return f'{match["prefix"]}<{target}>{match["suffix"]}'
+
+    # Code examples remain literal, including examples of Markdown links.
+    pieces = re.split(r"(`{3,}[\s\S]*?`{3,}|~{3,}[\s\S]*?~{3,}|`[^`\n]*`)", text)
+    return "".join(piece if index % 2 else MARKDOWN_LINK.sub(replace, piece)
+                   for index, piece in enumerate(pieces))
+
+
+def projection_body(text: str) -> str:
+    """Omit explicitly labelled candidate paragraphs without rewriting Wiki."""
+    return "\n\n".join(
+        UNCONFIRMED_NOTICE if UNCONFIRMED_PARAGRAPH.search(paragraph) else paragraph
+        for paragraph in re.split(r"\n[ \t]*\n", text)
+    )
+
+
+def page_line(
+    page: dict[str, Any], *, include_sections: bool = False, output_path: Path | None = None,
+) -> list[str]:
     aliases = "、".join(page.get("aliases", [])[:6]) or "无"
+    source_path = ROOT / page.get("path", "")
+    source = f"`{page.get('path')}`"
+    if output_path is not None:
+        source_link = relative_link("", source_path, output_path)
+        source = f"[{page.get('path')}](<{source_link}>)"
     lines = [
         f"## {page.get('title')}",
         "",
         f"- id: `{page.get('id')}`",
         f"- 类型/状态/范围：`{page.get('kind')}` / `{page.get('status')}` / `{page.get('scope')}`",
         f"- 别名：{aliases}",
-        f"- Wiki 来源：`{page.get('path')}`",
+        f"- Wiki 来源：{source}",
         "",
     ]
     if include_sections:
         body = page.get("text", "").strip()
+        if output_path is not None:
+            body = projection_body(body)
         body = re.sub(r"\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]", lambda m: m.group(2) or m.group(1), body)
+        if output_path is not None:
+            body = rewrite_relative_links(body, source_path, output_path)
         body_lines = body.splitlines()
         if body_lines and re.match(r"^#\s+", body_lines[0]):
             body_lines = body_lines[1:]
@@ -136,7 +201,10 @@ def page_line(page: dict[str, Any], *, include_sections: bool = False) -> list[s
     return lines
 
 
-def render_document(title: str, pages: list[dict[str, Any]], *, include_sections: bool = False) -> str:
+def render_document(
+    title: str, pages: list[dict[str, Any]], *, include_sections: bool = False,
+    output_path: Path | None = None,
+) -> str:
     lines = [
         f"# {title}",
         "",
@@ -144,10 +212,15 @@ def render_document(title: str, pages: list[dict[str, Any]], *, include_sections
         f"- boundary: {GENERATED_NOTICE}",
         "",
     ]
+    if output_path is not None:
+        lines.extend([
+            "已采用的规划保留原有状态；待确认、临时、废弃条目及明确标注的候选段落不收入本阅读版。",
+            "",
+        ])
     if not pages:
         lines.append("暂无可导出页面。")
     for page in pages:
-        lines.extend(page_line(page, include_sections=include_sections))
+        lines.extend(page_line(page, include_sections=include_sections, output_path=output_path))
     return "\n".join(lines).rstrip() + "\n"
 
 
@@ -494,40 +567,68 @@ def render_export_pack(query: str, pack_type: str, materials: dict[str, Any]) ->
     return "\n".join(lines)
 
 
-def export_all() -> dict[str, str]:
-    config = load_json(CONFIG_PATH)
-    wiki = load_wiki()
-    pages = [page for page in wiki.get("pages", []) if non_meta(page)]
+def read_projection_wiki(config: dict[str, Any]) -> dict[str, Any]:
+    """Read source pages directly; --check must not update derived caches."""
+    import build_wiki_index
+
+    wiki_root = ROOT / normalize_path(config.get("wiki_root", build_wiki_index.DEFAULT_WIKI_ROOT))
+    pages, errors = [], []
+    for path in build_wiki_index.iter_wiki_files(config):
+        page, page_errors = build_wiki_index.page_from_file(path, wiki_root)
+        errors.extend(page_errors)
+        if page:
+            pages.append(page)
+    return {"pages": pages, "errors": errors}
+
+
+def projection_documents(config: dict[str, Any], wiki: dict[str, Any]) -> dict[str, str]:
+    if wiki.get("errors"):
+        raise ValueError("Wiki export stopped: " + "; ".join(wiki["errors"]))
+    pages = []
+    supported_kinds = set().union(*(kinds for _, kinds in PROJECTION_GROUPS.values()))
+    for page in wiki.get("pages", []):
+        if not non_meta(page) or page.get("status") in PROJECTION_EXCLUDED_STATUSES:
+            continue
+        if page.get("status") not in PROJECTION_STATUSES:
+            raise ValueError(f"Unknown Wiki status for export: {page.get('id')} / {page.get('status')}")
+        if page.get("kind") not in supported_kinds:
+            raise ValueError(f"Unmapped Wiki kind for export: {page.get('id')} / {page.get('kind')}")
+        pages.append(page)
     outputs = projection_outputs(config)
-    groups = {
-        "character_index": (
-            "Wiki 人物",
-            [page for page in pages if page.get("kind") in {"character", "character_group", "person"}],
-            True,
-        ),
-        "world_reference": (
-            "Wiki 世界规则与物件",
-            [page for page in pages if page.get("kind") in {"mechanism", "world_reference", "practice", "term", "object", "artifact"}],
-            True,
-        ),
-        "volume_01_reference": (
-            "Wiki 势力、地点与制度",
-            [page for page in pages if page.get("kind") in {"faction", "location", "institution", "social_role"}],
-            True,
-        ),
-        "open_threads": (
-            "Wiki 剧情线与事件",
-            [page for page in pages if page.get("kind") in {"plot_thread", "thread", "event", "plot_device"}],
-            True,
-        ),
-    }
-    written: dict[str, str] = {}
-    for key, (title, group_pages, include_sections) in groups.items():
+    documents = {}
+    for key, (title, kinds) in PROJECTION_GROUPS.items():
+        group = sorted(
+            (page for page in pages if page.get("kind") in kinds),
+            key=lambda page: (page.get("kind", ""), page.get("title", "")),
+        )
         path = ROOT / normalize_path(outputs[key])
-        group_pages = sorted(group_pages, key=lambda page: (page.get("kind", ""), page.get("title", "")))
-        write_output(path, render_document(title, group_pages, include_sections=include_sections))
-        written[key] = rel(path)
-    return written
+        documents[key] = render_document(title, group, include_sections=True, output_path=path)
+    return documents
+
+
+def projection_content(text: str) -> str:
+    return re.sub(r"^- generated_at:.*\n", "", text, flags=re.MULTILINE).strip()
+
+
+def export_all(*, wiki: dict[str, Any] | None = None, check: bool = False) -> dict[str, Any]:
+    config = load_json(CONFIG_PATH)
+    wiki = read_projection_wiki(config) if wiki is None else wiki
+    documents = projection_documents(config, wiki)
+    outputs = projection_outputs(config)
+    written: dict[str, str] = {}
+    unchanged: dict[str, str] = {}
+    stale: dict[str, str] = {}
+    for key, document in documents.items():
+        path = ROOT / normalize_path(outputs[key])
+        current = path.read_text(encoding="utf-8-sig") if path.exists() else None
+        if current is not None and projection_content(current) == projection_content(document):
+            unchanged[key] = rel(path)
+        elif check:
+            stale[key] = rel(path)
+        else:
+            write_output(path, document)
+            written[key] = rel(path)
+    return {"written": written, "unchanged": unchanged, "stale": stale}
 
 
 def render_block(page: dict[str, Any]) -> str:
@@ -536,9 +637,9 @@ def render_block(page: dict[str, Any]) -> str:
 
 
 def command_export(args: argparse.Namespace) -> int:
-    written = export_all()
-    print(json.dumps({"written": written, "boundary": GENERATED_NOTICE}, ensure_ascii=False, indent=2))
-    return 0
+    result = export_all(check=args.check)
+    print(json.dumps({**result, "boundary": GENERATED_NOTICE}, ensure_ascii=False, indent=2))
+    return 1 if result["stale"] else 0
 
 
 def command_export_pack(args: argparse.Namespace) -> int:
@@ -619,6 +720,7 @@ def main() -> None:
     subparsers = parser.add_subparsers(required=True)
 
     export = subparsers.add_parser("export-all", help="Generate all configured Wiki projection documents.")
+    export.add_argument("--check", action="store_true", help="Read-only comparison; exit 1 if any document needs exporting.")
     export.set_defaults(func=command_export)
 
     pack = subparsers.add_parser("export-pack", help="Generate a temporary scene/plot/external-AI collaboration pack.")

@@ -1,0 +1,267 @@
+[
+  {
+    "path": "第一卷/开篇三章工作方案.md",
+    "before_sha256": "c32762803fca61aad19d676aa597e4e05da170ad144466fa68c09a4b7764b8cb",
+    "retired": true
+  },
+  {
+    "path": "第一卷/情节与事件详案.md",
+    "before_sha256": "11c9d29840b28399c5ab7a9c83c6d32168ce5620fc94ef2680cbacc69bb3b4c3",
+    "retired": true
+  },
+  {
+    "path": "第一卷/侯爵改革与南方合作.md",
+    "before_sha256": "2b68f48bc80fde75052821294139c4bfe251286a1e280160fb6bccad10a77e78",
+    "retired": true
+  },
+  {
+    "path": "第一卷/素材池.md",
+    "before_sha256": "421307636a17e42654470f8077dd43f14c67c69ff72601c419664a59d614bc57",
+    "retired": true
+  },
+  {
+    "path": "第一卷/行动线/README.md",
+    "before_sha256": "f7ca8403e0d83ddb9ab9e2181976385d5295252e97d6d906b152dccf4f11a250",
+    "retired": true
+  },
+  {
+    "path": "第一卷/行动线/地方贵族与袭击案.md",
+    "before_sha256": "ef1306c19266edb4f08b4f106b2028c1357f35297186e0e5ec43bcf469fb84cb",
+    "retired": true
+  },
+  {
+    "path": "第一卷/行动线/地方支线与婚礼生活.md",
+    "before_sha256": "34d5491ca4a11c180a700b936c74c5896356dc002d0d62082c35e303d7dcd3ce",
+    "retired": true
+  },
+  {
+    "path": "第一卷/行动线/乌尔赞与草原.md",
+    "before_sha256": "61b01d510f857e1b2ba3b4750f35d4db6437d6d81a77164f2a95e112accd563c",
+    "retired": true
+  },
+  {
+    "path": "第一卷/行动线/帕索斯与教团.md",
+    "before_sha256": "d96ba34caaabeab97ab5564e9fc0a552ff265c0da633638584b4cda9c996c5bb",
+    "retired": true
+  },
+  {
+    "path": "第一卷/行动线/洛伦兹.md",
+    "before_sha256": "1298f0d57c63f35fb2d212d04e7e7b51e21777db93ebf8c88e381887a645308f",
+    "retired": true
+  },
+  {
+    "path": "第一卷/大纲.md",
+    "before_sha256": "d32b18c35e75a25e5c962cb2869bc5639b1ee7dfde333eddcbf23ac8dfe2bc56",
+    "retired": false
+  },
+  {
+    "path": "第一卷/README.md",
+    "before_sha256": "6b434483e2f1625f9eec5516267df1b07b74df1c62cafbfa25a241d602c302eb",
+    "retired": false
+  },
+  {
+    "path": "README.md",
+    "before_sha256": "81c05c8ac156952825161de57dc87f36a8bd4ab5cc55a9433133c79dbb9ceeb9",
+    "retired": false
+  },
+  {
+    "path": "新版大纲.md",
+    "before_sha256": "6818f00af432cc08daa2e3bfdd2f752a247fe4d42e532da826b746909a317789",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/benedetto.md",
+    "before_sha256": "b67a49bc38342381e6d9068ec960a723ae1b7b70d801e54217d41cb87c7b0802",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/lorenz.md",
+    "before_sha256": "9749d659976e1c3c8b667417030a54d865cc148c567b0fba1c93a71bd3043fff",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/sylvia.md",
+    "before_sha256": "dfa2e3390d40a7c7f94c57703c9ace9362b6614b2398d6400ae3c01a4d94cd5f",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/wolfgang_von_ritterberg.md",
+    "before_sha256": "afbb779d245b7ca1d7e43ed8209e909249ecc6a8e83909c7f86c296d3b52dc65",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/corvino_house.md",
+    "before_sha256": "0faa5ec4ab71e03d271ac1250295d551e575d4f88eaf82ac8a6f5d1029036edb",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/eastern_noble_houses.md",
+    "before_sha256": "f06f1d4f051048500c912a8abadedb0737ef43f3b5632983bd302d6494a1f130",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/imperial_high_nobility.md",
+    "before_sha256": "b154d3a1bf93312c19d6977895b3caf36c7bc0d27ba67f11ac85b7a3535d20b6",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/second_prince_camp.md",
+    "before_sha256": "19b06d4dd48b7fd68158c87575ff7bf2da266768f5ae1a91e07cd75c52b20ed5",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/wayne_marquisate.md",
+    "before_sha256": "1ed88143e61e7d4558375ea24db3b836d55150ca12b0b89acdf3f231e1a21d6c",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/threads/volume_01_opening_package.md",
+    "before_sha256": "30abe6fefd4314b81e3340b8b8874b792d51a0d3b8b3f53d122f47ff82e53e17",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/world/objects/story_collection.md",
+    "before_sha256": "f4245dbc64d914bbc219fb4c7a9e5e8a1aec8764edde4e95be819fbca3d9c1a7",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/characters/edmund.json",
+    "before_sha256": "88c02b56a980f5b80177d4061875aff41375d29aeffd631619c1eb48cbbf91c7",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/characters/elena.json",
+    "before_sha256": "2a9a33333237bdef7deb43394bff6b3c3e4b8fbc04e93a1995d270861fbbe82f",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/characters/ryan.json",
+    "before_sha256": "b4715a5edb9c541ddfe22838a5ebc2a8770889141ec2eec76277d30038f6ce80",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/characters/sylvia.json",
+    "before_sha256": "466c6c33cf713013716bfdb9a9cf0289788f3985a59d055dfb2153cf6c790ba5",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/factions/factions.json",
+    "before_sha256": "4a892d6a4a19b3181169ad7c4268f5229a86ba2ecc6525436ab7419ae5750cce",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/voice_library/characters.json",
+    "before_sha256": "e63fae1854e1e0e0533779991cdabaaca96b34b4a83df0ac6a13fec9bd7582fd",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/chapter_plans/volume_01.json",
+    "before_sha256": "f3329925da8362148e3a244b8b248a5e3cf2f23fc498174c5c834d61e0b643e6",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/sources.json",
+    "before_sha256": "5770db0dd6952008d707a00297d33235af7941b5c8447f3dcc12013501159d0d",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/tools/novel_assistant/config.json",
+    "before_sha256": "b754aa1d279d758313884fa73ae6ca5ab6fc1c2bed23c86860d430ee4bd13b3c",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/canon_layers.json",
+    "before_sha256": "ea8b12b00523c38e93c5c274002931f6554ee97fe5344a741f1e5c5f64a397f7",
+    "retired": false
+  },
+  {
+    "path": "AGENTS.md",
+    "before_sha256": "4cecf2c31735af4b082df21d931c3f63063295ab561efe154911cb5e52cfd24f",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/anastasius.md",
+    "before_sha256": "19e76097355986b346634e6cfd30ebbd1d73d0dcdade6d4645550675b954b59e",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/aurelia.md",
+    "before_sha256": "4edca43bda4810420b2c34cef8dcfcf4f78b5cd63ab3c8e1dc72a95b087d59b8",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/baron_breke_dellamon.md",
+    "before_sha256": "12f6961dcd45b3fb80685c79a375bbb54c9b317588aeab09e713f293b7bb7b61",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/edmund.md",
+    "before_sha256": "804a6623205e1fb01d46845d35fc8f5dc46ab4d4ce29829e1ddc9d7c7ce13e5d",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/elena.md",
+    "before_sha256": "6e06e2a8726f2ba817559c655f6172568f42667258ed95964661691fcdd192ca",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/michele.md",
+    "before_sha256": "3f7ccca061abd0aecc14d14361186ed3f2d06577ab99c9f307ddce96ba9f7468",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/pasos.md",
+    "before_sha256": "84d4d4564748dae8259b9c5039ae359a8d9772ec573b80db24c6ff42fc657626",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/ryan.md",
+    "before_sha256": "6edcf9e2db160927326448a1991fc827fad4ae47e3782cadc3f1d5074be7e75a",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/stefan.md",
+    "before_sha256": "c1815a18a3ae16d6aed45ea45268d7a01b3fc0e69722596f853b33c9e3b60a33",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/urzan_nahrel.md",
+    "before_sha256": "f2610bcf5ac32d809b233f5d458afd74f26cb4cf9e212854c01fe31d255e267c",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/characters/victor.md",
+    "before_sha256": "1c782ebc5606da7e92ba9c7136ccc06b2068c6132c29beacf87cb2172354ed8d",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/chaos_cult.md",
+    "before_sha256": "0dcdea1b404aad309ee5a4d80429a24500cf52c1fc36d6af7cb715f7bec852cc",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/inquisition.md",
+    "before_sha256": "735439b0d6410e9bbe47a923a3b375fe5a9fba13b676f58814cdcca3d04e53d6",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/factions/southern_diocese_moderates.md",
+    "before_sha256": "1205b0a73e73e95ae694db6d0b889620596cd52aa0d0877a5ff944d134cba1cd",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/locations/mellowvale.md",
+    "before_sha256": "f721469a7da9b4d2893fafec28b01704c3504635d50ac292b94adbed14eda80e",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/locations/staernheim.md",
+    "before_sha256": "2ba9afaed0c9c9e3d965ce415055c112f9d576ed673fac90b4c121b585ace401",
+    "retired": false
+  },
+  {
+    "path": "novel_assistant/knowledge_base/wiki/world/mechanisms/imperial_pressure_on_east.md",
+    "before_sha256": "3d37dfd72183dd10827e7ee7ef7d79937a649872322341f8dd2a0bd792116cac",
+    "retired": false
+  }
+]

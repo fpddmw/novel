@@ -1,20 +1,21 @@
 {
   "schema_version": "0.3",
   "canon_layer": "draft_continuity",
-  "canon_status": "current_draft",
-  "status_note": "只保留不依赖旧章节编排的稳定前史。第一卷新时间线待剧情节点确认后建立。",
+  "canon_status": "deprecated",
+  "status_note": "2026-09-25：东境政治彻底重构，第一卷旧大纲、细纲和行动线整体待重写；旧记录仅供回收，不作活动情节或已发生事实。",
   "volume": "第一卷",
   "timeline": [
     {
       "order": 0,
       "label": "前史",
       "event": "五年前第五次远征后不久，阿纳斯塔西奥斯通过短期教会渠道遮蔽十二岁左右的尤利安身份并尽快切断常规教会关系，随后将尤利安转移给施泰因布鲁克的维克多。",
-      "status": "背景正本",
+      "status": "deprecated",
       "source_refs": [
         "novel_assistant/knowledge_base/characters/ryan.json",
         "novel_assistant/knowledge_base/characters/victor.json",
         "novel_assistant/knowledge_base/factions/factions.json"
       ]
     }
-  ]
+  ],
+  "status": "deprecated"
 }

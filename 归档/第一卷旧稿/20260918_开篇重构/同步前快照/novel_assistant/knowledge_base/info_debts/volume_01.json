@@ -1,0 +1,15 @@
+{
+  "schema_version": "0.3",
+  "canon_layer": "information_boundary",
+  "canon_status": "deprecated",
+  "status_note": "旧第一卷信息债随旧章节结构一并撤销。新信息债应在具体剧情节点确认后重新建立。",
+  "scope": "volume_01",
+  "principle": "不把旧伏笔、旧章次或旧兑现位置带入新版本。",
+  "status_values": [
+    "seeded",
+    "partially_paid",
+    "paid",
+    "planned"
+  ],
+  "items": []
+}

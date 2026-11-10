@@ -5,29 +5,31 @@ kind: object
 status: stable
 scope: volume_01
 aliases: [药剂, 稳定剂, 老主教药剂]
-links: [event_fifth_expedition, thread_curse_medicine, term_aether_curse, char_ryan, char_victor, char_anastasius, faction_southern_diocese, term_sacred_ashes]
-source_refs: [novel_assistant/knowledge_base/glossary/glossary.json, novel_assistant/knowledge_base/info_debts/volume_01.json, novel_assistant/knowledge_base/wiki/world/mechanisms/aether_curse_and_suppressant.md, 作者对话确认:2026-08-14]
-updated: 2026-08-14
+links: [event_fifth_expedition, thread_curse_medicine, term_aether_curse, char_ryan, char_victor, char_anastasius, faction_southern_diocese, term_sacred_ashes, event_volume01_departure_and_dungeon]
+source_refs: [novel_assistant/knowledge_base/glossary/glossary.json, novel_assistant/knowledge_base/info_debts/volume_01.json, novel_assistant/knowledge_base/wiki/world/mechanisms/aether_curse_and_suppressant.md, 作者对话确认:2026-08-14, 作者对话确认:2026-08-31, 作者对话确认:2026-09-04, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10]
+updated: 2026-11-10
 ---
 # 抑制药剂
 
-抑制药剂是阿纳斯塔西奥斯通过私人渠道交给维克多、用于维持尤利安身上异常边界的稳定剂。第一卷近前史中，常规来源在警告信后中断；维克多把现有最后一批可用药剂的大部分交给尤利安。具体数量和有效期仍由卷别工作文档确认。
+抑制药剂是阿纳斯塔西奥斯通过私人渠道交给维克多、用于维持尤利安身上异常边界的稳定剂——这是他向维克多等人展示的**部分真相**。作者层的完整事实是：残灰的核心作用是催化文明权柄（见 [[world_civilization_authority|文明权柄]]），其"稳定"效果来自同时调和权柄与肉身人性的排异反应；排异被压住，在临床口径上就表现为病情被稳定。
+
+开篇采用抑制剂长期未到、维克多与大主教失联后的紧急远行安排。尤利安相信诅咒致命，需要尽快到南方寻求帮助；他知道药由教会定期分发，却不知道背后是大主教的私人保护。维克多在迟到预警到来前送出尤利安，出发时剩余药量与可等待时间尚未确定。具体经过见[[event_volume01_departure_and_dungeon|开篇承接]]。
 
 药剂的有效性来自核心基质：第五次远征降神仪式后秘密封存的极少量圣躯残灰。这个真相不对维克多和尤利安公开；他们只知道它是罕见以太诅咒或高阶以太事故后的稳定用药。
 
 ## 稳定功能
 
-药剂维持尤利安开局阶段的日常秩序。来源中断迫使维克多和尤利安寻找长期办法，并把“离开石桥镇”从求学愿望变成需要落实的远行；尤利安出发时身体仍然稳定，不以逐日病危构成开篇压力。
+药剂维持尤利安此前的日常生活。长期断供使求药与求学成为需要尽快落实的远行；具体病程仍待设计，不能据旧版稳定期方案认定停药无碍，也不能自行补定每章发作的倒计时。
 
 药剂不可复制。维克多可以按旧法保存、计量和使用成品稳定剂，但不知道圣躯残灰来源，也不能靠普通药材或药剂学重新制备。
 
-药剂稳定的是尤利安体内失控神格接口/权柄残响的整体边界。它让这些残响暂时维持在可被人类日常秩序管理的状态里。维克多采用医学流程、剂量、病例和检查，是因为他是医生，医学是尤利安在石桥镇生活中的具体照料外壳；它不等同于文明权柄本身，也不应和记录、学习、见证、誓言、法律、工艺等文明边界并列成同一层来源。断供意味着文明化边界失效，而不是普通病程加重。
+药剂稳定的是尤利安体内失控神格接口/权柄残响的整体边界——真实机制是调和权柄与肉身之间的排异反应。它让这些残响暂时维持在可被人类日常秩序管理的状态里。维克多采用医学流程、剂量、病例和检查，是因为他是医生，医学是尤利安在石桥镇生活中的具体照料外壳；它不等同于文明权柄本身，也不应和记录、学习、见证、誓言、法律、工艺等文明边界并列成同一层来源。药剂供给失常影响他的路线、等待和求助选择；断供后文明权柄能否自持、何时出现何种症状仍属未定作者层问题。
 
 ## 公共可见性
 
 定期收药不自动等于全镇知道尤利安秘密。镇上人可以知道维克多家会收到南方旧友的信件、医学手稿、特殊封包或诊所补给，也可以知道尤利安身体特殊；但药剂与尤利安异常机制、圣躯残灰、第五次远征真相之间的关系必须按信息边界处理。
 
-正常药剂不应像普通草药一样由邮差明知内容后投递。阿纳斯塔西奥斯的警告信与药剂未到可以通过不同时间、不同渠道发生；不再设置一个经普通邮路抵达、同时承担绝笔信息与药剂断供证明的异常包裹。
+尤利安知道教会定期供药，不等于普通邮差了解封包内容。药剂运输与大主教学术通信的具体渠道分别落实，不把供药、推荐信和隐文预警合成一份文书或一条人人知情的邮路。
 
 ## 写作边界
 

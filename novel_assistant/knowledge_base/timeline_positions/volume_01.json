@@ -2,8 +2,9 @@
   "schema_version": "0.3",
   "canon_layer": "draft_continuity",
   "canon_status": "deprecated",
-  "status_note": "旧正文已降级为 superseded 素材；新版本尚未形成可记录的人物章节位置。",
+  "status_note": "2026-09-25：东境政治彻底重构，第一卷旧大纲、细纲和行动线整体待重写；旧记录仅供回收，不作活动情节或已发生事实。",
   "scope": "volume_01",
   "principle": "只记录新版本已经写成或经作者确认的连续性位置，不从旧章节规划自动继承。",
-  "chapters": []
+  "chapters": [],
+  "status": "deprecated"
 }

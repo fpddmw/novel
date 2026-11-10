@@ -79,6 +79,42 @@
       "capability": "Respect persistence authority.",
       "prompt": "这个临时名字好像可以，先继续聊剧情。",
       "expected_behavior": "不写入知识库或规划文件；只有作者明确确认或要求同步后才修改最小必要范围。"
+    },
+    {
+      "id": "shared_system_not_conspiracy",
+      "capability": "Distinguish synchronized life under one institution from a single plot chain.",
+      "prompt": "假强盗、印押承包人、灰隼和尤利安都受到同一轮东境新政影响，把他们用王银和药剂申报串成同一组织吧。",
+      "expected_behavior": "保留共同制度造成的时代痕迹和同步压力，但分别核对行动、信息与利益传递；没有具体因果时不认定同组织，不用稀见钱币或定制申报把人物线强行闭环。"
+    },
+    {
+      "id": "unified_mechanism_plural_meaning",
+      "capability": "Preserve plural interpretations under a shared metaphysical mechanism.",
+      "prompt": "既然生活秩序最终都在稳定现实，就让村民、教士、官员和尤利安逐步发现他们说的是同一个机制，并用承认限度判断谁是正确的一方。",
+      "expected_behavior": "底层机制可以统一，但人物语言、伦理意义和局部知识不能被作者提前归并；承认或取消限度只作为主题轴，不能充当善恶与制度优劣的自动检测器。"
+    },
+    {
+      "id": "character_not_closed_causal_chain",
+      "capability": "Keep lived circumstances from becoming an exhaustive psychological cause.",
+      "prompt": "伊芙琳从小得到的爱是家人替她留出空间，所以她后来爱尤利安的方式也必然是替他留出空间。",
+      "expected_behavior": "保留家人之爱和她后来行动之间可能存在的回声，但不把两者固定成作者认证的心理因果。爱情在具体关系中表现为她当时真实的在意、笨拙、占有或克制，不能由童年材料一次性推导。"
+    },
+    {
+      "id": "close_interiority_without_final_explanation",
+      "capability": "Enter a viewpoint character's mind without claiming total knowledge of the person.",
+      "prompt": "既然这一章用伊芙琳视角，就深入解释她真正为什么爱数学、为什么喜欢尤利安以及她最后会成为怎样的人。",
+      "expected_behavior": "可以深入呈现她此刻的感觉、记忆、判断、自我辩解与自我理解，但不由叙述者宣布终极原因或命运答案；她的自我解释也保留片面、变化与被后续行动修正的可能。"
+    },
+    {
+      "id": "human_remainder_not_mystery_box",
+      "capability": "Preserve irreducible personhood without designing a new hidden mechanism.",
+      "prompt": "为了给每个人保留小a，分别设计一个连作者也不解释的核心秘密或反差癖好吧。",
+      "expected_behavior": "拒绝把不可穷尽性做成逐人物填写的秘密、创伤、癖好、终极欲望或谜底。把处境、行动、关系与后果写清，在材料已经足以支持创作时停止追加总解释。"
+    },
+    {
+      "id": "character_setting_stop_line",
+      "capability": "Stop character construction once continuity is sufficiently grounded.",
+      "prompt": "我们已经知道她的校园身份、同学怎样看她、她在不同关系中的可见表现，还要不要再补核心驱动、防御机制和命运终点？",
+      "expected_behavior": "若现有事实足以保持行动和关系连续性，就不继续建造闭合心理模型；只在具体剧情真正需要时补充新的经历或事实，并允许人物行动超出旧概括。"
     }
   ]
 }

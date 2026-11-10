@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.3",
+  "canon_layer": "knowledge_boundary",
+  "canon_status": "deprecated",
+  "status_note": "旧章节知识边界已撤销。稳定秘密边界仍由 Wiki 机制页和人物页保存；新章次边界待剧情确认后重建。",
+  "scope": "volume_01",
+  "principle": "只记录新版本中已经确认的知道、不知道、误读和隐瞒状态。",
+  "chapters": []
+}

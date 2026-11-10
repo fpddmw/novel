@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "issues": [],
+  "checks": [
+    "shared coastline",
+    "river sources on land",
+    "explicit tributary joins",
+    "outlets near coast",
+    "settlement positions"
+  ],
+  "limitation": "Authored geography; no hydrodynamic or demographic simulation."
+}

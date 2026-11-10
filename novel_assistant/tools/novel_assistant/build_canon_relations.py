@@ -56,6 +56,8 @@ def canon_status(value: str | None, default: str = "stable") -> str:
     if not value:
         return default
     normalized = value.strip()
+    if normalized == "deprecated":
+        return "deprecated"
     if normalized == "current_draft":
         return "current_draft"
     if normalized == "outline_draft":
@@ -428,14 +430,14 @@ def build_character_assertions(builder: AssertionBuilder, by_id: dict[str, dict[
             builder,
             subject=subject,
             values=data.get("core_traits", []),
-            predicate="has_core_trait",
+            predicate="has_observable_tendency",
             canon_layer="character_baseline",
             status="stable",
             scope=scope,
             source_path=path,
             source_field="core_traits",
             source_refs=refs,
-            label="核心性格：",
+            label="长期可见倾向：",
         )
         add_list_assertions(
             builder,

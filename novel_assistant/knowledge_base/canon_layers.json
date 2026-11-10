@@ -134,9 +134,54 @@
   ],
   "source_path_defaults": [
     {
+      "path_prefix": "第一卷/README.md",
+      "canon_layer": "canon_governance",
+      "canon_status": "stable"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/timeline_positions/volume_01.json",
+      "canon_layer": "plot_planning",
+      "canon_status": "deprecated"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/timelines/volume_01.json",
+      "canon_layer": "plot_planning",
+      "canon_status": "deprecated"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/knowledge_boundaries/volume_01.json",
+      "canon_layer": "plot_planning",
+      "canon_status": "deprecated"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/info_debts/volume_01.json",
+      "canon_layer": "plot_planning",
+      "canon_status": "deprecated"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/foreshadowing/volume_01.json",
+      "canon_layer": "plot_planning",
+      "canon_status": "deprecated"
+    },
+    {
+      "path_prefix": "novel_assistant/knowledge_base/chapter_plans/volume_01.json",
+      "canon_layer": "plot_planning",
+      "canon_status": "deprecated"
+    },
+    {
       "path_prefix": "第一卷/正文/",
       "canon_layer": "draft_continuity",
-      "canon_status": "current_draft"
+      "canon_status": "deprecated"
+    },
+    {
+      "path_prefix": "第一卷/行动线/",
+      "canon_layer": "plot_planning",
+      "canon_status": "deprecated"
+    },
+    {
+      "path_prefix": "第一卷/细纲/",
+      "canon_layer": "plot_planning",
+      "canon_status": "deprecated"
     },
     {
       "path_prefix": "第一卷/大纲.md",

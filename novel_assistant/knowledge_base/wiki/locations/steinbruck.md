@@ -7,7 +7,7 @@ scope: volume_01
 aliases: [石桥镇, Steinbruck]
 tags: [market_town, post_road, volume_01_origin, local_authority]
 links: [char_ryan, char_victor, char_volume_01_minor_characters, loc_staernheim, role_town_craft_household, role_rural_households_and_manor_tenants, role_parish_priest_and_church, world_market_town_and_manor_lordship, world_post_routes_and_public_news, world_public_magic_and_mages]
-source_refs: [novel_assistant/knowledge_base/entities.json, 归档/第一卷旧稿/正文/01_石桥镇.md, 作者对话确认:2026-06-05, 作者对话确认:2026-06-30, 作者纠正:2026-06-30, 作者对话确认:2026-07-18, 作者对话确认:2026-07-28, 作者对话确认:2026-08-20, "历史参照: German History in Documents and Images, Cities of the Holy Roman Empire c.1500", "历史参照: late medieval village/manor governance and the Twelve Articles", "历史参照: Christopher Dyer, Market Towns and the Countryside in Late Medieval England", "历史参照: Cambridge Campop, pre-industrial walking and everyday travel"]
+source_refs: [novel_assistant/knowledge_base/entities.json, 归档/第一卷旧稿/早期十五章版本/正文/01_石桥镇.md, 作者对话确认:2026-06-05, 作者对话确认:2026-06-30, 作者纠正:2026-06-30, 作者对话确认:2026-07-18, 作者对话确认:2026-07-28, 作者对话确认:2026-08-20, "历史参照: German History in Documents and Images, Cities of the Holy Roman Empire c.1500", "历史参照: late medieval village/manor governance and the Twelve Articles", "历史参照: Christopher Dyer, Market Towns and the Countryside in Late Medieval England", "历史参照: Cambridge Campop, pre-industrial walking and everyday travel"]
 updated: 2026-08-20
 ---
 # 施泰因布鲁克
@@ -16,7 +16,7 @@ updated: 2026-08-20
 
 石桥镇给读者的第一印象应是安稳、普通、可生活，但并不封闭。它的底层不是凭空出现的城镇，而是一个围绕石桥、教堂、磨坊和庄园田地形成的桥边村庄；后来因为领主市场权、桥路通行和周边农户交换需求，逐渐镇化成基层市场镇。这里有暗流，但暗流多数来自更高层的教会、政治和战争压力；对大部分镇民来说，日常首先仍是账本、庄稼、活计、礼拜、病痛、集市和熟人关系。
 
-在第一卷结构里，石桥镇主要服务尤利安前往东境之前的生活原点、离开代价和追压来源。尤利安离开后，石桥镇基本不再作为长期舞台展开；后续写作不应把它扩成需要大量常驻小人物和复杂地方志的主场。
+在第一卷结构里，石桥镇主要服务尤利安前往东境之前的生活原点与离开的代价。尤利安离开后，石桥镇基本不再作为长期舞台展开；后续写作不应把它扩成需要大量常驻小人物和复杂地方志的主场。
 
 ## 速读摘要
 

@@ -5,9 +5,9 @@ kind: faction
 status: stable
 scope: volume_01
 aliases: [南方教区, 温和派, 阿纳斯塔西奥斯一系]
-links: [event_fifth_expedition, char_anastasius, char_ryan, char_victor, loc_vilia, faction_imperial_high_nobility, term_suppressant, thread_volume_01_opening_package, world_civilization_authority]
-source_refs: [novel_assistant/knowledge_base/factions/factions.json, 归档/旧版设定/04_B_Church_Politics.md, novel_assistant/knowledge_base/characters/ryan.json, 作者对话确认:2026-06-06, 作者对话确认:2026-06-07, 作者对话确认:2026-08-14]
-updated: 2026-08-14
+links: [event_fifth_expedition, char_anastasius, char_ryan, char_victor, loc_vilia, faction_imperial_high_nobility, term_suppressant, thread_volume_01_opening_package, world_civilization_authority, event_volume01_departure_and_dungeon]
+source_refs: [novel_assistant/knowledge_base/factions/factions.json, 归档/旧版设定/04_B_Church_Politics.md, novel_assistant/knowledge_base/characters/ryan.json, 作者对话确认:2026-06-06, 作者对话确认:2026-06-07, 作者对话确认:2026-08-14, 作者对话确认:2026-08-31, 作者对话确认:2026-09-04, 作者政治全局确认及彻底改写授权:2026-09-24, 作者彻底重构授权:2026-09-25, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10]
+updated: 2026-11-10
 ---
 # 南方教区温和派
 
@@ -21,11 +21,19 @@ updated: 2026-08-14
 
 温和派路线不是“心软所以放过尤利安”。阿纳斯塔西奥斯认为，真正能替代逐渐式微的正教秩序的，不是一个被教廷支配的新神，而是人类文明自身长出的 [[world_civilization_authority|文明权柄]]。因此他保留尤利安作为人的完整性，试图让新生边界能力在尤利安身上缓慢成形。这个选择带有罪感和风险：温和派也在利用尤利安，但其底线是不先把尤利安变成工具。
 
+温和派能撑到今天，靠的不只是理念：圣座悬置期由枢机主教团代行主持教会事务，阿纳斯塔西奥斯在代行结构中居于首席，是首席协调者和联盟支点，却不是代理教皇。温和派的剩余空间同时依靠旧程序、其他枢机、南方世俗保护、大学网络和制度惯性；他的威望使这些资源暂时能够彼此配合。开篇前后，药剂与私人通信已出问题，阿纳斯塔西奥斯在失踪前发出的救命信迟到，并由涤罪庭的人交给维克多。采用温和派高层有间隙或大主教遭遇背叛的方向，具体责任者未定。实际失踪已提前，其公开消息、枢机团权力位移及跨地区后果何时显现仍须重排；个人保护链受损不自动等于整套教会秩序立即停止。第二卷皇帝遇刺保留，与失踪的联系待设计。详见[[event_volume01_departure_and_dungeon|开篇承接]]。
+
 这与格里高利路线构成核心理念冲突：强硬派要制造可控神核，用支配解决神意沉默；温和派要赌人，用保留自由意志的方式让人类世界长出新的边界能力。
+
+## 南方社会与世俗合作
+
+这个网络同时身处医院、修会、教区和大学的长期事业之中。对学术、医学和地方礼拜的保护，使它与南方城市、蒙费兰及皇室改革形成合作；这些事业也有独立于尤利安秘密的日常目的。
+
+皇位竞争中，成员需要维护教产、学术交往与不被单一世俗势力控制的空间。支持太子的既有保护，或与东境地方教会合作，可以有实际基础；任何具体成员对世俗安排的态度仍由其关系与职责决定。有关尤利安与神意沉默的秘密判断不属于全体支持者的共同知识。
 
 ## 剧情发展边界
 
-阿纳斯塔西奥斯警告信的具体措辞、药剂供给中断与其阶段性状态，均属于第一卷剧情状态，以《第一卷大纲》和《素材池》为准。第一卷近前史不把这条线表现为携带完整真相的异常绝笔包裹，也不预设追捕已经启动。
+大主教失踪前发出的预警本应让维克多及时安排安全转移，却迟到并落在涤罪庭来访者手中。表层文章承接神与自由意志的学术讨论，真实警告只向维克多显现。具体措辞、送信者的目的和温和派内部出问题的环节仍待作者说明；余药、病程与各方知情范围依开篇正本落实。
 
 ## 写作边界
 

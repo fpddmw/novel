@@ -7,8 +7,8 @@ scope: worldbuilding
 aliases: [基层神父, 教区神父, 乡镇神父, 教区教堂, 地方教堂, 低阶神术]
 tags: [church, parish, local_society, medicine, steinbruck]
 links: [faction_universal_church, loc_steinbruck, char_victor, world_market_town_and_manor_lordship, institution_eastern_frontier_church_compact, institution_mellowvale_church_network, world_imperial_pressure_on_east]
-source_refs: [作者对话确认:2026-06-30, 作者对话确认:2026-07-21, 作者对话纠正:2026-07-24, novel_assistant/knowledge_base/wiki/institutions/universal_church.md, novel_assistant/knowledge_base/wiki/characters/clement.md]
-updated: 2026-07-24
+source_refs: [作者对话确认:2026-06-30, 作者对话确认:2026-07-21, 作者对话纠正:2026-07-24, novel_assistant/knowledge_base/wiki/institutions/universal_church.md, novel_assistant/knowledge_base/wiki/characters/clement.md, 作者政治全局确认及彻底改写授权:2026-09-24]
+updated: 2026-09-24
 ---
 # 基层教士与教区教堂
 
@@ -46,7 +46,7 @@ updated: 2026-07-24
 
 ## 信息边界
 
-基层神父可以知道镇上谁生病、谁欠什一税、谁要结婚、谁家有丧事、哪家孩子没受洗、哪户劳役拖欠、谁最近收到了外地信件。他不应自然知道以太诅咒、圣躯残灰、南方温和派旧保护链或尤利安真实身份。
+基层神父可以知道镇上谁生病、谁欠什一税、谁要结婚、谁家有丧事、哪家孩子没受洗、哪户劳役拖欠、谁最近收到了外地信件。他不应自然知道以太诅咒、圣躯残灰、南方温和派的旧通信与药物关系或尤利安真实身份。
 
 如果涤罪庭或上层教会要求协助，他能提供的是地方记录、目击、礼拜簿、墓地和熟人判断。这些信息可能很危险，但危险来自制度连接，而不是神父本人全知。
 
@@ -54,7 +54,7 @@ updated: 2026-07-24
 
 东境基层教士仍然首先是礼拜、安抚、登记和低阶神术提供者，但其教堂更可能兼有边境公共用途。靠近军道与互市口岸的教堂可以保存迁居、军役、赈济、走失商队和伤亡副本；钟声既报礼拜，也报火灾、袭击与道路求援；修会院落可能兼作客舍、粮仓、医护站和赎俘联络点。
 
-这不使普通神父变成军官或审判官。守境职责来自地方长期合作，教义、圣职和教会司法仍属于普世教会。新政集中落地时，地方教堂还会成为最拥挤的补证、公告、救济和争执节点：神父出具的旧证明在当地依然可信，却可能需要十字堡或中央关口再次认证。
+这不使普通神父变成军官或审判官。守境职责来自地方长期合作，教义、圣职和教会司法仍属于普世教会。地方发生统治争端时，教堂仍主持婚丧、救济、医护和见证。领主寻求改封会改变世俗保护和义务归属，神父与教区因此关心教产、服务与地方安全能否延续；其日常神术不会因为换了世俗上级就自动失效。
 
 写东境教堂时，可以让读者先看见它“很有用”而非先听解释。教堂院落里既有祈祷者，也可能有等候补证的车夫、欠饷士兵家属、滞留旅人和为旧币纠纷寻找见证的农户。
 

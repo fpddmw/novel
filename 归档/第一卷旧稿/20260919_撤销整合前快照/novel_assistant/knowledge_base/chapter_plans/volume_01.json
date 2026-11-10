@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.3",
+  "canon_layer": "plot_planning",
+  "canon_status": "planned",
+  "status_note": "第一卷规划：前三章受审、交涉、精锐反扑与骑兵救场；醇谷货栈与商人交往、婚礼合作、帕索斯危机及草原战争；战后前往维利亚。",
+  "volume": "第一卷",
+  "volume_outline_path": "第一卷/大纲.md",
+  "volume_outline_note": "按故事进展维护情节、因果与结果。",
+  "chapters": [],
+  "archive_path": "归档/第一卷旧稿/20260918_开篇重构/第一卷",
+  "character_dossier_path": "第一卷/人物设定、动机和行为档案.md"
+}

@@ -6,6 +6,7 @@ import build_story_graph
 import build_vector_index
 import build_vector_manifest
 import build_wiki_index
+import wiki_projection
 
 
 def main() -> None:
@@ -34,6 +35,12 @@ def main() -> None:
         "vector index: "
         f"{vector_index['stats']['chunks']} chunks, "
         f"{vector_index['stats']['non_empty_embeddings']} embedded"
+    )
+
+    projection = wiki_projection.export_all(wiki=wiki)
+    print(
+        "setting collection: "
+        f"{len(projection['written'])} updated, {len(projection['unchanged'])} unchanged"
     )
 
 

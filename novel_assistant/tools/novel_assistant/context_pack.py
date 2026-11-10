@@ -647,6 +647,9 @@ def expand_wiki_pages_by_links(
         page = pages_by_id.get(target_id)
         if not page or page.get("status") in {"temporary", "deprecated"}:
             continue
+        # 方法论页面按查询相关性召回；导航链接不应把整套偏好自动展开。
+        if page.get("scope") == "methodology":
+            continue
         source_score = next((hit.get("score", 0) for hit in hits if hit.get("id") == source_id), 0)
         item = dict(page)
         item["score"] = max(8, int(source_score * 0.45))
