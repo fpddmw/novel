@@ -9,7 +9,7 @@ from typing import Any
 
 
 ROOT = Path(__file__).resolve().parents[3]
-DEFAULT_GLOB = "第一卷/正文/*.md"
+DEFAULT_GLOBS = ["第一卷/正文/*.md", "第一卷/细纲/*.md", "第二卷/*.md"]
 REPORT_MD = ROOT / "novel_assistant/reports/style_lint/last_style_lint.md"
 REPORT_JSON = ROOT / "novel_assistant/reports/style_lint/last_style_lint.json"
 
@@ -41,7 +41,10 @@ def iter_files(inputs: list[str]) -> list[Path]:
             elif path.is_dir():
                 files.extend(sorted(path.rglob("*.md")))
         return sorted(set(files))
-    return sorted(ROOT.glob(DEFAULT_GLOB))
+    found: list[Path] = []
+    for pattern in DEFAULT_GLOBS:
+        found.extend(ROOT.glob(pattern))
+    return sorted(set(found))
 
 
 def lint_file(path: Path) -> list[dict[str, Any]]:
@@ -87,7 +90,7 @@ def render(findings: list[dict[str, Any]], files: list[Path]) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Scan manuscript text for sentence-level narrative execution risks without modifying files.")
-    parser.add_argument("paths", nargs="*", help="Optional files or directories. Defaults to 第一卷/正文/*.md")
+    parser.add_argument("paths", nargs="*", help="Optional files or directories. Defaults to 第一卷/正文, 第一卷/细纲 and 第二卷 markdown files")
     parser.add_argument("--json", default=str(REPORT_JSON), help="JSON report path")
     parser.add_argument("--json-output", dest="json", default=str(REPORT_JSON), help="Alias for --json.")
     parser.add_argument("--markdown", default=str(REPORT_MD), help="Markdown report path")

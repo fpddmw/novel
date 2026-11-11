@@ -9,7 +9,7 @@
 
 `canon_layers.json` 和 `sources.json` 说明这些材料的正典地位。Markdown/JSON/YAML 是可信正本；`retrieval/index/` 里的关系断言、搜索索引和未来向量缓存都是派生层，可以删除后重建。
 
-`wiki/` 是 Wiki-first 正本层。旧版长篇设定已移入 `归档/旧版设定/`，不进入活动检索；若归档内容与 Wiki 冲突，以 Wiki 为准。旧 JSON 卡片继续作为兼容层，但不应另行发展成第二套长篇设定。
+`wiki/` 是 Wiki-first 正本层。旧版长篇设定已移入 `归档/旧版设定/`，不进入活动检索；若归档内容与 Wiki 冲突，以 Wiki 为准。旧 JSON 卡片继续作为兼容层，但另行发展成第二套长篇设定就过了。
 
 Wiki 之外还有两个辅助层：
 
@@ -90,15 +90,15 @@ Wiki 之外还有两个辅助层：
 
 作者授权后，人物 Wiki 同时维护人物基线和分卷行动记录。当前任务、临时委任、某次婚礼或冲突中的立场、合作行为、当下知识与预计行动，均可在人物页后部按卷、按故事时间保存，并注明来源及各自的 stable、current_draft、outline_draft 或 planned 状态。无需等到正文写出或产生永久变化。卷别工作文档维护整体经过与场景编排，具体规则见记忆与同步规则。
 
-持久化授权与更新方式统一按[记忆与同步规则](wiki/meta/agent_memory_policy.md)执行。作者明确要求同步、整理或确认稳定内容后，完成该范围内必要的正本、入口、兼容来源与缓存更新，无需再次逐文件确认。对方向的认可、继续讨论或允许试写不自动等于稳定设定授权。
+持久化授权与更新方式统一按[记忆与同步规则](wiki/meta/agent_memory_policy.md)执行。作者明确要求同步、整理或确认稳定内容后，完成该范围内必要的正本、入口、兼容来源与缓存更新，无需再次逐文件确认。对方向的认可、继续讨论、允许试写，都换不来稳定设定的授权。
 
 如果表达仍像探索，例如“这个方向也许不错”“可以先这样试试”，默认留在对话或相应工作稿中；不为是否沉淀记忆而打断普通讨论。只有当前任务确实需要决定未明内容的持久化归属时，才澄清该部分。
 
 可用辅助工具：
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\canon_sync.py route "作者确认或纠正文本" --confirmed
-python .\novel_assistant\tools\novel_assistant\canon_sync.py apply --path "novel_assistant/knowledge_base/characters/ryan.json" --field "scene_rules" --mode append --value "确认后的稳定边界" --confirmed --reason "作者明确修正人物基准"
+```bash
+python3 novel_assistant/tools/novel_assistant/canon_sync.py route "作者确认或纠正文本" --confirmed
+python3 novel_assistant/tools/novel_assistant/canon_sync.py apply --path "novel_assistant/knowledge_base/characters/ryan.json" --field "scene_rules" --mode append --value "确认后的稳定边界" --confirmed --reason "作者明确修正人物基准"
 ```
 
 `route` 只给同步位置建议；真正写入仍由 agent 选择最小正确文件。`apply` 只编辑 `knowledge_base/` 下 JSON，并在写入后默认运行派生层重建。
@@ -107,8 +107,8 @@ python .\novel_assistant\tools\novel_assistant\canon_sync.py apply --path "novel
 
 从仓库根目录运行：
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\rebuild_all.py
+```bash
+python3 novel_assistant/tools/novel_assistant/rebuild_all.py
 ```
 
 该命令会从可信正本重建：
@@ -126,11 +126,11 @@ python .\novel_assistant\tools\novel_assistant\rebuild_all.py
 
 ## Wiki 辅助命令
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\persistence_inbox.py render
-python .\novel_assistant\tools\novel_assistant\wiki_maintenance.py
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-all
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "剧情/大纲问题" --type plot
+```bash
+python3 novel_assistant/tools/novel_assistant/persistence_inbox.py render
+python3 novel_assistant/tools/novel_assistant/wiki_maintenance.py
+python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-all
+python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-pack "剧情/大纲问题" --type plot
 ```
 
 - `persistence_inbox.py` 在作者要求保留候选时使用，等待批量审阅，不代表正典同步。

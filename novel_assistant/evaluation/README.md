@@ -25,6 +25,6 @@
 
 推荐运行：
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\validate_isolation.py
+```bash
+python3 novel_assistant/tools/novel_assistant/validate_isolation.py
 ```

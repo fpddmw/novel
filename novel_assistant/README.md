@@ -19,8 +19,10 @@
 - `evaluation/`、`development_plans/`：非运行时用例及历史开发记录。
 - `creative_agents/`、`skills/`、`workflows/`：退役说明，不是运行入口。
 
-工具提供材料，协调者完成创作判断。各类来源的地位见[知识库说明](knowledge_base/README.md)。作者授权的同步完成后运行：
+工具提供材料，协调者完成创作判断。各类来源的地位见[知识库说明](knowledge_base/README.md)。作者授权的同步完成后运行（macOS / Linux 用 `python3`，Windows 用 `python`）：
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\rebuild_all.py
+```bash
+python3 novel_assistant/tools/novel_assistant/rebuild_all.py
 ```
+
+自检：`python3 novel_assistant/tools/novel_assistant/validate_all.py`。

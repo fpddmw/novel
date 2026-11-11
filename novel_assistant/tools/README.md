@@ -4,17 +4,17 @@ This directory contains backend support tools for the local writing assistant. T
 
 ## Rebuild And Retrieval
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\build_canon_relations.py
-python .\novel_assistant\tools\novel_assistant\build_index.py
-python .\novel_assistant\tools\novel_assistant\build_vector_manifest.py
-python .\novel_assistant\tools\novel_assistant\build_vector_index.py
-python .\novel_assistant\tools\novel_assistant\rebuild_all.py
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-all --check
-python .\novel_assistant\tools\novel_assistant\context_pack.py "问题文本" --mode scene --use-vector
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "剧情/大纲问题" --type plot
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "外部 AI 写作任务" --type external_ai
-python .\novel_assistant\tools\novel_assistant\vector_search.py "自然语言问题"
+```bash
+python3 novel_assistant/tools/novel_assistant/build_canon_relations.py
+python3 novel_assistant/tools/novel_assistant/build_index.py
+python3 novel_assistant/tools/novel_assistant/build_vector_manifest.py
+python3 novel_assistant/tools/novel_assistant/build_vector_index.py
+python3 novel_assistant/tools/novel_assistant/rebuild_all.py
+python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-all --check
+python3 novel_assistant/tools/novel_assistant/context_pack.py "问题文本" --mode scene --use-vector
+python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-pack "剧情/大纲问题" --type plot
+python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-pack "外部 AI 写作任务" --type external_ai
+python3 novel_assistant/tools/novel_assistant/vector_search.py "自然语言问题"
 ```
 
 `build_canon_relations.py` rebuilds relation assertions from trusted source files. It includes entity links, relationship targets, source metadata, source field paths, and canon status so the agent can distinguish stable/current material from planning.
@@ -33,9 +33,9 @@ python .\novel_assistant\tools\novel_assistant\vector_search.py "自然语言问
 
 ## Canon Sync
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\canon_sync.py route "作者确认或纠正文本" --confirmed
-python .\novel_assistant\tools\novel_assistant\canon_sync.py apply --path "novel_assistant/knowledge_base/characters/ryan.json" --field "scene_rules" --mode append --value "确认后的稳定边界" --confirmed --reason "作者明确确认"
+```bash
+python3 novel_assistant/tools/novel_assistant/canon_sync.py route "作者确认或纠正文本" --confirmed
+python3 novel_assistant/tools/novel_assistant/canon_sync.py apply --path "novel_assistant/knowledge_base/characters/ryan.json" --field "scene_rules" --mode append --value "确认后的稳定边界" --confirmed --reason "作者明确确认"
 ```
 
 `canon_sync.py route` suggests the likely canon layer and source files. It is advisory.
@@ -46,19 +46,19 @@ If a statement is still exploratory, do not pass `--confirmed`; the tool refuses
 
 ## Candidate And Research Reports
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\continuity_candidates.py
-python .\novel_assistant\tools\novel_assistant\manuscript_relation_candidates.py "铁匠儿子"
-python .\novel_assistant\tools\novel_assistant\reference_workbench.py prepare "当前写作或参照问题" --domain auto
-python .\novel_assistant\tools\novel_assistant\reference_workbench.py source add --title "来源标题" --url "https://..." --support-role external_reference --note "来源实际支持什么" --mechanism "可入文机制" --limit "适配边界"
-python .\novel_assistant\tools\novel_assistant\reference_workbench.py source list
-python .\novel_assistant\tools\novel_assistant\reference_workbench.py synthesize "当前写作或参照问题"
-python .\novel_assistant\tools\novel_assistant\historical_workbench.py prepare "当前写作问题"
-python .\novel_assistant\tools\novel_assistant\historical_workbench.py synthesize "当前写作问题" --sources-json "source_notes.json"
-python .\novel_assistant\tools\novel_assistant\detail_accountability.py "第一卷/正文/当前章节.md"
-python .\novel_assistant\tools\novel_assistant\detail_accountability.py "第一卷/正文/当前章节.md" --handoff-json "novel_assistant/reports/detail_accountability/detail_support_questions.json"
-python .\novel_assistant\tools\novel_assistant\historical_workbench.py prepare --question-packet "novel_assistant/reports/detail_accountability/detail_support_questions.json"
-python .\novel_assistant\tools\novel_assistant\validate_isolation.py
+```bash
+python3 novel_assistant/tools/novel_assistant/continuity_candidates.py
+python3 novel_assistant/tools/novel_assistant/manuscript_relation_candidates.py "铁匠儿子"
+python3 novel_assistant/tools/novel_assistant/reference_workbench.py prepare "当前写作或参照问题" --domain auto
+python3 novel_assistant/tools/novel_assistant/reference_workbench.py source add --title "来源标题" --url "https://..." --support-role external_reference --note "来源实际支持什么" --mechanism "可入文机制" --limit "适配边界"
+python3 novel_assistant/tools/novel_assistant/reference_workbench.py source list
+python3 novel_assistant/tools/novel_assistant/reference_workbench.py synthesize "当前写作或参照问题"
+python3 novel_assistant/tools/novel_assistant/historical_workbench.py prepare "当前写作问题"
+python3 novel_assistant/tools/novel_assistant/historical_workbench.py synthesize "当前写作问题" --sources-json "source_notes.json"
+python3 novel_assistant/tools/novel_assistant/detail_accountability.py "第一卷/正文/当前章节.md"
+python3 novel_assistant/tools/novel_assistant/detail_accountability.py "第一卷/正文/当前章节.md" --handoff-json "novel_assistant/reports/detail_accountability/detail_support_questions.json"
+python3 novel_assistant/tools/novel_assistant/historical_workbench.py prepare --question-packet "novel_assistant/reports/detail_accountability/detail_support_questions.json"
+python3 novel_assistant/tools/novel_assistant/validate_isolation.py
 ```
 
 `continuity_candidates.py` writes a temporary report under `reports/continuity_candidates/`. It does not judge canon; it lists items worth inspection, such as missing source paths, status mismatches, alias collisions, excluded material in the index, unresolved relation targets, or suspicious temporary markers in knowledge files.
@@ -75,13 +75,13 @@ python .\novel_assistant\tools\novel_assistant\validate_isolation.py
 
 ## Other Support
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\creative_brief.py "自然语言创作问题"
-python .\novel_assistant\tools\novel_assistant\info_debt_report.py
-python .\novel_assistant\tools\novel_assistant\voice_lookup.py "人物名"
-python .\novel_assistant\tools\novel_assistant\style_lint.py
-python .\novel_assistant\tools\novel_assistant\compile_manuscript.py
-python .\novel_assistant\tools\novel_assistant\impact_analysis.py "拟议改动"
+```bash
+python3 novel_assistant/tools/novel_assistant/creative_brief.py "自然语言创作问题"
+python3 novel_assistant/tools/novel_assistant/info_debt_report.py
+python3 novel_assistant/tools/novel_assistant/voice_lookup.py "人物名"
+python3 novel_assistant/tools/novel_assistant/style_lint.py
+python3 novel_assistant/tools/novel_assistant/compile_manuscript.py
+python3 novel_assistant/tools/novel_assistant/impact_analysis.py "拟议改动"
 ```
 
 These are preparation aids. Reports and context packs are temporary. The agent still judges page function, continuity, voice, historical mechanism, and prose execution before answering.

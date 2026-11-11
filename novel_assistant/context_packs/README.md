@@ -1,4 +1,4 @@
-﻿# Context Pack Support
+# Context Pack Support
 
 `context_packs/` is backend support for the writing assistant agent. A context pack temporarily gathers material needed for a writing question; an export pack packages that material for plot discussion, action-outline planning, or outside AI drafting. Neither form is manuscript or canon.
 
@@ -10,11 +10,11 @@ The agent may use context packs when it needs a compact view of relevant manuscr
 
 From the repository root:
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\context_pack.py "问题文本" --mode scene
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "问题文本" --type scene
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "剧情/大纲问题" --type plot
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "外部 AI 写作任务" --type external_ai
+```bash
+python3 novel_assistant/tools/novel_assistant/context_pack.py "问题文本" --mode scene
+python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-pack "问题文本" --type scene
+python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-pack "剧情/大纲问题" --type plot
+python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-pack "外部 AI 写作任务" --type external_ai
 ```
 
 Modes are internal organization hints:

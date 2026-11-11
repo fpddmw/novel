@@ -33,3 +33,9 @@ novel_assistant/reports/**
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# Local-only scratch and historical backups.
+# 同步备份保留在本机用于回溯，不进版本库；迁移表是路径重整的中间产物。
+tmp/
+归档/同步备份/
+归档/路径迁移表_*.json

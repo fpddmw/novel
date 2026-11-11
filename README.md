@@ -23,13 +23,13 @@
 - Wiki 与确认后的结构化知识卡是长期正本。
 - `第一卷/大纲.md` 与 `第二卷/大纲.md` 分别保存对应卷已确认或明确标注状态的卷级剧情节点。
 - `第一卷/细纲/` 内经作者确认后建立的文件是章节执行工作稿，其状态以 `第一卷/README.md` 为准。
-- `第一卷/素材池.md` 提供素材，不自动拥有大纲效力。
+- `第一卷/素材池.md` 提供素材；大纲的效力另算。
 - `设定集/` 的四个分册是可重建阅读视图；`地图/` 中经确认的图稿另行保存，由地理 Wiki 绑定，作为文字正本的视觉参考。
 - `归档/` 内容全部失去活动版本效力。
 
 重建知识派生层：
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\rebuild_all.py
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-all
+```bash
+python3 novel_assistant/tools/novel_assistant/rebuild_all.py
+python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-all
 ```

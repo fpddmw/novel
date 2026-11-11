@@ -25,16 +25,16 @@ agent 可以使用检索层组织上下文，用户不需要手动调用。
 
 维护时可从仓库根目录运行：
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\build_index.py
-python .\novel_assistant\tools\novel_assistant\build_canon_relations.py
-python .\novel_assistant\tools\novel_assistant\build_story_graph.py
-python .\novel_assistant\tools\novel_assistant\build_vector_manifest.py
-python .\novel_assistant\tools\novel_assistant\build_vector_index.py
-python .\novel_assistant\tools\novel_assistant\rebuild_all.py
-python .\novel_assistant\tools\novel_assistant\context_pack.py "问题文本" --mode scene --use-vector
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-pack "问题文本" --type external_ai
-python .\novel_assistant\tools\novel_assistant\vector_search.py "自然语言问题"
+```bash
+python3 novel_assistant/tools/novel_assistant/build_index.py
+python3 novel_assistant/tools/novel_assistant/build_canon_relations.py
+python3 novel_assistant/tools/novel_assistant/build_story_graph.py
+python3 novel_assistant/tools/novel_assistant/build_vector_manifest.py
+python3 novel_assistant/tools/novel_assistant/build_vector_index.py
+python3 novel_assistant/tools/novel_assistant/rebuild_all.py
+python3 novel_assistant/tools/novel_assistant/context_pack.py "问题文本" --mode scene --use-vector
+python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-pack "问题文本" --type external_ai
+python3 novel_assistant/tools/novel_assistant/vector_search.py "自然语言问题"
 ```
 
 `context_pack.py` 生成的上下文包是工作缓存，不是 canon。
@@ -69,10 +69,10 @@ python .\novel_assistant\tools\novel_assistant\vector_search.py "自然语言问
 
 当前已有一个无外部依赖的 `local_hashing` 向量缓存，用来验证接口和混合召回路径：
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\build_vector_index.py
-python .\novel_assistant\tools\novel_assistant\vector_search.py "尤利安知道什么"
-python .\novel_assistant\tools\novel_assistant\context_pack.py "尤利安知道什么" --mode continuity --use-vector
+```bash
+python3 novel_assistant/tools/novel_assistant/build_vector_index.py
+python3 novel_assistant/tools/novel_assistant/vector_search.py "尤利安知道什么"
+python3 novel_assistant/tools/novel_assistant/context_pack.py "尤利安知道什么" --mode continuity --use-vector
 ```
 
 它不是语义 embedding 的最终形态，只是轻量、可重建、可替换的本地缓存。后续接入 LanceDB 或 Chroma 时保留同一输入边界：
@@ -92,6 +92,6 @@ python .\novel_assistant\tools\novel_assistant\context_pack.py "尤利安知道�
 
 隔离检查可确认 runtime 文档、skills、工具、报告、测试集和生成包没有进入检索正本：
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\validate_isolation.py
+```bash
+python3 novel_assistant/tools/novel_assistant/validate_isolation.py
 ```

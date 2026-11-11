@@ -23,14 +23,14 @@
 
 正式同步 Wiki 后运行 `rebuild_all.py`，会同时更新知识索引与这四个分册。需要单独导出时运行：
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-all
+```bash
+python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-all
 ```
 
 只检查是否与当前 Wiki 一致，不改动文件：
 
-```powershell
-python .\novel_assistant\tools\novel_assistant\wiki_projection.py export-all --check
+```bash
+python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-all --check
 ```
 
 内容未变时保留文件及原生成日期；遇到未覆盖的新分类或无效页面会报错，避免静默漏项。定期维护也使用同一检查和导出入口，仅更新已获授权维护的阅读版，不自动确认剧情或更改地图。
