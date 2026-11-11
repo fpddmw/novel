@@ -7,12 +7,12 @@ scope: world
 aliases: [贤者席位设计稿, 十二席候选方案, 贤者结社具体沿革, 鲁道夫创院提案, 埃里昂数理贤者提案]
 tags: [sages, wisdom, intellectual_history, institutional_history, design_draft]
 links: [faction_sages_fellowship, event_hidden_history_sages, event_hidden_history_life_traditions, event_imperial_continuity_and_states, loc_vilia, char_vilia_rector, char_anastasius, faction_dwarven_realms, world_authorities_and_chaos, char_helion, char_serafino, event_life_scholar_schism]
-source_refs: [作者历轮贤者席位与时代校准讨论:2026-10-02, 作者生命传承及创院者身份设计要求:2026-10-02, 作者要求汇总后同步并细化:2026-10-02, 作者贤者独立体系、罕见合作与权力斗争校准及冲突取向记忆要求:2026-10-03, 作者撤回旧教团并要求修订贤者结社与生命侧人物:2026-10-03, 作者确认塞拉菲诺肉身改造、教团与血族血誓设定并授权彻底同步:2026-10-05, 作者纠正人物整体学问不应称死灵术并要求重选姓名:2026-10-05, 作者确认人物新名科内利乌斯:2026-10-05]
+source_refs: [作者历轮贤者席位与时代校准讨论:2026-10-02, 作者生命传承及创院者身份设计要求:2026-10-02, 作者要求汇总后同步并细化:2026-10-02, 作者贤者独立体系、罕见合作与权力斗争校准及冲突取向记忆要求:2026-10-03, 作者撤回旧教团并要求修订贤者结社与生命侧人物:2026-10-03, 作者确认塞拉菲诺肉身改造、教团与血族血誓设定并授权彻底同步:2026-10-05, 作者纠正人物整体学问的命名并要求重选姓名:2026-10-05, 作者确认人物新名科内利乌斯:2026-10-05]
 updated: 2026-10-05
 ---
 # 贤者结社：席位沿革与创院者设计稿
 
-本稿按作者“先尝试去同步和细化”的要求保存当前可讨论方案。已明确的修订在[[faction_sages_fellowship|结社正本]]与[[event_hidden_history_sages|历史框架]]维护；这里继续设计具体人、事和经过。整页为 `pending_confirmation`，保存与细化的授权不等于下列人物、年代及事件已经定案。
+本稿按作者“先尝试去同步和细化”的要求保存当前可讨论方案。已明确的修订在[[faction_sages_fellowship|结社正本]]与[[event_hidden_history_sages|历史框架]]维护；这里继续设计具体人、事和经过。整页为 `pending_confirmation`，保存和细化的授权只覆盖保存和细化；下列人物、年代和事件仍待定案。
 
 这一轮着重推进生命传承如何进入结社、自然之学贤者怎样推动下院成立，以及这些变化怎样改变贤者与政权的关系。席位名称是作者讨论用语；各传承在世界内可以有不同称谓。
 

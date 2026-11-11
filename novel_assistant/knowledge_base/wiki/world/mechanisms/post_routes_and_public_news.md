@@ -5,7 +5,7 @@ kind: world_reference
 status: reference
 scope: worldbuilding
 aliases: [邮差日, 固定邮班, 驿车, 邮路, 公共消息]
-links: [loc_steinbruck, loc_staernheim, thread_volume_01_opening_package, world_market_town_and_manor_lordship]
+links: [loc_steinbruck, loc_staernheim, event_volume01_departure_and_dungeon, world_market_town_and_manor_lordship]
 source_refs: [作者对话确认:2026-06-30, 作者对话确认:2026-08-14, "历史参照: Cambridge Campop, pre-industrial walking and everyday travel", "历史参照: late medieval and early modern postal routes"]
 updated: 2026-08-14
 ---

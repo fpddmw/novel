@@ -6,7 +6,7 @@ status: stable
 scope: volume_01
 aliases: [第一卷轻人物, 第一卷龙套人物, 石桥镇次要人物]
 tags: [minor_characters, volume_01, steinbruck_life]
-links: [char_ryan, char_victor, loc_steinbruck, role_town_craft_household, thread_volume_01_opening_package]
+links: [char_ryan, char_victor, loc_steinbruck, role_town_craft_household, event_volume01_departure_and_dungeon]
 source_refs: [作者对话确认:2026-06-17, 作者纠正:2026-06-30]
 updated: 2026-07-19
 ---
