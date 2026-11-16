@@ -6,8 +6,8 @@ status: stable
 scope: volume_01
 aliases: [南方教区, 温和派, 阿纳斯塔西奥斯一系]
 links: [event_fifth_expedition, char_anastasius, char_ryan, char_victor, loc_vilia, faction_imperial_high_nobility, term_suppressant, event_volume01_departure_and_dungeon, world_civilization_authority, event_volume01_departure_and_dungeon]
-source_refs: [novel_assistant/knowledge_base/factions/factions.json, 归档/旧版设定/04_B_Church_Politics.md, novel_assistant/knowledge_base/characters/ryan.json, 作者对话确认:2026-06-06, 作者对话确认:2026-06-07, 作者对话确认:2026-08-14, 作者对话确认:2026-08-31, 作者对话确认:2026-09-04, 作者政治全局确认及彻底改写授权:2026-09-24, 作者彻底重构授权:2026-09-25, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10]
-updated: 2026-11-10
+source_refs: [novel_assistant/knowledge_base/factions/factions.json, 归档/旧版设定/04_B_Church_Politics.md, novel_assistant/knowledge_base/characters/ryan.json, 作者对话确认:2026-06-06, 作者对话确认:2026-06-07, 作者对话确认:2026-08-14, 作者对话确认:2026-08-31, 作者对话确认:2026-09-04, 作者政治全局确认及彻底改写授权:2026-09-24, 作者彻底重构授权:2026-09-25, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认继承、四神封印、文明权柄、药剂、遗物及生命重塑统一设计并授权同步:2026-11-12]
+updated: 2026-11-12
 ---
 # 南方教区温和派
 
@@ -23,7 +23,7 @@ updated: 2026-11-10
 
 温和派能撑到今天，靠的不只是理念：圣座悬置期由枢机主教团代行主持教会事务，阿纳斯塔西奥斯在代行结构中居于首席，是首席协调者和联盟支点，却不是代理教皇。温和派的剩余空间同时依靠旧程序、其他枢机、南方世俗保护、大学网络和制度惯性；他的威望使这些资源暂时能够彼此配合。开篇前后，药剂与私人通信已出问题，阿纳斯塔西奥斯在失踪前发出的救命信迟到，并由涤罪庭的人交给维克多。采用温和派高层有间隙或大主教遭遇背叛的方向，具体责任者未定。实际失踪已提前，其公开消息、枢机团权力位移及跨地区后果何时显现仍须重排；个人保护链断了，整套教会秩序仍会按惯性走下去。第二卷皇帝遇刺保留，与失踪的联系待设计。详见[[event_volume01_departure_and_dungeon|开篇承接]]。
 
-这与格里高利路线构成核心理念冲突：强硬派要制造可控神核，用支配解决神意沉默；温和派要赌人，用保留自由意志的方式让人类世界长出新的边界能力。
+这与格里高利路线构成核心理念冲突：格里高利核心圈试图重新安置并约束神意，以支配解决神意沉默；温和派要赌人，用保留自由意志的方式让人类世界长出新的边界能力。
 
 ## 南方社会与世俗合作
 

@@ -7,8 +7,8 @@ scope: world
 aliases: [圣战, 远征, 圣战讨伐, 远征动员, 异世界十字军, 第一次远征, 第二次远征, 第三次远征]
 tags: [church_history, human_world, imperial_history, chaos, military_mobilization, expedition_tradition]
 links: [faction_universal_church, loc_chaos_wasteland, world_authorities_and_chaos, event_fourth_expedition, event_fifth_expedition, char_urzan_nahrel, char_aurelia, char_ryan, loc_vilia, faction_inquisition, event_imperial_continuity_and_states, world_political_order, faction_elven_polities, faction_southern_states, event_volume01_departure_and_dungeon]
-source_refs: [novel_assistant/knowledge_base/glossary/glossary.json, novel_assistant/knowledge_base/wiki/events/fourth_expedition.md, novel_assistant/knowledge_base/wiki/events/fifth_expedition.md, 作者对话确认:2026-06-08, 作者对话确认:2026-06-11, 作者对话确认:2026-08-14, 作者对话确认:2026-09-04, 作者政治重构授权:2026-09-24, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10]
-updated: 2026-11-10
+source_refs: [novel_assistant/knowledge_base/glossary/glossary.json, novel_assistant/knowledge_base/wiki/events/fourth_expedition.md, novel_assistant/knowledge_base/wiki/events/fifth_expedition.md, 作者对话确认:2026-06-08, 作者对话确认:2026-06-11, 作者对话确认:2026-08-14, 作者对话确认:2026-09-04, 作者政治重构授权:2026-09-24, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认继承、四神封印、文明权柄、药剂、遗物及生命重塑统一设计并授权同步:2026-11-12]
+updated: 2026-11-12
 ---
 # 圣战/远征
 
@@ -70,7 +70,7 @@ updated: 2026-11-10
 
 真实层面，神谕声称埃斯佩兰将牺牲自身神格，通过引诱或逼迫四神同时降临，在概念层面灭绝三大腐化神格，并让权柄重新回归规律、属性和力量本源。彼得二世起初不支持发动远征；他与阿纳斯塔西奥斯原本更倾向研究 [[world_civilization_authority|文明权柄]]。神谕、埃斯佩兰自身逐渐混沌化的回应、以及教会内部激进势力持续增强，最终使他决定组织高阶降神仪式。
 
-仪式末尾，彼得二世发现埃斯佩兰的自我牺牲方案已经滑向腐化的妄念逻辑，主动撤下防御并引爆法阵。巨大反噬造成埃斯佩兰神格、三大腐化神格残响、[[char_ryan|尤利安]] 灵魂和降神容器之间的异常合流。
+仪式末尾，彼得二世发现埃斯佩兰的自我牺牲方案已经滑向腐化的妄念逻辑，主动撤下防御并引爆法阵。巨大反噬造成四神完整意志、[[char_ryan|尤利安]] 灵魂和降神容器之间的异常合流。
 
 第五次远征发生在第一卷开局五年前。由于时间尚短，圣座悬置、神意沉默和教廷路线斗争还处在暗流阶段；礼拜秩序、圣徽、圣物、圣地、仪式和旧神术接口仍可运作，但神的主权人格不再向主教、圣座和旧共鸣仪式给出可辨认的主动回应。
 

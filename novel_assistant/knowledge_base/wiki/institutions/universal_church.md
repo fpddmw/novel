@@ -7,8 +7,8 @@ scope: world
 aliases: [普世教会, 希望正教, 普世正教, 人类正教, 圣座, The Ecclesiarchy]
 tags: [church, human_world, hope_god, divine_magic, holy_see]
 links: [world_authorities_and_chaos, world_public_magic_and_mages, term_holy_war_expedition, event_fifth_expedition, faction_inquisition, faction_southern_diocese, institution_eastern_frontier_church_compact, faction_wayne, loc_kreuzburg_bishopric, loc_saint_amand_abbey, event_world_history, world_old_gods_and_corrupt_worship, faction_dwarven_realms, event_imperial_continuity_and_states, world_political_order, faction_elven_polities, faction_southern_states, loc_world_geography, char_anastasius, event_hidden_history_sages, world_noble_education, event_volume01_departure_and_dungeon]
-source_refs: [归档/旧版设定/00_B_Divine_Magic.md, 归档/旧版设定/01_A_Geopolitics.md, 归档/旧版设定/01_B_The_Church.md, 作者对话纠正:2026-06-08, 作者对话确认:2026-06-11, 作者对话确认:2026-07-19, 作者对话确认:2026-07-21, 作者对话确认:2026-08-31, 作者对话确认:2026-09-04, 作者政治全局确认及彻底改写授权:2026-09-24, 作者东境形成地形与命名同步授权:2026-09-26, 作者东境教会权力结构确认及地图政治沿革深化授权:2026-09-26, 作者四方利益、反叛边界及分卷人物记录确认并同步授权:2026-09-27, 作者世界通史、矮人背景与邪神信仰辨析确认及同步授权:2026-09-29, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者世界地图v3确认及同步授权:2026-09-29, 作者贤者结社历史框架确认及全面修正同步授权:2026-10-02, 作者采用所附西尔维娅成长讨论并确认重构范围、授权重写同步:2026-10-29, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10]
-updated: 2026-11-10
+source_refs: [归档/旧版设定/00_B_Divine_Magic.md, 归档/旧版设定/01_A_Geopolitics.md, 归档/旧版设定/01_B_The_Church.md, 作者对话纠正:2026-06-08, 作者对话确认:2026-06-11, 作者对话确认:2026-07-19, 作者对话确认:2026-07-21, 作者对话确认:2026-08-31, 作者对话确认:2026-09-04, 作者政治全局确认及彻底改写授权:2026-09-24, 作者东境形成地形与命名同步授权:2026-09-26, 作者东境教会权力结构确认及地图政治沿革深化授权:2026-09-26, 作者四方利益、反叛边界及分卷人物记录确认并同步授权:2026-09-27, 作者世界通史、矮人背景与邪神信仰辨析确认及同步授权:2026-09-29, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者世界地图v3确认及同步授权:2026-09-29, 作者贤者结社历史框架确认及全面修正同步授权:2026-10-02, 作者采用所附西尔维娅成长讨论并确认重构范围、授权重写同步:2026-10-29, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10, 作者确认继承、四神封印、文明权柄、药剂、遗物及生命重塑统一设计并授权同步:2026-11-12]
+updated: 2026-11-12
 ---
 # 普世教会
 
@@ -102,4 +102,4 @@ updated: 2026-11-10
 
 教会历史中流传大量圣物故事，器物来历与效力不一。虔信者可以借既有圣物或正在成为圣物的物件塑造真实奇迹，传奇、正式认可与实际效力须分别认识。神术训练仍然有效，见[[object_hope_relics]]。
 
-格里高利核心圈是否因此研究其他神的遗物，尚属候选；不能将其假说写成全教会共识，也不能据此让地方教士预先知道生命杖柄或尤利安的秘密。
+格里高利希望借古老遗物仍能承载力量的联系，重新安置、唤醒乃至约束神意。研究方向已采用，媒介、实施与成败仍未定；这不是全教会共识，地方教士也不因此知道生命杖柄或尤利安的秘密。

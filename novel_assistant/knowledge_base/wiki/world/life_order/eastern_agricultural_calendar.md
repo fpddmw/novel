@@ -7,8 +7,8 @@ scope: worldbuilding
 aliases: [农事历, 三圃制, 条田, 休耕, 公地, 干草场, 拾穗权, 屠宰季, 婚季窗口, 收后季节]
 tags: [life_order, agriculture, calendar, rural_life, eastern_border, steinbruck, mellowvale]
 links: [loc_steinbruck, loc_mellowvale, role_rural_households_and_manor_tenants, world_market_town_and_manor_lordship, world_eastern_steppe_frontier_order, world_eastern_trade_routes, world_life_general_principles, world_life_village_court_market, world_life_parish_registers, faction_tuhelan_tribe, char_urzan_nahrel]
-source_refs: ["作者对话确认:2026-08-30", "作者对话确认:2026-08-31", "历史参照: Frances & Joseph Gies, Life in a Medieval Village", "历史参照: east-Elbian settlement villages and three-field husbandry", "历史参照: late medieval harvest, gleaning and stubble-grazing customs", 作者对话确认:2026-09-05, 作者政治全局确认及彻底改写授权:2026-09-24, 作者逐项审阅意见及系统修订同步授权:2026-10-25]
-updated: 2026-10-25
+source_refs: ["作者对话确认:2026-08-30", "作者对话确认:2026-08-31", "历史参照: Frances & Joseph Gies, Life in a Medieval Village", "历史参照: east-Elbian settlement villages and three-field husbandry", "历史参照: late medieval harvest, gleaning and stubble-grazing customs", 作者对话确认:2026-09-05, 作者政治全局确认及彻底改写授权:2026-09-24, 作者逐项审阅意见及系统修订同步授权:2026-10-25, 作者确认修复语义反转、条件丢失及关联引用并授权同步:2026-11-13]
+updated: 2026-11-13
 ---
 # 东境农事历与土地
 
@@ -74,7 +74,7 @@ updated: 2026-10-25
 
 第一卷婚礼安排在夏末至初秋。婚礼前约十日的筹备、婚后南下的路程和余量、尤利安考前安顿与秋季公试、西尔维娅返校须同时容纳，具体月份与距离依卷别规划确定。西尔维娅此前已在夏季停讲期间返乡数周，再随父亲至十字堡处理事务。
 
-东境仍保持丰饶、繁忙的底色；已经收获与尚在成熟的田地、草场和互市景象应按地区与实际时点取用。拾穗收完、全镇打完谷、今年的腌肉备齐、雇工市刚结束或大雪将至写成普遍事实。婚礼客流、当地农时与实际调动可能推高草料和人工价格，具体需求、供给与代价分别说明。
+东境仍保持丰饶、繁忙的底色；已经收获与尚在成熟的田地、草场和互市景象应按地区与实际时点取用。不能把拾穗收完、全镇打完谷、今年的腌肉备齐、雇工市刚结束或大雪将至写成普遍事实。婚礼客流、当地农时与实际调动可能推高草料和人工价格，具体需求、供给与代价分别说明。
 
 ## 魔法与礼仪在历法上
 

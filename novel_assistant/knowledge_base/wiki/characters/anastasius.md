@@ -7,8 +7,8 @@ scope: series
 aliases: [老主教, 阿纳塔西奥斯, 南方主教]
 tags: [supporting_character, hidden_influence, warning_letter, theology, sage]
 links: [faction_southern_diocese, char_ryan, char_victor, loc_vilia, world_public_magic_and_mages, event_volume01_departure_and_dungeon, term_suppressant, term_sacred_ashes, world_civilization_authority, faction_sages_fellowship, event_hidden_history_sages]
-source_refs: [novel_assistant/knowledge_base/entities.json, novel_assistant/knowledge_base/factions/factions.json, novel_assistant/knowledge_base/characters/ryan.json, novel_assistant/knowledge_base/characters/victor.json, 第二卷/大纲.md, 作者对话确认:2026-06-05, 作者对话确认:2026-06-07, 作者对话确认:2026-06-08, 作者对话确认:2026-06-11, 作者对话确认:2026-07-28, 作者对话确认:2026-08-14, 作者对话确认:2026-08-31, 作者对话确认:2026-09-04, 作者彻底重构授权:2026-09-25, 作者贤者结社历史框架确认及全面修正同步授权:2026-10-02, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10]
-updated: 2026-11-10
+source_refs: [novel_assistant/knowledge_base/entities.json, novel_assistant/knowledge_base/factions/factions.json, novel_assistant/knowledge_base/characters/ryan.json, novel_assistant/knowledge_base/characters/victor.json, 第二卷/大纲.md, 作者对话确认:2026-06-05, 作者对话确认:2026-06-07, 作者对话确认:2026-06-08, 作者对话确认:2026-06-11, 作者对话确认:2026-07-28, 作者对话确认:2026-08-14, 作者对话确认:2026-08-31, 作者对话确认:2026-09-04, 作者彻底重构授权:2026-09-25, 作者贤者结社历史框架确认及全面修正同步授权:2026-10-02, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认继承、四神封印、文明权柄、药剂、遗物及生命重塑统一设计并授权同步:2026-11-12]
+updated: 2026-11-12
 ---
 # 阿纳斯塔西奥斯
 
@@ -18,7 +18,7 @@ updated: 2026-11-10
 - [[faction_sages_fellowship|贤者结社]]里的神学大贤者。学问从人类神学自己长出来的那几百年里来，在维利亚研究神学、医理和照料，跟维克多通信几十年。
 - 他很少亲自出面。影响通过药、信、旧通信链和维克多的反应留下来。
 - 手上的温和派资源，反复用来护那些不能公开的危重病人。
-- 他救尤利安，是在格里高利那条"可控神核"路线之外押的第三注：保住尤利安作为人的完整性，让[[world_civilization_authority|文明权柄]]有机会在他身上慢慢长出来。
+- 他救尤利安，是在格里高利试图安置并约束神意的路线之外押的第三注：保住尤利安作为人的完整性，让[[world_civilization_authority|文明权柄]]有机会在他身上慢慢长出来。
 - 他知道的比维克多和尤利安多得多。这份认知，别的人物提前继承不了。
 
 ## 他是谁
@@ -45,7 +45,7 @@ updated: 2026-11-10
 
 阿纳斯塔西奥斯与维克多长期通信，最后一次学术交流谈的是神与自由意志。他在失踪前发出警告，原本要让维克多及时警惕，走安排好的渠道把尤利安送到东境。真实警告以特殊权柄遮蔽，仅向维克多显现；别人读到的仍是哲学文章。信没有及时到达，后来反而由涤罪庭的人送交维克多。采用遭遇背叛或温和派高层有间隙的方向，具体是谁、怎样发生及来访者意图未定。细节见[[event_volume01_departure_and_dungeon|迟到的预警]]。
 
-如果出现其文字，应保持神学、医学和个人诀别混杂的克制感，不把秘密解释成完整设定说明。他写不出"文明权柄"四个字，也不会交代圣躯残灰和降神容器的机制。他能留下的，是保护尤利安作为人的几条行动指令：不要让任何神学家为他命名；不要让他相信自己只是灾厄；继续记录疼痛、剂量、梦、天气和醒来的时间；药物维持的是边界，不是性命。
+阿纳斯塔西奥斯保护尤利安作为人的完整性。药剂具有真实的救命作用，也使文明权柄有机会成长；他的私人知情范围与维克多、尤利安分别维护，信件不会自动揭示全部机制，具体内容仍由作者创作。
 
 ## 他能办成什么
 

@@ -6,8 +6,8 @@ status: stable
 scope: volume_01
 aliases: [诅咒药剂线, 尤利安药剂机制, 抑制剂断供]
 links: [event_fifth_expedition, char_ryan, char_victor, event_volume01_departure_and_dungeon, term_aether_curse, world_authorities_and_chaos, char_anastasius, term_suppressant]
-source_refs: [novel_assistant/knowledge_base/glossary/glossary.json, novel_assistant/knowledge_base/characters/ryan.json, 作者对话确认:2026-08-14, 作者对话确认:2026-08-31, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10]
-updated: 2026-11-10
+source_refs: [novel_assistant/knowledge_base/glossary/glossary.json, novel_assistant/knowledge_base/characters/ryan.json, 作者对话确认:2026-08-14, 作者对话确认:2026-08-31, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认继承、四神封印、文明权柄、药剂、遗物及生命重塑统一设计并授权同步:2026-11-12]
+updated: 2026-11-12
 ---
 # 以太诅咒与抑制药剂
 
@@ -15,7 +15,7 @@ updated: 2026-11-10
 
 外界给尤利安那个病起的名字是罕见的以太诅咒，或者"远征遗孤的那种病"。真实情况是四道远古意志封在他体内。抑制剂由阿纳斯塔西奥斯通过私人渠道交给维克多，其核心基质是第五次远征降神仪式后秘密封存的极少量圣躯残灰。
 
-残灰催化文明权柄，并调和权柄与肉身人性的排异反应；临床上表现为病情稳定。维克多无法仿制，也不知道完整机制。文明权柄能否、何时进入自持阶段属于作者层问题，本轮没有确认断药后的具体病程，不能再以已商定的稳定期停药解释离家。
+残灰帮助尤利安维持身体与灵魂的联系，减少神性侵蚀，具有真实的救命作用；在这种保护下，文明权柄能够成长，因此药剂兼有催化作用。维克多无法仿制，也不知道完整机制。文明权柄能否、何时进入自持阶段属于作者层问题，本轮没有确认断药后的具体病程，不能再以已商定的稳定期停药解释离家。
 
 ## 开篇的断供与知情边界
 

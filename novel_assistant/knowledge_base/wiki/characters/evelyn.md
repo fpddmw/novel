@@ -7,8 +7,8 @@ scope: series
 aliases: [Evelyn, 帝国三公主, 三公主, 紫罗兰魔女]
 tags: [character, imperial_princess, vilia, arcane_faculty, mathematics, long_arc]
 links: [loc_vilia, char_ryan, char_sylvia, faction_imperial_high_nobility, world_public_magic_and_mages]
-source_refs: [novel_assistant/knowledge_base/entities.json, novel_assistant/knowledge_base/wiki/institutions/vilia_university.md, 新版大纲.md, 第二卷/大纲.md, 作者对话确认:2026-09-03, 作者对话确认:2026-09-04, 作者对话确认:2026-09-12, 作者对话确认:2026-09-14]
-updated: 2026-09-14
+source_refs: [novel_assistant/knowledge_base/entities.json, novel_assistant/knowledge_base/wiki/institutions/vilia_university.md, 新版大纲.md, 第二卷/大纲.md, 作者对话确认:2026-09-03, 作者对话确认:2026-09-04, 作者对话确认:2026-09-12, 作者对话确认:2026-09-14, 作者文物追索与第一卷整体重构授权:2026-11-13]
+updated: 2026-11-13
 ---
 # 伊芙琳
 
@@ -69,3 +69,7 @@ updated: 2026-09-14
 伊芙琳的家庭、特权、学术生活和后来承担的政治命运会彼此影响，却不预先构成一条能够解释她全部选择的公式。傲娇与青春感是已确认的关系定位，仍需在实际交往里表现；无需把爱解释成她从家人那里学会的一套表达方法。
 
 即使未来由她承担视角，正文能够进入的也只是她在具体时刻的感受、记忆和判断。她可以真诚理解自己，也仍然可能被后来的行动改变。人物设定到此只负责保存她的处境、可见习惯与已经发生的选择，不替她完成最终解释。
+
+## 第一卷前史｜精灵文物委托〔planned〕
+
+从兄长主持的精灵文物归还事业中得知一批征集品被劫、线索指向东境，请将返乡的西尔维娅协助追查。两人在维利亚有社交交集但不亲密，伊芙琳就读奥术分院，西尔维娅就读圣乔治学院；具体请求与微妙相处由第一卷工作稿展开。新年展览属于维利亚系列活动，文物先经王都清点修复。

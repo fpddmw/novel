@@ -7,8 +7,8 @@ scope: volume_01
 aliases: [维克多·莱茵哈特, 老维克多, 维克多医生, 莱茵哈特医生]
 tags: [major_character, volume_01_core, dialogue_relevant, caretaker]
 links: [char_ryan, char_volume_01_minor_characters, char_anastasius, loc_steinbruck, loc_vilia, role_parish_priest_and_church, world_public_magic_and_mages, thread_curse_medicine, event_volume01_departure_and_dungeon, faction_wayne, institution_eastern_frontier_church_compact, event_volume01_departure_and_dungeon, char_sylvia]
-source_refs: [novel_assistant/knowledge_base/characters/victor.json, 归档/第一卷旧稿/早期十五章版本/正文/01_石桥镇.md, 归档/第一卷旧稿/早期十五章版本/正文/04_石桥镇间章.md, 第二卷/大纲.md, 作者对话确认:2026-06-05, 作者对话确认:2026-06-30, 作者对话确认:2026-07-21, 作者对话确认:2026-08-14, 作者对话确认:2026-08-31, 作者对话确认:2026-09-04, 作者对话确认:2026-09-18, 作者彻底重构授权:2026-09-25, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10]
-updated: 2026-11-10
+source_refs: [novel_assistant/knowledge_base/characters/victor.json, 归档/第一卷旧稿/早期十五章版本/正文/01_石桥镇.md, 归档/第一卷旧稿/早期十五章版本/正文/04_石桥镇间章.md, 第二卷/大纲.md, 作者对话确认:2026-06-05, 作者对话确认:2026-06-30, 作者对话确认:2026-07-21, 作者对话确认:2026-08-14, 作者对话确认:2026-08-31, 作者对话确认:2026-09-04, 作者对话确认:2026-09-18, 作者彻底重构授权:2026-09-25, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10, 作者文物追索与第一卷整体重构授权:2026-11-13]
+updated: 2026-11-13
 ---
 # 维克多
 
@@ -104,3 +104,7 @@ updated: 2026-11-10
 ## 写的时候注意什么
 
 维克多的情绪由专业动作承载。不要让他轻易长篇解释秘密，也不要把他和尤利安的关系写成口头煽情；他的爱更常表现为“先喝药”“清单是真的”“门闩上”。
+
+### 第一至第二卷｜商队旧关系〔planned〕
+
+当前重构采用他信任旧关系、未掌握其与教团交易的信息差。尤利安搭乘的商队兼营真实贸易、灰色运输与少数知情者参与的赃物流转；维克多没有明知其全部危险仍送出学徒。其与科内利乌斯在维利亚医学界的分歧、中间人身份及变化缘由继续设计，第二卷逐步拼出，不预写为已确认的延寿交易或针对尤利安的全盘圈套。
