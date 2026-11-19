@@ -43,7 +43,7 @@ scene / dialogue / brainstorm / continuity / style / sync
 ## 文风约束
 
 - 参照 `创作指令.md`。
-- 参照 `novel_assistant/knowledge_base/style_samples/style_guide.md`。
+- 参照[写作要求与注意事项·用自然的中文把关系写出来](../../knowledge_base/wiki/meta/writing_guidelines.md#四用自然的中文把关系写出来)。
 
 ## 输出任务
 

@@ -6,7 +6,7 @@
 
 [写作协调说明](agent/orchestration.md)明确产物与协作方式，[作者偏好入口](knowledge_base/wiki/meta/author_preferences.md)提供共同审美及按需读取指引。[语言政策](LANGUAGE_POLICY.md)适用于全部工作。
 
-按当前任务选择[创作偏好](knowledge_base/wiki/meta/creative_preferences.md)、[设定设计偏好](knowledge_base/wiki/meta/worldbuilding_preferences.md)或[文风指南](knowledge_base/style_samples/style_guide.md)，再读取相关 Wiki、卷别工作稿和正文。无需每次全量读取。持久化维护查[记忆与同步规则](knowledge_base/wiki/meta/agent_memory_policy.md)。
+按当前任务选择[创作偏好](knowledge_base/wiki/meta/creative_preferences.md)或[写作要求与注意事项](knowledge_base/wiki/meta/writing_guidelines.md)，再读取相关 Wiki、卷别工作稿和正文。持久化维护查[记忆与同步规则](knowledge_base/wiki/meta/agent_memory_policy.md)。
 
 ## 目录
 

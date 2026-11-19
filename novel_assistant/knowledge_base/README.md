@@ -25,13 +25,13 @@ Wiki 之外还有两个辅助层：
 - [[event_imperial_continuity_and_states|帝国延续与诸国形成史]]：精灵古帝国、飞升内战、西部和约、人类帝国建立与南方半岛战争。
 - [[world_political_order|世界政治格局与国家归属]]：当代力量、独立王国、地图尺度与未定范围。
 - [[faction_elven_polities|精灵帝国与木精灵诸国]]：按所属政治共同体区分；帝国林地行省的精灵同属高等精灵。
-- [[faction_southern_states|南方诸国与城市国家]]：拥有乡村、附属城市和海外权利的领土国家。
+- [[faction_southern_states|南方诸国与城市国家]]记各国政体和对外往来。共同历史及沿岸生活分别见[[event_southern_states_formation|南方诸国的形成]]和[[loc_southern_ports_and_river_valley_life|南方港市与河谷生活]]。
 
 世界地图已采用受控底稿v3，[[loc_world_geography|已知世界地理与地图]]维护总体海陆、维利亚西南的木精灵王国、帝国内矮人王国与南方通道，并提供当前图稿入口。正式国名和精确封界继续细化。旧巴隆预设及世界地图v1撤下，v2保留为历史试稿；东境地方图稿已更新为v5，白河与白河伯国标注沿用最新正本。
 
 ## 偏好与协作记忆
 
-[作者偏好入口](wiki/meta/author_preferences.md)按任务指向[创作偏好](wiki/meta/creative_preferences.md)、[设定设计偏好](wiki/meta/worldbuilding_preferences.md)和[文风指南](style_samples/style_guide.md)。各文档维护自己的范围，人物与机制事实仍归对应 Wiki，章节修法归卷别材料。偏好的稳定状态不代表世界正典；指南和样张也不会因检索命中而升格。
+[作者偏好入口](wiki/meta/author_preferences.md)按任务指向[创作偏好](wiki/meta/creative_preferences.md)和[写作要求与注意事项](wiki/meta/writing_guidelines.md)。人物与机制事实在对应 Wiki 维护，章节修法归卷别材料。
 
 运行入口只保存协作与读取规则，不再复制完整偏好。持久化规则以[记忆与同步规则](wiki/meta/agent_memory_policy.md)为统一来源。候选收件箱仅在作者要求保留候选时使用，不能以低权威状态绕过写入授权。
 

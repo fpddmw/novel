@@ -5,13 +5,13 @@ kind: author_preference
 status: stable
 scope: methodology
 aliases: [作者偏好, 创作偏好入口, 写作偏好]
-links: [meta_creative_preferences, meta_worldbuilding_preferences, meta_agent_memory_policy]
+links: [meta_creative_preferences, meta_writing_guidelines, meta_agent_memory_policy]
 source_refs: [作者对话确认:2026-09-08, 作者对话确认:2026-09-20, 作者对话确认:2026-09-22, 作者四方利益、反叛边界及分卷人物记录确认并同步授权:2026-09-27]
 updated: 2026-09-27
 ---
 # 作者偏好入口
 
-本页保留共同审美与阅读指引。完整偏好按用途分别维护，不再在入口、运行说明和文风指南中重复保存。
+本页保留共同审美与阅读指引。完整偏好见《创作偏好》和《写作要求与注意事项》。
 
 ## 所有设计的根本原则
 
@@ -34,9 +34,9 @@ updated: 2026-09-27
 | 当前工作 | 读取材料 |
 |---|---|
 | 剧情讨论、大纲、章节规划、叙事性细纲、可读性审阅 | [[meta_creative_preferences|创作偏好]] |
-| 设计或重构人物、社会、历史、制度、魔法与能力机制 | [[meta_worldbuilding_preferences|设定设计偏好]]，以及对应设定 Wiki |
-| 正文写作、扩写、语言修改、文风审阅 | [文风指南](../../style_samples/style_guide.md)；涉及章节结构时再读创作偏好 |
-| 既有人物的行动与连续性 | 对应人物 Wiki、当前卷工作稿和必要正文；不因人物出场便读取整套设定设计偏好 |
+| 设计或重构人物、社会、历史、制度、魔法与能力机制 | [[meta_writing_guidelines|写作要求与注意事项]]，以及对应设定 Wiki |
+| 正文写作、扩写、语言修改、文风审阅 | [写作要求与注意事项·用自然的中文把关系写出来](writing_guidelines.md#四用自然的中文把关系写出来)，涉及章节结构时查创作偏好 |
+| 既有人物的行动与连续性 | 对应人物 Wiki、当前卷工作稿和必要正文 |
 | 故事集篇目及其文本风格 | [故事集 Wiki](../world/objects/story_collection.md)；确需文体参照时读 [[meta_story_collection_style_reference|专项样张]] |
 | 偏好、记忆或设定的持久化维护 | [[meta_agent_memory_policy|记忆与同步规则]] |
 
@@ -44,4 +44,4 @@ updated: 2026-09-27
 
 ## 归属
 
-创作偏好说明怎样讲故事；设定设计偏好说明倾向怎样构建人物与世界；文风指南说明文字如何表达。人物、规则与关系事实在具体 Wiki 维护；人物页后部按卷、按时间保存有来源和状态的行动与合作记录，章节安排在卷别工作文档维护，参考样张保留其参考地位。稳定偏好仍不创造世界事实。
+《创作偏好》说明怎样讲故事。《写作要求与注意事项》说明怎样编写设定条目，以及设定和正文共用的语言要求。人物、规则与关系事实在具体 Wiki 维护；人物页后部按卷、按时间保存有来源和状态的行动与合作记录，章节安排在卷别工作文档维护。

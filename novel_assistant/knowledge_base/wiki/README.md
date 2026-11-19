@@ -5,9 +5,9 @@ kind: guide
 status: reference
 scope: project
 aliases: [Wiki, 知识库Wiki, Markdown正本]
-links: [meta_author_preferences, meta_creative_preferences, meta_worldbuilding_preferences, meta_agent_memory_policy, world_magic_arms_and_martial_power, world_magical_paradigms, loc_eastern_geography, event_eastern_march_formation, loc_kreuzburg, loc_sern_county, char_maximilian, char_leopold, char_lorenz, term_eastern_chronicle, event_world_history, world_old_gods_and_corrupt_worship, faction_dwarven_realms, event_imperial_continuity_and_states, world_political_order, faction_elven_polities, faction_southern_states, event_hidden_history_life_traditions, faction_sages_fellowship, event_hidden_history_sages, char_vilia_rector, char_anastasius, event_sages_seats_development, char_helion, char_serafino, faction_chaos_cult, event_life_scholar_schism, char_sylvia, char_ludwig_von_wayne, world_noble_education, char_wayne_household, char_sylvia_companion, event_volume01_departure_and_dungeon, event_fugitive_relic_conspiracies]
-source_refs: [novel_assistant/knowledge_base/README.md, 作者对话确认:2026-09-03, 作者对话确认及同步授权:2026-09-21, 作者东境形成地形与命名同步授权:2026-09-26, 作者公国目标、皇室反方案与皇子政治人格确认及同步授权:2026-09-26, 作者东境地图v4确认及绑定同步授权:2026-09-26, 作者地方公国形成、皇室介入与贵族反抗确认及同步授权:2026-09-26, 作者修改稿及后世修士口吻同步授权:2026-09-27, 作者四方利益、反叛边界及分卷人物记录确认并同步授权:2026-09-27, 作者世界通史、矮人背景与邪神信仰辨析确认及同步授权:2026-09-29, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者白河及白河伯国恢复并地图更新重绘授权:2026-09-29, 作者认可生息侧隐秘史充实且值得同步并指出整体覆盖不足:2026-09-30, 作者贤者结社历史框架确认及全面修正同步授权:2026-10-02, 作者席位时代校准、生命传承与创院者修订及同步细化授权:2026-10-02, 作者贤者独立体系、罕见合作与权力斗争校准及冲突取向记忆要求:2026-10-03, 作者撤回旧教团并要求修订贤者结社与生命侧人物:2026-10-03, 作者确认吸血鬼狼人女巫融入方案及相关修订并授权同步:2026-10-04, 作者确认塞拉菲诺肉身改造、教团与血族血誓设定并授权彻底同步:2026-10-05, 作者确认人物新名科内利乌斯:2026-10-05, 作者确认醇谷活祭、乌尔赞独立战争及后半卷顺序并授权同步:2026-10-06, 作者采用所附西尔维娅成长讨论并确认重构范围、授权重写同步:2026-10-29, 作者确认西尔维娅后续讨论的修订判断并授权同步:2026-10-29, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10]
-updated: 2026-11-10
+links: [meta_author_preferences, meta_creative_preferences, meta_writing_guidelines, meta_agent_memory_policy, world_magic_arms_and_martial_power, world_magical_paradigms, loc_eastern_geography, event_eastern_march_formation, loc_kreuzburg, loc_sern_county, char_maximilian, char_leopold, char_lorenz, term_eastern_chronicle, event_world_history, world_old_gods_and_corrupt_worship, faction_dwarven_realms, event_imperial_continuity_and_states, world_political_order, faction_elven_polities, faction_southern_states, event_hidden_history_life_traditions, faction_sages_fellowship, event_hidden_history_sages, char_vilia_rector, char_anastasius, event_sages_seats_development, char_helion, char_serafino, faction_chaos_cult, event_life_scholar_schism, char_sylvia, char_ludwig_von_wayne, world_noble_education, char_wayne_household, char_sylvia_companion, event_volume01_departure_and_dungeon, event_fugitive_relic_conspiracies, event_southern_states_formation, loc_southern_ports_and_river_valley_life]
+source_refs: [novel_assistant/knowledge_base/README.md, 作者对话确认:2026-09-03, 作者对话确认及同步授权:2026-09-21, 作者东境形成地形与命名同步授权:2026-09-26, 作者公国目标、皇室反方案与皇子政治人格确认及同步授权:2026-09-26, 作者东境地图v4确认及绑定同步授权:2026-09-26, 作者地方公国形成、皇室介入与贵族反抗确认及同步授权:2026-09-26, 作者修改稿及后世修士口吻同步授权:2026-09-27, 作者四方利益、反叛边界及分卷人物记录确认并同步授权:2026-09-27, 作者世界通史、矮人背景与邪神信仰辨析确认及同步授权:2026-09-29, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者白河及白河伯国恢复并地图更新重绘授权:2026-09-29, 作者认可生息侧隐秘史充实且值得同步并指出整体覆盖不足:2026-09-30, 作者贤者结社历史框架确认及全面修正同步授权:2026-10-02, 作者席位时代校准、生命传承与创院者修订及同步细化授权:2026-10-02, 作者贤者独立体系、罕见合作与权力斗争校准及冲突取向记忆要求:2026-10-03, 作者撤回旧教团并要求修订贤者结社与生命侧人物:2026-10-03, 作者确认吸血鬼狼人女巫融入方案及相关修订并授权同步:2026-10-04, 作者确认塞拉菲诺肉身改造、教团与血族血誓设定并授权彻底同步:2026-10-05, 作者确认人物新名科内利乌斯:2026-10-05, 作者确认醇谷活祭、乌尔赞独立战争及后半卷顺序并授权同步:2026-10-06, 作者采用所附西尔维娅成长讨论并确认重构范围、授权重写同步:2026-10-29, 作者确认西尔维娅后续讨论的修订判断并授权同步:2026-10-29, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10, 作者确认南方诸国三篇并授权同步:2026-11-20]
+updated: 2026-11-20
 ---
 # Wiki 知识库说明
 
@@ -40,9 +40,19 @@ JSON 卡片暂时仍然有效；它们是迁移来源和兼容层。后续信息
 - [[event_imperial_continuity_and_states|帝国延续与诸国形成史]]：精灵古帝国、飞升内战、西部和约、人类帝国建立与南方半岛战争。
 - [[world_political_order|世界政治格局与国家归属]]：当代力量、独立王国、地图尺度与未定范围。
 - [[faction_elven_polities|精灵帝国与木精灵诸国]]：按所属政治共同体区分；帝国林地行省的精灵同属高等精灵。
-- [[faction_southern_states|南方诸国与城市国家]]：拥有乡村、附属城市和海外权利的领土国家。
+- [[faction_southern_states|南方诸国与城市国家]]记奥尔塔、罗韦纳与菲兰、佩拉渡和塔列萨各自的管辖和往来。
+- [[event_southern_states_formation|南方诸国的形成]]记旧行省、半岛战争、第四次远征和南方学社的沿革。
+- [[loc_southern_ports_and_river_valley_life|南方港市与河谷生活]]记各地的家户、衣食、行当、语言和礼俗。
 
 世界地图已采用受控底稿v3，[[loc_world_geography|已知世界地理与地图]]维护总体海陆、维利亚西南的木精灵王国、帝国内矮人王国与南方通道，并提供当前图稿入口。正式国名和精确封界继续细化。旧巴隆预设及世界地图v1撤下，v2保留为历史试稿；东境地方图稿已更新为v5，白河与白河伯国标注沿用最新正本。
+
+## 维利亚
+
+- [[loc_vilia_city|维利亚]]记河谷和南方通道、城内各处、城市特许和公共生活。
+- [[loc_vilia|维利亚大学]]记三院现行的入学、讲席、资助与任用。
+- [[event_vilia_university_history|维利亚大学史]]记各院在帝国历史中的形成、第四次远征后的扩建与《维利亚敕令》。
+- [[world_vilia_scholarship|维利亚的学问与对外往来]]记自然之学，以及与别国教区、港市、精灵圣所和西山工坊的往来。
+- [[institution_vilia_student_guild|维利亚学生公会]]记会馆、会员、经费和共同议事。
 
 ## 世界通史与信仰
 
@@ -103,7 +113,7 @@ Wiki 按页面类型组织，而不是按一次任务或临时问题组织。
 
 Wiki 页面可以被检索和引用，但页面状态仍然重要。`stable` 是强边界，`current_draft` 是当前稿连续性，`planned` 是规划材料，`reference` 是参考机制，`observing` 是方法论观察。
 
-`meta/` 下的页面不是世界正典，不创造剧情事实。[[meta_author_preferences|作者偏好入口]]按任务指向[[meta_creative_preferences|创作偏好]]、[[meta_worldbuilding_preferences|设定设计偏好]]与[文风指南](../style_samples/style_guide.md)。人物及机制事实在具体 Wiki 维护，不在偏好中另存副本；持久化授权与更新查[[meta_agent_memory_policy|记忆与同步规则]]。本页下列结构建议用于整理知识档案，不要求在普通写作任务中全量阅读。
+`meta/` 保存创作方法和阅读指引。[[meta_author_preferences|作者偏好入口]]按任务指向[[meta_creative_preferences|创作偏好]]与[[meta_writing_guidelines|写作要求与注意事项]]。人物及机制事实在具体 Wiki 维护。持久化授权与更新查[[meta_agent_memory_policy|记忆与同步规则]]。本页下列结构建议供整理知识档案时参考。
 
 ## Agent 使用方式
 

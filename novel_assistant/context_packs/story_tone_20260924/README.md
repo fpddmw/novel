@@ -20,7 +20,7 @@
 | 本任务中作者对宏观世界理解的“好的。没有问题”及随后交付要求（2026-09-24） | 确定改写对象和语气，认可原文完整保留在材料第二部分 |
 | [作者偏好入口](../../knowledge_base/wiki/meta/author_preferences.md) | 有限认识、具体创作，世界值得进入、人物值得同行 |
 | [创作偏好](../../knowledge_base/wiki/meta/creative_preferences.md) | 人物与意义保持继续生长的余地，不提前穷尽解释 |
-| [文风指南](../../knowledge_base/style_samples/style_guide.md) | 自然清楚的文字、句子节奏、段落余地与修辞分寸 |
+| 当时的文风材料，现行入口见[写作要求与注意事项](../../knowledge_base/wiki/meta/writing_guidelines.md) | 自然清楚的文字、句子节奏、段落余地与修辞分寸 |
 | [魔法技术史](../../knowledge_base/wiki/world/mechanisms/magic_technology_history.md) | 魔法器物的长期形成、城市生活、技术与社会关系，摘取不依赖待改政治线的部分 |
 | [施法范式](../../knowledge_base/wiki/world/mechanisms/magical_paradigms.md) | 认识、思想、共同传统与个人施法实践的关系 |
 | [生活秩序总则](../../knowledge_base/wiki/world/life_order/general_principles.md) | 长期生活与现实边界的联系；只提取背景，不将作者层机制直接变成扉页说明 |

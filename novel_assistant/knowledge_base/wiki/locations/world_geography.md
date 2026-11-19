@@ -6,9 +6,9 @@ status: stable
 scope: world
 aliases: [世界地图, 世界地理, 世界地图v3, 维利亚周边地理, 南方通道]
 tags: [geography, map, states, travel]
-links: [world_political_order, event_imperial_continuity_and_states, faction_dwarven_realms, faction_elven_polities, faction_southern_states, loc_vilia, faction_universal_church, loc_eastern_geography, world_eastern_trade_routes, world_geographical_knowledge_and_maritime_expansion]
-source_refs: [作者世界地图v3确认及同步授权:2026-09-29, 作者白河及白河伯国恢复并地图更新重绘授权:2026-09-29]
-updated: 2026-09-29
+links: [world_political_order, event_imperial_continuity_and_states, faction_dwarven_realms, faction_elven_polities, faction_southern_states, loc_vilia_city, faction_universal_church, loc_eastern_geography, faction_vesaran_steppe, world_eastern_trade_routes, world_geographical_knowledge_and_maritime_expansion]
+source_refs: [作者世界地图v3确认及同步授权:2026-09-29, 作者白河及白河伯国恢复并地图更新重绘授权:2026-09-29, 作者认可维萨兰重构方向并要求推进首批设定:2026-11-18, 作者确认南方诸国三篇并授权同步:2026-11-20]
+updated: 2026-11-20
 ---
 # 已知世界地理与地图
 
@@ -38,16 +38,20 @@ updated: 2026-09-29
 | 木精灵诸国 | 西北部保有木精灵诸国；维利亚西南另有一个独立木精灵王国，其河谷与林地介于人类帝国和南方城市国家之间。 |
 | 南方城市国家 | 占据中部山地以南的沿海、河谷和伸入内海的半岛，各城拥有乡村、附属城市与实际领土。 |
 | 高等精灵帝国 | 位于内海东部，拥有农业平原、河流、沿海城市与岛屿；帝都位于其西侧临海区域，与西方海路相接。 |
-| 草原与山前地区 | 维萨兰草原在东境以东、东南，更东还有其他诸部；南侧山地与山前诸邦连接高等精灵帝国北部外围。 |
+| 草原与山前地区 | [[faction_vesaran_steppe|维萨兰草原]]在东境以东、东南，更东还有其他诸部；南侧山地与山前诸邦连接高等精灵帝国北部外围。 |
 | 内海南岸与更远南方 | 保有自己的沿海、河谷和内陆诸国，继续向图外延伸。具体文明与国家尚待设计。 |
 
 南方商船可从内海出发，经西洋沿北部大陆西岸北上，再转入北海抵达诺尔哈芬。图示航路确定这一海陆连接，具体停泊港、航期和季节条件仍按航程另行设计。东境内运输接续[[world_eastern_trade_routes|商路正本]]。
 
+## 从东境到维萨兰草原
+
+从布赖滕海德向东，开阔牧地延伸进维萨兰西缘。较南一带经低岭与白河上游相接，沿河有村落，也有人跨两边的牧地季节转场。从西缘继续向草原深处走，水源之间的路更长，常用的冬营则在能避风的地方。往南逐渐接上山前聚落，草原商旅沿途交换畜产、粮食和匠作。东北开阔地和东南河谷的东境一侧见[[loc_eastern_geography|东境地理]]。各地的季节往来见[[faction_vesaran_steppe|维萨兰草原诸部]]。草原内部的正式地名、路线距离和各部驻地仍待细化。
+
 ## 维利亚与南方通道
 
-[[loc_vilia|维利亚]]位于帝国南方河谷，西侧为中部矮人王国，西南为独立木精灵王国，东及东北侧连接蒙费兰大公的领地与帝国内部诸领。圣座位于维利亚西北、矮人王国以北的帝国人类领地内。维利亚的城市特许、皇室保护和蒙费兰的地方影响沿用各自既有地位。
+[[loc_vilia_city|维利亚]]位于帝国南方河谷，西侧为中部矮人王国，西南为独立木精灵王国，东及东北侧连接蒙费兰大公的领地与帝国内部诸领。圣座位于维利亚西北、矮人王国以北的帝国人类领地内。维利亚的城市特许、皇室保护和蒙费兰的地方影响沿用各自既有地位。
 
-维利亚向北的道路保持与帝国腹地及圣座所在地区的陆上联系。向南存在两条通道：一条向西南进入木精灵王国，沿其河谷、聚落和王庭所在区域继续南行，抵达南方城邦的西侧港口；另一条沿维利亚所在河流的下游向东南绕行，在木精灵领土以东抵达城邦的东侧港口。
+维利亚向北的道路通往帝国腹地和圣座所在地区。向西南越过木精灵王国的河谷，可到半岛西岸的奥尔塔。沿维利亚所在河流的下游向东南走，则在木精灵领土以东抵达塔列萨。佩拉渡位于半岛内陆通往奥尔塔的粮道上。两岸及半岛内陆见[[faction_southern_states|南方诸国与城市国家]]。
 
 木精灵王国由连贯的河谷、山前地带和林地组成，境内有农业、聚落与道路。南方城市国家的沿海和乡村领地分布于其南侧；两条通路的存在同时保留穿境贸易与绕行的地理条件。具体通行权、关税、各段控制者和政治争端，须在各国历史与人物行动中继续确定。
 

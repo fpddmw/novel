@@ -83,7 +83,7 @@
 ## 后续接手时的材料与状态
 
 1. 本文：已确认的创作目标、基调、人物作用及保留的场面依据。
-2. [学生公会与公共生活](../novel_assistant/knowledge_base/wiki/institutions/vilia_student_guild.md)：已同步的制度与公共思想生活正本。
+2. [维利亚学生公会](../novel_assistant/knowledge_base/wiki/institutions/vilia_student_guild.md)记会馆、议事和调解，[维利亚的公共生活](../novel_assistant/knowledge_base/wiki/locations/vilia_city.md#城市的公共生活)记市民和师生参加的公开讲谈。
 3. [维利亚大学](../novel_assistant/knowledge_base/wiki/institutions/vilia_university.md)、[西尔维娅](../novel_assistant/knowledge_base/wiki/characters/sylvia.md)、[尤利安](../novel_assistant/knowledge_base/wiki/characters/ryan.md)：背景、人物与知识边界。
 4. [情节与事件详案](情节与事件详案.md)及[大纲](大纲.md)：另外两条已展开主线、入学与生活背景；竞选线尚没有获认可的连续情节。
 

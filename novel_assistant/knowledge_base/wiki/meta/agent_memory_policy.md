@@ -37,7 +37,7 @@ updated: 2026-09-27
 
 ## 每类内容只维护一个主要来源
 
-[偏好入口](author_preferences.md)负责导航和少量共同审美；[创作偏好](creative_preferences.md)、[设定设计偏好](worldbuilding_preferences.md)与[文风指南](../../style_samples/style_guide.md)分别保存相关正文。运行入口只链接，不复制整套原则。
+[偏好入口](author_preferences.md)保存共同审美和阅读指引，具体要求见[创作偏好](creative_preferences.md)和[写作要求与注意事项](writing_guidelines.md)。运行入口通过链接指向两份正文。
 
 人物、制度、能力等具体事实以对应 Wiki 为正本。引用它们的偏好文件只说明设计或表达取向，并指向事实来源。人物分卷记录保留各条内容的当前状态；卷别材料承接整体编排，兼容知识卡只同步必要字段，派生索引从正本重建。
 

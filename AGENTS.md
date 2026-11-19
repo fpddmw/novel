@@ -14,8 +14,7 @@
 再按任务读取，已经读过且未变化的内容可以复用：
 
 - 剧情、大纲、细纲、可读性审阅：`novel_assistant/knowledge_base/wiki/meta/creative_preferences.md`。
-- 人物或世界设定设计：`novel_assistant/knowledge_base/wiki/meta/worldbuilding_preferences.md`。
-- 正文、扩写、语言修订：`novel_assistant/knowledge_base/style_samples/style_guide.md`；涉及结构才补读创作偏好。
+- 人物和世界设定、正文、扩写及语言修订：`novel_assistant/knowledge_base/wiki/meta/writing_guidelines.md`；正文任务可直读其中的用词、并列和信息顺序，涉及章节结构时查创作偏好。
 - 具体人物、机制、关系与连续性：对应 Wiki、当前卷工作文档和必要正文。
 - 持久化维护：`novel_assistant/knowledge_base/wiki/meta/agent_memory_policy.md`。
 

@@ -9,7 +9,7 @@
 
 运行从[协调说明](agent/orchestration.md)和[作者偏好入口](knowledge_base/wiki/meta/author_preferences.md)进入，语言遵守[语言政策](LANGUAGE_POLICY.md)。
 
-剧情、章节与可读性问题读取创作偏好；人物和世界的设计问题读取设定设计偏好；正文与语言问题读取文风指南。混合任务读取相关部分，具体事实则查对应 Wiki 和当前卷文件。完整路由由偏好入口统一维护，本页不另存创作原则。
+剧情、章节与可读性问题查[创作偏好](knowledge_base/wiki/meta/creative_preferences.md)。设计人物与世界、撰写设定条目或修订中文表达时，查[写作要求与注意事项](knowledge_base/wiki/meta/writing_guidelines.md)。具体事实查对应 Wiki 和当前卷文件。[作者偏好入口](knowledge_base/wiki/meta/author_preferences.md)提供按任务选择的阅读指引。
 
 协调者核对人物所知、关系、时间、空间、身体、制度和物质条件，匹配作者要的产物与规模。直接交付故事、细纲、正文或有证据的审阅，不向作者展示内部打分和固定通过门。
 

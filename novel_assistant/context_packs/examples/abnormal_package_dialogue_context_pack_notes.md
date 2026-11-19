@@ -11,7 +11,7 @@
 - `novel_assistant/knowledge_base/wiki/characters/volume_01_minor_characters.md`
 - `novel_assistant/knowledge_base/wiki/threads/volume_01_opening_package.md`
 - `novel_assistant/knowledge_base/wiki/world/objects/suppressant.md`
-- `novel_assistant/knowledge_base/style_samples/style_guide.md`
+- 当时的文风材料，现行入口见[写作要求与注意事项](../../knowledge_base/wiki/meta/writing_guidelines.md)。
 
 连续性边界：
 

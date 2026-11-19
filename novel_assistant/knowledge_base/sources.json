@@ -341,15 +341,47 @@
       "canon_layer": "hard_setting",
       "canon_status": "stable",
       "index_policy": "trusted_source",
-      "notes": "2026-09-26：公国目标、皇家反方案、瑟恩交接与皇子个人判断同步；具体行动与授权依文内状态保留未定。 2026-10-02同步现任校长兼自然科学大贤者、推荐下一届校长及阿纳斯塔西奥斯神学身份；具体继任与剧情披露未定。"
+      "notes": "2026-11-19：维利亚系列的大学总条目，维护三院的办学、入学、资助、讲席与任用。校长继任及卷内安排依文内状态。"
     },
     {
-      "path": "novel_assistant/knowledge_base/wiki/meta/worldbuilding_preferences.md",
+      "path": "novel_assistant/knowledge_base/wiki/events/vilia_university_history.md",
+      "type": "wiki_page",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "2026-11-19：维利亚校史，记录修院学校、工程院创设、远征后的扩建、皇家与地方任用及《维利亚敕令》。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/wiki/institutions/vilia_scholarship_and_external_relations.md",
+      "type": "wiki_page",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "2026-11-19：维利亚的自然之学及与帝国外教区、南方港市、精灵圣所和西山矮人王国的学术往来。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/wiki/locations/vilia_city.md",
+      "type": "wiki_page",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "2026-11-19：维利亚系列的城市总条目，涵盖特许、南方通道、城市与大学的沿革及公共生活。外港政区和细部城图仍待细化。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/wiki/institutions/vilia_student_guild.md",
+      "type": "wiki_page",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "2026-11-19：公会的职权、会馆和三院共同议事沿革，城市公共生活见维利亚总条目。卷内竞选依第二卷工作稿。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/wiki/meta/writing_guidelines.md",
       "type": "wiki_page",
       "canon_layer": "style_reference",
       "canon_status": "stable",
       "index_policy": "trusted_source",
-      "notes": "2026-09-26：公国目标、皇家反方案、瑟恩交接与皇子个人判断同步；具体行动与授权依文内状态保留未定。"
+      "notes": "2026-11-19：作者确认以一份文档维护设定条目写法和中文表达，补入粒度、信息量和记录者视角。"
     },
     {
       "path": "第一卷/政治设计承接.md",
@@ -406,6 +438,14 @@
       "canon_status": "stable",
       "index_policy": "trusted_source",
       "notes": "诸神、飞升、跨文明传承与已确认政治形成史入口；具体纪年、国名、王统及醇谷组织谱系仍未定。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/wiki/events/fourth_expedition.md",
+      "type": "wiki_page",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "2026-11-19：作者确认第四次远征的经过、善后及对南方和维利亚的影响。"
     },
     {
       "path": "novel_assistant/knowledge_base/wiki/world/mechanisms/old_gods_and_corrupt_worship.md",
@@ -469,7 +509,23 @@
       "canon_layer": "hard_setting",
       "canon_status": "stable",
       "index_policy": "trusted_source",
-      "notes": "2026-09-29作者确认并授权同步的世界政治形成史与精灵政治归属口径；精确纪年、国名、王统及地图边界保留未定。"
+      "notes": "2026-11-20：南方诸国的政体、疆域、海陆往来和对外关系。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/wiki/events/southern_states_formation.md",
+      "type": "wiki_page",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "2026-11-20：旧精灵行省、半岛战争、佩拉渡和约、第四次远征及奥尔塔学社的沿革。"
+    },
+    {
+      "path": "novel_assistant/knowledge_base/wiki/locations/southern_ports_and_river_valley_life.md",
+      "type": "wiki_page",
+      "canon_layer": "hard_setting",
+      "canon_status": "stable",
+      "index_policy": "trusted_source",
+      "notes": "2026-11-20：奥尔塔、罗韦纳、菲兰、佩拉渡和塔列萨的家户、行当、学艺、语言和礼俗。"
     },
     {
       "path": "novel_assistant/knowledge_base/wiki/locations/chaos_wasteland.md",
@@ -694,13 +750,6 @@
       "canon_status": "deprecated",
       "index_policy": "reference_only",
       "notes": "2026-09-25：第一卷旧规划整体待重写，原记录保留供回收，不作活动规划或已发生事实。"
-    },
-    {
-      "path": "novel_assistant/knowledge_base/style_samples/style_guide.md",
-      "type": "style_reference",
-      "canon_layer": "style_reference",
-      "canon_status": "reference",
-      "index_policy": "trusted_source"
     },
     {
       "path": "novel_assistant/knowledge_base/timeline_positions/volume_01.json",

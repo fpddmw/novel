@@ -6,9 +6,9 @@ status: stable
 scope: series
 aliases: [Evelyn, 帝国三公主, 三公主, 紫罗兰魔女]
 tags: [character, imperial_princess, vilia, arcane_faculty, mathematics, long_arc]
-links: [loc_vilia, char_ryan, char_sylvia, faction_imperial_high_nobility, world_public_magic_and_mages]
-source_refs: [novel_assistant/knowledge_base/entities.json, novel_assistant/knowledge_base/wiki/institutions/vilia_university.md, 新版大纲.md, 第二卷/大纲.md, 作者对话确认:2026-09-03, 作者对话确认:2026-09-04, 作者对话确认:2026-09-12, 作者对话确认:2026-09-14]
-updated: 2026-09-14
+links: [loc_vilia, char_ryan, char_sylvia, faction_imperial_high_nobility, world_public_magic_and_mages, event_southern_states_formation]
+source_refs: [novel_assistant/knowledge_base/entities.json, novel_assistant/knowledge_base/wiki/institutions/vilia_university.md, 新版大纲.md, 第二卷/大纲.md, 作者对话确认:2026-09-03, 作者对话确认:2026-09-04, 作者对话确认:2026-09-12, 作者对话确认:2026-09-14, 作者确认伊芙琳第二卷共同研究和收徒邀请并授权同步:2026-11-20]
+updated: 2026-11-20
 ---
 # 伊芙琳
 
@@ -69,3 +69,9 @@ updated: 2026-09-14
 伊芙琳的家庭、特权、学术生活和后来承担的政治命运会彼此影响，却不预先构成一条能够解释她全部选择的公式。傲娇与青春感是已确认的关系定位，仍需在实际交往里表现；无需把爱解释成她从家人那里学会的一套表达方法。
 
 即使未来由她承担视角，正文能够进入的也只是她在具体时刻的感受、记忆和判断。她可以真诚理解自己，也仍然可能被后来的行动改变。人物设定到此只负责保存她的处境、可见习惯与已经发生的选择，不替她完成最终解释。
+
+## 分卷经历与行动
+
+### 第二卷｜奥尔塔的来信和收徒邀请〔planned〕
+
+维利亚的首次天文观测有了结果之后，伊芙琳将收到奥尔塔学社的运动札记。她从旧记录画出两种可能的运动过程，指出应该在哪个时刻补测。学社中研究运动与观测的那位大法师找回原始计时笔记，同塔列萨的同行重做试验。两人根据结果改订稿本，法师随后向她提出收徒。正式拜师在后续卷，姓名、会面地点和具体卷次待定。见[第二卷详案](../../../../第二卷/情节与事件详案.md#伊芙琳与奥尔塔学社)。
