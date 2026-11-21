@@ -6,7 +6,7 @@ status: stable
 scope: volume_01
 aliases: [东境法师生态, 东境法师, 十字堡法师, 晨星堡法师, 侯爵法师, 随军法师, 法师巡检, 醇谷魔法维护, 奥术维护]
 tags: [magic, mages, eastern_border, military, mellowvale, kreuzburg]
-links: [world_public_magic_and_mages, world_eastern_trade_routes, faction_wayne, loc_mellowvale, loc_vilia, faction_inquisition, char_ryan, char_sylvia, world_imperial_pressure_on_east, institution_eastern_frontier_church_compact, world_magic_arms_and_martial_power, world_magical_paradigms, char_ritterberg_court_mage, world_noble_education]
+links: [world_public_magic_and_mages, world_eastern_trade_routes, faction_wayne, loc_mellowvale, loc_vilia, faction_inquisition, char_ryan, char_sylvia, world_imperial_pressure_on_east, institution_eastern_frontier_church_compact, world_magic_arms_and_martial_power, world_magical_paradigms, world_noble_education]
 source_refs: [作者对话确认:2026-06-06, 作者对话确认:2026-07-21, 作者对话确认:2026-09-02, novel_assistant/knowledge_base/wiki/world/mechanisms/public_magic_and_mages.md, 归档/旧版设定/00_A_World_Magic_Physics.md, 归档/旧版设定/01_C_Vilia_University.md, 作者对话确认:2026-09-06, 作者对话确认及同步授权:2026-09-21, 作者政治全局确认及彻底改写授权:2026-09-24, 作者确认醇谷活祭、乌尔赞独立战争及后半卷顺序并授权同步:2026-10-06, 作者采用所附西尔维娅成长讨论并确认重构范围、授权重写同步:2026-10-29, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10]
 updated: 2026-11-10
 ---
@@ -60,4 +60,4 @@ updated: 2026-11-10
 
 宗教裁判所、主教机构或共同委任派出的专业队，需要相应能力与权限，并同地方力量合作。涤罪集会成员身份本身不授予管辖权。乌尔赞判断地方防务，也须面对实际部署和专业支援，不能假定所有政治争议自动等于边防空虚。
 
-尤利安能够凭自己的知识、身体、魔法与故事集改变具体危机。他的决定性作用不以所有专业人员失职为前提；实际参与资格、得到的帮助和他愿意承担的风险，仍从当时身份与关系出发。
+尤利安能够凭自己的知识、身体、个人魔法与关键时刻介入的文明权柄边界改变具体危机。他的决定性作用不以所有专业人员失职为前提；实际参与资格、得到的帮助和他愿意承担的风险，仍从当时身份与关系出发。

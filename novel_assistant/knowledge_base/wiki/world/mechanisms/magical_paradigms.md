@@ -6,9 +6,9 @@ status: stable
 scope: worldbuilding
 aliases: [施法范式, 魔法范式, 哲学与魔法, 诗歌范式, 科学范式, 范式合并与变体, 施法范式、学说与魔法效果, 认识论与魔法, 形而上学与魔法]
 tags: [magic, paradigm, epistemology, metaphysics, casting_form, philosophy, poetry, science]
-links: [world_public_magic_and_mages, world_authorities_and_chaos, world_magic_technology_history, loc_vilia, char_ryan, term_story_collection, faction_sages_fellowship]
-source_refs: [作者对话确认及同步授权:2026-09-21, 作者认识论与形而上学校准及修订授权:2026-09-21, 作者贤者结社历史框架确认及全面修正同步授权:2026-10-02]
-updated: 2026-10-02
+links: [world_public_magic_and_mages, world_authorities_and_chaos, world_magic_technology_history, loc_vilia, char_ryan, faction_sages_fellowship]
+source_refs: [作者对话确认及同步授权:2026-09-21, 作者认识论与形而上学校准及修订授权:2026-09-21, 作者贤者结社历史框架确认及全面修正同步授权:2026-10-02, 作者确认四大权柄改名与取消故事集体系并授权重构同步:2026-11-21]
+updated: 2026-11-21
 ---
 # 施法范式、认识与施法形式
 
@@ -34,7 +34,7 @@ updated: 2026-10-02
 
 | 层次 | 所指 |
 | --- | --- |
-| 世界底层的权柄范型 | 以太与现实之间实际存在的成形机制，见 [[world_authorities_and_chaos|权柄与混沌]]，属于作者层世界事实 |
+| 世界底层的权柄分类 | 以太与现实之间实际存在的成形机制，见 [[world_authorities_and_chaos|权柄与混沌]]，属于作者层世界事实 |
 | 人或学派的施法范式 | 认识论与形而上学形成的统一理解，贯穿认识、介入、生成与显现；共同传统和个人理解均有实际分量 |
 | 一项法术的模型 | 施法者在这一范式内部，针对眼前对象与处境形成的具体构想；作用从开始到完成都保持其内在关系 |
 
@@ -62,7 +62,7 @@ updated: 2026-10-02
 
 例如，理解一首关于留灯、等待与归来的诗，需要把握谁在等待谁，灯火在这种关系中意味着什么，以及归来怎样改变这一关系。具体魔法要从这种完整认识继续推演；照明、守护、寻路等主题对应尚不足以确定其施法形式。
 
-普通法师可以沿自己的诗歌范式持续修习。尤利安的 [[term_story_collection|故事集]] 另有记录、编选、成页、回应、耗尽等特殊机制，按其正本维护。
+普通法师可以沿自己的诗歌范式持续修习。尤利安另有[[world_civilization_authority|文明权柄]]的底层境界特性，详见该正本；旧《故事集》载体设定已废除。
 
 ## 维利亚与尤利安的科学范式
 

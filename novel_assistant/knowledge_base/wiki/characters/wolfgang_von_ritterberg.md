@@ -6,7 +6,7 @@ status: stable
 scope: volume_01
 aliases: [沃尔夫冈, 里特贝格伯爵, 布赖滕海德伯爵]
 tags: [supporting_character, eastern_border, nobility, cavalry, politics]
-links: [faction_eastern_noble_houses, faction_wayne, faction_second_prince, char_ritterberg_court_mage, world_imperial_pressure_on_east, event_eastern_political_settlement, event_eastern_march_formation, loc_eastern_geography, loc_sern_county, loc_nordhafen, loc_saint_amand_abbey]
+links: [faction_eastern_noble_houses, faction_wayne, faction_second_prince, world_imperial_pressure_on_east, event_eastern_political_settlement, event_eastern_march_formation, loc_eastern_geography, loc_sern_county, loc_nordhafen, loc_saint_amand_abbey]
 source_refs: [作者对话确认:2026-09-19, 作者对话确认及同步授权:2026-09-21, 作者第三章合并授权:2026-09-22, 作者政治重构确认及改写授权:2026-09-24, 第一卷/行动线/地方贵族与袭击案.md, 作者彻底重构授权:2026-09-25, 作者东境形成地形与命名同步授权:2026-09-26, 作者公国目标、皇室反方案与皇子政治人格确认及同步授权:2026-09-26, 作者地方公国形成、皇室介入与贵族反抗确认及同步授权:2026-09-26, 作者修改稿及后世修士口吻同步授权:2026-09-27, 作者四方利益、反叛边界及分卷人物记录确认并同步授权:2026-09-27, 作者第一事件梗概同步授权:2026-09-28, 作者采用Gemini第一卷方案及后续校准并授权同步:2026-10-18, 作者确认同步范围并要求沿用讨论语气写回第一卷:2026-10-20, 作者确认四项剧情修正并授权按讨论语气同步:2026-10-20, 作者确认诺尔哈芬与圣阿芒行程及伯爵行动重排并授权同步:2026-10-24, 作者逐项审阅意见及系统修订同步授权:2026-10-25, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10, 作者文物追索与第一卷整体重构授权:2026-11-13, 作者确认三小篇骨架并授权保留全文重排:2026-11-13]
 updated: 2026-11-13
 ---

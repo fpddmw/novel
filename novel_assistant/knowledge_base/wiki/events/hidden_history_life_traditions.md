@@ -1,16 +1,16 @@
 ---
 id: event_hidden_history_life_traditions
-title: 隐秘史：生息传统与相关结社
+title: 隐秘史：生灭生命传统与相关结社
 kind: event
 status: planned
 scope: world
-aliases: [生息隐秘史, 隐秘世界史首版, 血族, 远古血誓, 初拥, 韦兰, 韦兰会, 罗滕山, 罗滕山聚会, 长生家系, 吸血鬼家系史]
+aliases: [生命生灭隐秘史, 隐秘世界史首版, 血族, 远古血誓, 初拥, 韦兰, 韦兰会, 罗滕山, 罗滕山聚会, 长生家系, 吸血鬼家系史]
 tags: [hidden_history, religion, life, secret_societies, vampires, witches, historical_planning]
 links: [event_world_history, event_imperial_continuity_and_states, world_old_gods_and_corrupt_worship, world_authorities_and_chaos, world_public_magic_and_mages, faction_dwarven_realms, faction_elven_polities, faction_universal_church, event_fourth_expedition, event_fifth_expedition, faction_chaos_cult, loc_world_geography, event_hidden_history_sages, event_sages_seats_development, char_helion, char_serafino, event_life_scholar_schism]
-source_refs: [作者要求以参与者生活及连续历史深化隐秘世界:2026-09-30, 作者认可生息侧隐秘史充实且值得同步并指出整体覆盖不足:2026-09-30, 作者席位时代校准、生命传承与创院者修订及同步细化授权:2026-10-02, 作者撤回旧教团并要求修订贤者结社与生命侧人物:2026-10-03, 作者确认吸血鬼狼人女巫融入方案及相关修订并授权同步:2026-10-04, 作者确认塞拉菲诺肉身改造、教团与血族血誓设定并授权彻底同步:2026-10-05, 作者确认人物新名科内利乌斯:2026-10-05]
-updated: 2026-10-05
+source_refs: [作者要求以参与者生活及连续历史深化隐秘世界:2026-09-30, 作者认可生息侧隐秘史充实且值得同步并指出整体覆盖不足:2026-09-30, 作者席位时代校准、生命传承与创院者修订及同步细化授权:2026-10-02, 作者撤回旧教团并要求修订贤者结社与生命侧人物:2026-10-03, 作者确认吸血鬼狼人女巫融入方案及相关修订并授权同步:2026-10-04, 作者确认塞拉菲诺肉身改造、教团与血族血誓设定并授权彻底同步:2026-10-05, 作者确认人物新名科内利乌斯:2026-10-05, 作者确认四大权柄改名并授权重构同步:2026-11-21]
+updated: 2026-11-21
 ---
-# 隐秘史：生息传统与相关结社
+# 隐秘史：生灭生命传统与相关结社
 
 本页保存血族、韦兰会、罗滕山与地方秘传的历史。血族的远古血誓、传承伦理及与科内利乌斯的分歧，依2026-10-05作者确认维护；其他历史规划沿用各节所标状态。具体人物名单、完整秘仪与能力规则继续设计。
 
@@ -68,7 +68,7 @@ updated: 2026-10-05
 
 当代的一位主教可以出身于一个韦兰会所，并真诚地以此为荣；他也可能追捕另一个会所中的昔日朋友。双方熟悉同一套技艺，记得共同的老师，也知道对方做过什么。这是可采用的当代关系形态，尚未指定给既有人物。
 
-韦兰会的营造、祖誓与知识事业拥有自身历史，不能将其全部身份缩减为长生家系或生息祭团的附属。
+韦兰会的营造、祖誓与知识事业拥有自身历史，不能将其全部身份缩减为长生家系或生灭禁忌祭团的附属。
 
 ## 人类诸国扩张与罗滕山聚会
 

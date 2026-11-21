@@ -45,7 +45,6 @@ updated: 2026-11-11
 | 设计或重构人物、社会、历史、制度、魔法与能力机制 | [设定设计偏好](worldbuilding_preferences.md)，以及对应正本页 |
 | 正文写作、扩写、语言修改、文风审阅 | [文风指南](../../style_samples/style_guide.md)；涉及章节结构再读创作偏好 |
 | 既有人物的行动与连续性 | 对应人物页、当前卷工作稿、必要正文 |
-| 故事集篇目与文本风格 | [故事集](../world/objects/story_collection.md)；确需文体参照时读[专项样张](story_collection_style_reference.md) |
 | 偏好、记忆或设定的持久化维护 | [记忆与同步规则](agent_memory_policy.md) |
 
 混合任务各读相关的部分。已经读过、没有变化的内容在同一任务里复用，不为了流程完整重读一遍。小问题不扩成整章，也不扩成套设定审阅。
