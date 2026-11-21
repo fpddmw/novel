@@ -10,6 +10,7 @@ venv/
 # OS/editor noise
 .DS_Store
 Thumbs.db
+*.textClipping
 
 # Generated context packs
 novel_assistant/context_packs/generated/
