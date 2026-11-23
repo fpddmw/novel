@@ -7,8 +7,8 @@ scope: world
 aliases: [圣战, 远征, 圣战讨伐, 远征动员, 异世界十字军, 第一次远征, 第二次远征, 第三次远征]
 tags: [church_history, human_world, imperial_history, chaos, military_mobilization, expedition_tradition]
 links: [faction_universal_church, loc_chaos_wasteland, world_authorities_and_chaos, event_fourth_expedition, event_fifth_expedition, char_urzan_nahrel, char_aurelia, char_ryan, loc_vilia, faction_inquisition, event_imperial_continuity_and_states, world_political_order, faction_elven_polities, faction_southern_states, event_volume01_departure_and_dungeon]
-source_refs: [novel_assistant/knowledge_base/glossary/glossary.json, novel_assistant/knowledge_base/wiki/events/fourth_expedition.md, novel_assistant/knowledge_base/wiki/events/fifth_expedition.md, 作者对话确认:2026-06-08, 作者对话确认:2026-06-11, 作者对话确认:2026-08-14, 作者对话确认:2026-09-04, 作者政治重构授权:2026-09-24, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认继承、四神封印、文明权柄、药剂、遗物及生命重塑统一设计并授权同步:2026-11-12]
-updated: 2026-11-12
+source_refs: [novel_assistant/knowledge_base/glossary/glossary.json, novel_assistant/knowledge_base/wiki/events/fourth_expedition.md, novel_assistant/knowledge_base/wiki/events/fifth_expedition.md, 作者对话确认:2026-06-08, 作者对话确认:2026-06-11, 作者对话确认:2026-08-14, 作者对话确认:2026-09-04, 作者政治重构授权:2026-09-24, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认继承、四神封印、文明权柄、药剂、遗物及生命重塑统一设计并授权同步:2026-11-12, 作者确认概念绝对化与圣名安塞尔并授权同步:2026-11-22]
+updated: 2026-11-22
 ---
 # 圣战/远征
 
@@ -17,7 +17,7 @@ updated: 2026-11-12
 - 圣战/远征是 [[faction_universal_church|普世教会]] 与人类诸政权面对重大混沌压力时使用的合法动员语言。帝国常是最强世俗支点，但独立人类王国、南方城市国家及其它人类政权也属于希望正教共同信仰圈。
 - 前三次远征暂只保留历史功能，不固定具体敌人、战役名和路线。对象须结合相关本土国家与信仰传承设计；旧“混沌荒原”的水源循环模板不再规定所有远征的共同起因。
 - [[event_fourth_expedition|第四次远征]] 是远征传统的制度信用崩塌点：它原本要处理精灵帝国前线地区的混沌势力扩张，却因债务、外包、利益操纵和军纪崩坏转向精灵帝国控制区，造成精灵首都部分区域被劫掠。目标混沌势力没有被消灭，精灵帝国随后数十年持续承压。
-- [[event_fifth_expedition|第五次远征]] 是远征语言被推向神学极限的预防性行动：教会高层和埃斯佩兰都判断正教秩序正在衰落，飞升协议终将无法继续隔绝神界与混沌；神谕提出以埃斯佩兰自我牺牲为核心，引诱或逼迫四神同时降临，灭绝三大腐化神格。
+- [[event_fifth_expedition|第五次远征]] 是远征语言被推向神学极限的预防性行动：教会高层和圣主安塞尔都判断正教秩序正在衰落，飞升协议终将无法继续隔绝神界与混沌；神谕提出以安塞尔自我牺牲为核心，引诱或逼迫四神同时降临，灭绝三大腐化神格。
 - 这套话语能制造人类诸国层面的正当性压力，也能推动帝国内部暂时协作。因此 [[char_urzan_nahrel|乌尔赞]] 会衡量公开扩张与显性混沌化是否促成对手联合。帝国长期统治重组、皇位继承争端和东境诸家的分裂，为他提供可利用的窗口；他的草原事业和判断有自己的时间线，不等待某位皇子按预定剧本制造全部条件。
 
 ## 制度功能
@@ -68,9 +68,9 @@ updated: 2026-11-12
 
 第五次远征沿用远征语言，但它的主要战场已经从地理前线转向神学和权柄层。公开叙事中，彼得二世教皇组织一次最高级别的圣座行动，试图彻底解决邪神威胁；普通信众继承的版本是教皇殉道、圣座悬置、教会必须继续维持秩序。真实起因是预防飞升协议随正教秩序衰落而减弱，最终无法隔绝神界和混沌。
 
-真实层面，神谕声称埃斯佩兰将牺牲自身神格，通过引诱或逼迫四神同时降临，在概念层面灭绝三大腐化神格，并让权柄重新回归规律、属性和力量本源。彼得二世起初不支持发动远征；他与阿纳斯塔西奥斯原本更倾向研究 [[world_civilization_authority|文明权柄]]。神谕、埃斯佩兰自身逐渐混沌化的回应、以及教会内部激进势力持续增强，最终使他决定组织高阶降神仪式。
+真实层面，神谕声称圣主安塞尔将牺牲自身神格，通过引诱或逼迫四神同时降临，在概念层面灭绝三大腐化神格，并让权柄重新回归规律、属性和力量本源。彼得二世起初不支持发动远征；他与阿纳斯塔西奥斯原本更倾向研究 [[world_civilization_authority|文明权柄]]。神谕、安塞尔自身逐渐滑向绝对化的回应、以及教会内部激进势力持续增强，最终使他决定组织高阶降神仪式。
 
-仪式末尾，彼得二世发现埃斯佩兰的自我牺牲方案已经滑向腐化的妄念逻辑，主动撤下防御并引爆法阵。巨大反噬造成四神完整意志、[[char_ryan|尤利安]] 灵魂和降神容器之间的异常合流。
+仪式末尾，彼得二世发现安塞尔的自我牺牲方案已经滑向腐化的绝对化律令，主动撤下防御并引爆法阵。巨大反噬造成四神完整意志、[[char_ryan|尤利安]] 灵魂和降神容器之间的异常合流。
 
 第五次远征发生在第一卷开局五年前。由于时间尚短，圣座悬置、神意沉默和教廷路线斗争还处在暗流阶段；礼拜秩序、圣徽、圣物、圣地、仪式和旧神术接口仍可运作，但神的主权人格不再向主教、圣座和旧共鸣仪式给出可辨认的主动回应。
 

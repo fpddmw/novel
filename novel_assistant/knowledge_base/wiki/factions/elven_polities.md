@@ -7,8 +7,8 @@ scope: world
 aliases: [高等精灵, 木精灵, 高等精灵帝国, 精灵政治归属, 独立精灵国家]
 tags: [political_history, states, civilization]
 links: [event_imperial_continuity_and_states, world_political_order, event_world_history, faction_dwarven_realms, faction_universal_church, char_aurelia, event_fourth_expedition, loc_world_geography]
-source_refs: [作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者世界地图v3确认及同步授权:2026-09-29]
-updated: 2026-09-29
+source_refs: [作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者世界地图v3确认及同步授权:2026-09-29, 作者确认圣名安塞尔并授权同步:2026-11-22]
+updated: 2026-11-22
 ---
 # 精灵帝国与木精灵诸国
 
@@ -31,7 +31,7 @@ updated: 2026-09-29
 
 ## 宗教与对外关系
 
-帝国承认飞升及埃斯佩兰在其中的作用，由本国祭司传统管理自身圣所。人类居民可以信奉希望正教并建立教会机构；圣座的任命、教产和案件要求仍须面对精灵皇权。
+帝国承认飞升及圣主安塞尔在其中的作用，由本国祭司传统管理自身圣所。人类居民可以信奉希望正教并建立教会机构；圣座的任命、教产和案件要求仍须面对精灵皇权。
 
 帝国对旧地分别采取收复、承认现实或以通商婚姻换取合作等政策。西部国家经过和约和长期统治已经形成地位，历史主张与日常外交同时存在。第四次远征的劫掠破坏人类与精灵互信，精灵帝国继续承担前线压力，也处理赔偿、扣押和贸易关系。它仍是世界强权。
 

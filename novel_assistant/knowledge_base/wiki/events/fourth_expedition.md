@@ -7,8 +7,8 @@ scope: backstory
 aliases: [第四次远征, 远征军洗劫精灵首都, 第四次远征惨败, 精灵首都劫掠]
 tags: [imperial_history, elf_empire, southern_chaos_front, vilia_origin, aurelia_backstory]
 links: [char_aurelia, loc_vilia, loc_chaos_wasteland, faction_universal_church, world_authorities_and_chaos, term_holy_war_expedition, event_imperial_continuity_and_states, world_political_order, faction_elven_polities, faction_southern_states]
-source_refs: [归档/旧版设定/01_A_Geopolitics.md, 归档/旧版设定/01_C_Vilia_University.md, 作者对话纠正:2026-06-08, 作者对话确认:2026-09-02, 作者对话确认:2026-09-04, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29]
-updated: 2026-09-29
+source_refs: [归档/旧版设定/01_A_Geopolitics.md, 归档/旧版设定/01_C_Vilia_University.md, 作者对话纠正:2026-06-08, 作者对话确认:2026-09-02, 作者对话确认:2026-09-04, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者确认解绑一族一神与清除生涩神名并授权同步:2026-11-22]
+updated: 2026-11-22
 ---
 # 第四次远征
 
@@ -56,7 +56,7 @@ updated: 2026-09-29
 
 奥瑞利亚的私人损失应嵌在第四次远征的劫掠段，而不是挂在抽象历史背景上。
 
-更适合她的创伤核心，是一个与维瑞娅/生灭与生命正面传统有关的具体关系共同体：亲族、誓友、老师、恋人、战友、旧礼俗守护者、战争遗孤照看者、生命名册保存者、圣树枝条或归葬仪式守护者。它不需要是精灵帝国最高圣所，也不需要决定帝国存亡；它对奥瑞利亚来说足够具体、足够私人，才会支撑她几十年的复仇。
+更适合她的创伤核心，是一个与生灭与生命正面传统有关的具体关系共同体：亲族、誓友、老师、恋人、战友、旧礼俗守护者、战争遗孤照看者、生命名册保存者、圣树枝条或归葬仪式守护者。它不需要是精灵帝国最高圣所，也不需要决定帝国存亡；它对奥瑞利亚来说足够具体、足够私人，才会支撑她几十年的复仇。
 
 劫掠者的目标可以是旧礼器、生命法术材料、血脉契约、名册、遗骸、档案、圣树枝条、疗愈器具或可卖给南方行会的精灵遗物。奥瑞利亚失去的不只是人命，还有名字、仪式、归葬、证词和共同体被完整记住的可能。
 

@@ -7,8 +7,8 @@ scope: world
 aliases: [生命生灭隐秘史, 隐秘世界史首版, 血族, 远古血誓, 初拥, 韦兰, 韦兰会, 罗滕山, 罗滕山聚会, 长生家系, 吸血鬼家系史]
 tags: [hidden_history, religion, life, secret_societies, vampires, witches, historical_planning]
 links: [event_world_history, event_imperial_continuity_and_states, world_old_gods_and_corrupt_worship, world_authorities_and_chaos, world_public_magic_and_mages, faction_dwarven_realms, faction_elven_polities, faction_universal_church, event_fourth_expedition, event_fifth_expedition, faction_chaos_cult, loc_world_geography, event_hidden_history_sages, event_sages_seats_development, char_helion, char_serafino, event_life_scholar_schism]
-source_refs: [作者要求以参与者生活及连续历史深化隐秘世界:2026-09-30, 作者认可生息侧隐秘史充实且值得同步并指出整体覆盖不足:2026-09-30, 作者席位时代校准、生命传承与创院者修订及同步细化授权:2026-10-02, 作者撤回旧教团并要求修订贤者结社与生命侧人物:2026-10-03, 作者确认吸血鬼狼人女巫融入方案及相关修订并授权同步:2026-10-04, 作者确认塞拉菲诺肉身改造、教团与血族血誓设定并授权彻底同步:2026-10-05, 作者确认人物新名科内利乌斯:2026-10-05, 作者确认四大权柄改名并授权重构同步:2026-11-21]
-updated: 2026-11-21
+source_refs: [作者要求以参与者生活及连续历史深化隐秘世界:2026-09-30, 作者认可生息侧隐秘史充实且值得同步并指出整体覆盖不足:2026-09-30, 作者席位时代校准、生命传承与创院者修订及同步细化授权:2026-10-02, 作者撤回旧教团并要求修订贤者结社与生命侧人物:2026-10-03, 作者确认吸血鬼狼人女巫融入方案及相关修订并授权同步:2026-10-04, 作者确认塞拉菲诺肉身改造、教团与血族血誓设定并授权彻底同步:2026-10-05, 作者确认人物新名科内利乌斯:2026-10-05, 作者确认四大权柄改名并授权重构同步:2026-11-21, 作者确认解绑一族一神与圣名安塞尔并授权同步:2026-11-22]
+updated: 2026-11-22
 ---
 # 隐秘史：生灭生命传统与相关结社
 
@@ -18,7 +18,7 @@ updated: 2026-11-21
 
 历史衔接以[[event_world_history|世界通史]]与[[event_imperial_continuity_and_states|政治形成史]]为准；旧神传统、腐化力量使用与邪神信仰分别按[[world_old_gods_and_corrupt_worship|概念正本]]理解。本页叙述作者可以掌握的经过，各时代人物的知情范围依其实际经历判断。
 
-当代生命贤者[[char_helion|赫利翁]]直接延续上古生命权柄精灵持有者的知识传承，其与弟子[[char_serafino|科内利乌斯]]的关系见[[event_life_scholar_schism|师徒前史]]。生命传承进入结社的具体经过在[[event_sages_seats_development|设计稿]]维护。本页长生家系、地方礼俗及结社保有各自形成史。
+当代生命贤者[[char_helion|赫利翁]]直接延续上古生灭与生命权柄持有者在精灵世界留下的直接传承，其与弟子[[char_serafino|科内利乌斯]]的关系见[[event_life_scholar_schism|师徒前史]]。生命传承进入结社的具体经过在[[event_sages_seats_development|设计稿]]维护。本页长生家系、地方礼俗及结社保有各自形成史。
 
 ## 血族与远古血誓〔已确认〕
 
@@ -136,7 +136,7 @@ updated: 2026-11-21
 
 [[event_fifth_expedition|第五次远征]]后的五年，给这些传承带来了新的期待与不安。
 
-他们能够看见圣座长期悬置，也能接触到教会内部某些异常，却大多不知道埃斯佩兰发生了什么。有些人更加依赖自己熟悉的礼仪，有些赞助者开始催促老师兑现延寿或庇护的承诺。另一些人怀疑，正统秩序的动摇意味着古老事业重新获得了机会。
+他们能够看见圣座长期悬置，也能接触到教会内部某些异常，却大多不知道圣主安塞尔发生了什么。有些人更加依赖自己熟悉的礼仪，有些赞助者开始催促老师兑现延寿或庇护的承诺。另一些人怀疑，正统秩序的动摇意味着古老事业重新获得了机会。
 
 这些判断会促成具体行动：寻找失散同门，赎回一处圣所，把学生送往另一国，重新接触已经疏远的保护者。也有人决定放弃一次危险的尝试，因为他已经有了愿意留下来的生活。
 
