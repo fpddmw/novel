@@ -4,7 +4,7 @@ title: 东境贵族与领地
 kind: faction
 status: stable
 scope: volume_01
-aliases: [埃伦瓦尔德封臣, 东境封臣, 拉默斯堡, 圣阿芒河谷, 布赖滕海德, 阿尔特哈尔, 拉文斯霍尔特, 霍亨费尔斯家, 韦尔廷家, 里特贝格家, 埃伯施塔特家, 索尔瑙家]
+aliases: [埃伦瓦尔德封臣, 东境封臣, 拉默斯堡, 圣阿芒河谷, 布赖滕海德, 阿尔特哈尔, 拉文斯霍尔特, 霍亨费尔斯家, 韦尔廷家, 里特贝格家, 埃伯施塔特家, 索尔瑙家, 东境封臣家族, 东境贵族, 皇室直封伯国]
 tags: [eastern_border, noble_houses, vassals, politics, economy]
 links: [char_wolfgang_von_ritterberg, faction_wayne, loc_mellowvale, char_breke_dellamon, char_sylvia, world_eastern_trade_routes, institution_eastern_frontier_church_compact, world_imperial_pressure_on_east, event_eastern_political_settlement, event_eastern_march_formation, loc_eastern_geography, loc_sern_county, loc_kreuzburg_bishopric, loc_saint_amand_abbey, world_noble_education]
 source_refs: [第一卷/行动线/地方贵族与袭击案.md, 作者对话确认:2026-06-06, 作者对话确认:2026-09-18, 作者对话确认:2026-09-21, 作者政治重构确认及改写授权:2026-09-24, 作者彻底重构授权:2026-09-25, 作者东境形成地形与命名同步授权:2026-09-26, 作者东境教会权力结构确认及地图政治沿革深化授权:2026-09-26, 作者公国目标、皇室反方案与皇子政治人格确认及同步授权:2026-09-26, 作者地方公国形成、皇室介入与贵族反抗确认及同步授权:2026-09-26, 作者四方利益、反叛边界及分卷人物记录确认并同步授权:2026-09-27, 作者白河及白河伯国恢复并地图更新重绘授权:2026-09-29, 作者逐项审阅意见及系统修订同步授权:2026-10-25, 作者采用所附西尔维娅成长讨论并确认重构范围、授权重写同步:2026-10-29]

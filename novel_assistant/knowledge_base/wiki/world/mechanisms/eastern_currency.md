@@ -4,7 +4,7 @@ title: 东境货币与结算
 kind: mechanism
 status: stable
 scope: world
-aliases: [边银, 王银, 东境银币, 东境验银]
+aliases: [边银, 王银, 东境银币, 东境验银, 边银与王银, 东境货币, 东境结算]
 tags: [currency, trade, material_culture, eastern_border]
 links: [world_eastern_trade_routes, faction_corvino, world_imperial_pressure_on_east]
 source_refs: [作者对话确认:2026-08-31, 作者对话确认:2026-09-05, 作者政治全局确认及彻底改写授权:2026-09-24, 作者东境形成地形与命名同步授权:2026-09-26, 作者确认东境日常地方辅币与找零生态并授权同步:2026-11-21]

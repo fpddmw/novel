@@ -4,7 +4,7 @@ title: 东境的形成与封属沿革
 kind: event
 status: stable
 scope: world
-aliases: [东境形成史, 维恩旧边区, 哈尔登公国处分, 阿尔登公国, 瑟恩纳入东境]
+aliases: [东境形成史, 维恩旧边区, 哈尔登公国处分, 阿尔登公国, 瑟恩纳入东境, 哈尔登公国]
 links: [loc_eastern_geography, loc_kreuzburg, loc_sern_county, loc_mellowvale, faction_wayne, faction_eastern_noble_houses, event_eastern_political_settlement, world_imperial_pressure_on_east, institution_eastern_frontier_church_compact, loc_kreuzburg_bishopric, loc_saint_amand_abbey]
 source_refs: [作者东境形成地形与命名同步授权:2026-09-26, 作者东境教会权力结构确认及地图政治沿革深化授权:2026-09-26, 作者公国目标、皇室反方案与皇子政治人格确认及同步授权:2026-09-26, 作者地方公国形成、皇室介入与贵族反抗确认及同步授权:2026-09-26, 作者修改稿及后世修士口吻同步授权:2026-09-27, 作者四方利益、反叛边界及分卷人物记录确认并同步授权:2026-09-27, 作者白河及白河伯国恢复并地图更新重绘授权:2026-09-29]
 updated: 2026-09-29

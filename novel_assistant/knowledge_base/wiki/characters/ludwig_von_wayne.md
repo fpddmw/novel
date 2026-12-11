@@ -4,7 +4,7 @@ title: 路德维希·冯·维恩
 kind: character
 status: stable
 scope: series
-aliases: [路德维希·冯·维恩]
+aliases: [路德维希·冯·维恩, 路德维希, 维恩侯爵, 埃伦瓦尔德边境侯]
 links: [char_sylvia, faction_wayne, char_wolfgang_von_ritterberg, char_breke_dellamon, loc_vilia, event_eastern_political_settlement, world_imperial_pressure_on_east, char_wayne_household, char_sylvia_companion, event_volume01_departure_and_dungeon]
 source_refs: [作者采用所附西尔维娅成长讨论并确认重构范围、授权重写同步:2026-10-29, 作者确认西尔维娅后续讨论的修订判断并授权同步:2026-10-29, 作者侍女与开篇讨论、三项批注纠正及同步授权:2026-11-10, 作者确认继承、四神封印、文明权柄、药剂、遗物及生命重塑统一设计并授权同步:2026-11-12, 作者文物追索与第一卷整体重构授权:2026-11-13, 作者确认侍女定名伊尔莎并授权同步:2026-11-21, 作者确认L4至L6政治反派与后半部结构圆满终局校准及冻结二至六卷顶层架构并授权同步:2026-11-23, 作者确认全库去重降敏同步:2026-11-25, 作者确认药剂回归慢性病常规储备、东境避难前史、十字堡开场实战校试及五方魔法认知错位并授权同步:2026-12-04]
 updated: 2026-12-04

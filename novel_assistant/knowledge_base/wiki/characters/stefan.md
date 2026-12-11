@@ -4,7 +4,7 @@ title: 斯特凡
 kind: character
 status: stable
 scope: volume_01
-aliases: [斯特凡, Stefan, 科尔维诺护卫长]
+aliases: [斯特凡, Stefan, 科尔维诺护卫长, 护卫长]
 tags: [supporting_character, volume_01_focus, corvino, guard, travel]
 links: [faction_corvino, char_elena, char_benedetto, char_ryan, loc_nordhafen, loc_kreuzburg]
 source_refs: [作者采用Gemini第一卷方案及后续校准并授权同步:2026-10-18, 作者确认四项剧情修正并授权按讨论语气同步:2026-10-20, 作者逐项审阅意见及系统修订同步授权:2026-10-25, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10, 作者要求系统性重写设定体系并按文风口径执行:2026-11-10, 作者文物追索与第一卷整体重构授权:2026-11-13]

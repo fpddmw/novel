@@ -4,7 +4,7 @@ title: 科内利乌斯
 kind: character
 status: stable
 scope: series
-aliases: [Cornelius, Serafino, 旧名塞拉菲诺, 旧名塞拉费诺]
+aliases: [Cornelius, Serafino, 旧名塞拉菲诺, 旧名塞拉费诺, 塞拉菲诺, 塞拉费诺]
 links: [object_life_staff_and_necromancy_ring, char_helion, faction_sages_fellowship, faction_chaos_cult, event_life_scholar_schism, world_public_magic_and_mages, world_authorities_and_chaos, event_hidden_history_life_traditions]
 source_refs: [作者撤回旧教团并要求修订贤者结社与生命侧人物:2026-10-03, 作者确认吸血鬼狼人女巫融入方案及相关修订并授权同步:2026-10-04, 作者确认塞拉菲诺肉身改造、教团与血族血誓设定并授权彻底同步:2026-10-05, 作者纠正人物整体学问的命名并要求重选姓名:2026-10-05, 作者确认人物新名科内利乌斯:2026-10-05, 作者确认醇谷活祭、乌尔赞独立战争及后半卷顺序并授权同步:2026-10-06, 作者采用Gemini第一卷方案及后续校准并授权同步:2026-10-18, 作者确认四项剧情修正并授权按讨论语气同步:2026-10-20, 作者暂按帕索斯与教团重构讨论同步并指定恢复大人物演出原文:2026-10-20, 作者逐项审阅意见及系统修订同步授权:2026-10-25, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10, 作者确认继承、四神封印、文明权柄、药剂、遗物及生命重塑统一设计并授权同步:2026-11-12, 作者文物追索与第一卷整体重构授权:2026-11-13]
 updated: 2026-11-13

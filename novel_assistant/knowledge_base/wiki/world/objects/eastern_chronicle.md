@@ -4,7 +4,7 @@ title: 东境编年
 kind: artifact
 status: stable
 scope: world
-aliases: [东境编年史, 圣阿芒本, 马丁·凯勒编录]
+aliases: [东境编年史, 圣阿芒本, 马丁·凯勒编录, 马丁·凯勒]
 links: [loc_saint_amand_abbey, event_eastern_march_formation, event_eastern_political_settlement]
 source_refs: [作者修改稿及后世修士口吻同步授权:2026-09-27, 第一卷/编年史设计/02_东境编年史_历史底稿.md, 第一卷/编年史设计/03_书内编年史与摘录.md]
 updated: 2026-09-27

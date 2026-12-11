@@ -4,7 +4,7 @@ title: 第四次远征
 kind: event
 status: outline_draft
 scope: backstory
-aliases: [第四次远征, 远征军洗劫精灵首都, 第四次远征惨败, 精灵首都劫掠]
+aliases: [第四次远征, 远征军洗劫精灵首都, 第四次远征惨败, 精灵首都劫掠, 精灵帝国前线地区, 精灵前线]
 tags: [imperial_history, elf_empire, southern_chaos_front, vilia_origin, aurelia_backstory]
 links: [char_aurelia, loc_vilia, loc_chaos_wasteland, faction_universal_church, world_authorities_and_chaos, term_holy_war_expedition, event_imperial_continuity_and_states, world_political_order, faction_elven_polities, faction_southern_states]
 source_refs: [归档/旧版设定/01_A_Geopolitics.md, 归档/旧版设定/01_C_Vilia_University.md, 作者对话纠正:2026-06-08, 作者对话确认:2026-09-02, 作者对话确认:2026-09-04, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者确认解绑一族一神与清除生涩神名并授权同步:2026-11-22]

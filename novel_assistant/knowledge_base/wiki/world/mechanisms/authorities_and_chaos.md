@@ -4,7 +4,7 @@ title: 权柄、真神与混沌腐化
 kind: mechanism
 status: stable
 scope: world
-aliases: [权柄双面性, 混沌腐化, 概念绝对化, 正神信仰, 邪神崇拜, 神意与神力, 四大真神, 生灭权柄, 生长权柄, 战争权柄, 真理权柄, 智识权柄, 救赎权柄, 希望权柄, 安塞尔, 圣主, 战主, 智主, 原母, 圣杜兰]
+aliases: [权柄双面性, 混沌腐化, 概念绝对化, 正神信仰, 邪神崇拜, 神意与神力, 四大真神, 生灭权柄, 生长权柄, 战争权柄, 真理权柄, 智识权柄, 救赎权柄, 希望权柄, 安塞尔, 圣主, 战主, 智主, 原母, 圣杜兰, 四神, 四大权柄]
 tags: [worldbuilding, theology, chaos, divine_magic, authority_system]
 links: [faction_universal_church, faction_inquisition, faction_chaos_cult, loc_chaos_wasteland, event_fifth_expedition, term_aether_curse, char_ryan, world_civilization_authority, world_public_magic_and_mages, world_magic_arms_and_martial_power, world_magical_paradigms, event_world_history, world_old_gods_and_corrupt_worship, faction_dwarven_realms, world_political_order, event_imperial_continuity_and_states, faction_sages_fellowship, event_hidden_history_sages, object_hope_relics, char_serafino]
 source_refs: [作者对话确认:2026-06-07, 作者对话确认:2026-06-08, 作者对话确认:2026-06-11, 作者对话确认:2026-07-02, 作者对话确认及同步授权:2026-09-21, 作者世界通史、矮人背景与邪神信仰辨析确认及同步授权:2026-09-29, 作者贤者结社历史框架确认及全面修正同步授权:2026-10-02, 作者确认塞拉菲诺肉身改造、教团与血族血誓设定并授权彻底同步:2026-10-05, 作者确认人物新名科内利乌斯:2026-10-05, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10, 作者要求系统性重写设定体系并按文风口径执行:2026-11-10, 作者确认继承、四神封印、文明权柄、药剂、遗物及生命重塑统一设计并授权同步:2026-11-12, 作者确认四大权柄改名与取消故事集体系并授权重构同步:2026-11-21, 作者确认概念绝对化、概念大流域、解绑一族一神与圣名安塞尔并授权同步:2026-11-22]

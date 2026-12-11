@@ -4,7 +4,7 @@ title: 利奥波德阵营
 kind: faction
 status: stable
 scope: world
-aliases: [利奥波德阵营, 二皇子府, 中央集权派]
+aliases: [利奥波德阵营, 二皇子府, 中央集权派, 二皇子阵营]
 links: [char_lorenz, faction_wayne, loc_mellowvale, faction_imperial_high_nobility, world_imperial_pressure_on_east, institution_eastern_frontier_church_compact, event_eastern_political_settlement, char_maximilian, char_leopold]
 source_refs: [novel_assistant/knowledge_base/factions/factions.json, 归档/旧版设定/03_B_Economic_Pressure.md, 归档/旧版设定/04_A_Imperial_Politics.md, 作者对话确认:2026-06-06, 作者对话确认:2026-06-07, 作者对话确认:2026-07-21, 作者对话确认:2026-08-31, 作者对话确认:2026-09-18, 作者对话确认:2026-09-19, 作者对话确认:2026-09-21, 作者政治全局确认及彻底改写授权:2026-09-24, 作者彻底重构授权:2026-09-25, 作者东境教会权力结构确认及地图政治沿革深化授权:2026-09-26, 作者公国目标、皇室反方案与皇子政治人格确认及同步授权:2026-09-26, 作者地方公国形成、皇室介入与贵族反抗确认及同步授权:2026-09-26, 作者四方利益、反叛边界及分卷人物记录确认并同步授权:2026-09-27, 作者采用Gemini第一卷方案及后续校准并授权同步:2026-10-18]
 updated: 2026-10-18

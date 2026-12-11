@@ -4,7 +4,7 @@ title: 魔法公共认知与法师地位
 kind: mechanism
 status: stable
 scope: worldbuilding
-aliases: [法术模型, 施法建模, 科学与魔法, 魔法公共认知, 法师地位, 感性派魔法, 神术与魔法, 流浪法师, 法师流派, 传统派法师, 古典派法师, 现代派法师, 法师传承, 法师生态, 正统生命术, 死灵术, 骸动术, 役骸军团, 禁忌复生, 腐化生灭复生, 生命腐化复生, 关系型锚点, 仪式魔法, 残响, 法阵, 贵族纹章, 纹章学, 仪式学, 施法范式]
+aliases: [法术模型, 施法建模, 科学与魔法, 魔法公共认知, 法师地位, 感性派魔法, 神术与魔法, 流浪法师, 法师流派, 传统派法师, 古典派法师, 现代派法师, 法师传承, 法师生态, 正统生命术, 死灵术, 骸动术, 役骸军团, 禁忌复生, 腐化生灭复生, 生命腐化复生, 关系型锚点, 仪式魔法, 残响, 法阵, 贵族纹章, 纹章学, 仪式学, 施法范式, 现代派魔法, 附魔, 家族纹章]
 tags: [magic, public_knowledge, church, mages, social_pressure, wisdom_authority, necromancy, forbidden_resurrection, ritual_magic, heraldry, technology_history, infrastructure]
 links: [loc_steinbruck, loc_vilia, faction_universal_church, faction_inquisition, faction_southern_diocese, char_ryan, world_eastern_mage_ecology, world_authorities_and_chaos, world_magic_technology_history, world_magic_arms_and_martial_power, world_magical_paradigms, world_political_order, char_helion, char_serafino, event_life_scholar_schism]
 source_refs: [作者对话确认:2026-06-05, 作者对话纠正:2026-06-06, 作者对话确认:2026-06-11, 作者对话确认:2026-06-12, 作者对话确认:2026-07-02, 作者对话确认:2026-07-07, 作者对话确认:2026-07-23, 作者对话确认:2026-09-02, 作者对话确认:2026-09-06, 作者对话确认及同步授权:2026-09-21, 作者认识论与形而上学校准及修订授权:2026-09-21, 作者政治全局确认及彻底改写授权:2026-09-24, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者撤回旧教团并要求修订贤者结社与生命侧人物:2026-10-03, 作者确认塞拉菲诺肉身改造、教团与血族血誓设定并授权彻底同步:2026-10-05, 作者纠正人物整体学问的命名并要求重选姓名:2026-10-05, 作者确认人物新名科内利乌斯:2026-10-05, 作者确认逃亡同行者、遗物追索与两卷阴谋重构并授权系统同步:2026-11-10, 作者要求系统性重写设定体系并按文风口径执行:2026-11-10, 作者确认修复语义反转、条件丢失及关联引用并授权同步:2026-11-13, 作者确认四大权柄改名并授权重构同步:2026-11-21, 作者确认圣名安塞尔及清除生涩神名并授权同步:2026-11-22]

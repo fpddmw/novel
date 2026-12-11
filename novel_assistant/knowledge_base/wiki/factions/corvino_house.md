@@ -4,7 +4,7 @@ title: 科尔维诺家族商会
 kind: faction
 status: stable
 scope: volume_01
-aliases: [科尔维诺商会, 科尔维诺家族, Casa Corvino, 科尔维诺送嫁行列]
+aliases: [科尔维诺商会, 科尔维诺家族, Casa Corvino, 科尔维诺送嫁行列, 科尔维诺]
 links: [char_elena, char_benedetto, char_stefan, world_eastern_trade_routes, faction_southern_states, world_political_order]
 source_refs: [作者对话确认:2026-07-19, 作者对话确认:2026-07-20, 作者对话确认:2026-07-21, 作者对话纠正:2026-07-21, 作者对话确认:2026-08-31, novel_assistant/knowledge_base/factions/factions.json, 归档/旧版设定/02_A_Key_Characters.md, 作者对话确认:2026-09-05, 作者对话确认:2026-09-18, 作者对话确认:2026-09-19, 作者政治全局确认及彻底改写授权:2026-09-24, 作者彻底重构授权:2026-09-25, 作者第一事件梗概同步授权:2026-09-28, 作者世界政治形成史确认、精灵政治归属称谓纠正及同步授权:2026-09-29, 作者采用Gemini第一卷方案及后续校准并授权同步:2026-10-18, 作者逐项审阅意见及系统修订同步授权:2026-10-25, 作者文物追索与第一卷整体重构授权:2026-11-13]
 updated: 2026-11-13
