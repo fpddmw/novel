@@ -2,7 +2,7 @@
 
 ## 当前世界地图
 
-作者于2026-09-29确认采用[世界受控底稿v3](世界地图_受控底稿_v3/README.md)：[政治图](世界地图_受控底稿_v3/世界政治底稿_v3.png)、[地形图](世界地图_受控底稿_v3/世界地形底稿_v3.png)、[维利亚与南方通道详图](世界地图_受控底稿_v3/维利亚与南方通道_v3.png)。各图均附可编辑SVG。[世界地理正本](../../novel_assistant/knowledge_base/wiki/locations/world_geography.md)维护空间关系与采用范围，[绑定清单](world_map_manifest.json)记录图稿版本。
+作者于2026-09-29确认采用[世界受控底稿v3](世界地图_受控底稿_v3/README.md)：[政治图](世界地图_受控底稿_v3/世界政治底稿_v3.png)、[地形图](世界地图_受控底稿_v3/世界地形底稿_v3.png)、[维利亚与南方通道详图](世界地图_受控底稿_v3/维利亚与南方通道_v3.png)。各图均附可编辑SVG。[世界地理正本](../../wiki/locations/world_geography.md)维护空间关系与采用范围，[绑定清单](world_map_manifest.json)记录图稿版本。
 
 ## 东境地图
 
@@ -14,7 +14,7 @@
 
 ## 图稿与正本
 
-[东境自然地理与地名](../../novel_assistant/knowledge_base/wiki/locations/eastern_geography.md)维护采用版本、主要方位、水系、正式地名与距离；[十字堡主教领](../../novel_assistant/knowledge_base/wiki/locations/kreuzburg_bishopric.md)和[圣阿芒修院](../../novel_assistant/knowledge_base/wiki/locations/saint_amand_abbey.md)维护教会领地的位置与权利。
+[东境自然地理与地名](../../wiki/locations/eastern_geography.md)维护采用版本、主要方位、水系、正式地名与距离；[十字堡主教领](../../wiki/locations/kreuzburg_bishopric.md)和[圣阿芒修院](../../wiki/locations/saint_amand_abbey.md)维护教会领地的位置与权利。
 
 v5以西式手写主标配中文注释，保持山川与田野连续，通过教会建筑、院落和聚落辨识教会存在。白河在十字堡以南汇入埃伦河，圣阿芒支流在城北汇入。图面提供地区景观与方位参考；距离、准确封界和正式地名按文字正本使用，图面工作译名及建筑小图符保留制图属性。
 
@@ -36,7 +36,7 @@ v5以西式手写主标配中文注释，保持山川与田野连续，通过教
 | [v2](东境_羊皮纸地图_v2.png) | 历史版本。保留双语手写风格探索；部分支流和终点表达已被后续修正。 |
 | [v1](东境_羊皮纸地图_v1.png) | 最初图稿。文字层级与地形、水系表达已被后续版本替代。 |
 
-[文件绑定清单](map_manifest.json)记录当前文件、校验哈希与正本来源；[本轮绘图提示词](../../novel_assistant/reports/imagegen/地图更新重绘_20260929_prompt.md)和[东境标签校正](../../novel_assistant/reports/imagegen/东境标签校正_20260929_prompt.md)用于追溯绘图过程。
+[文件绑定清单](map_manifest.json)记录当前文件、校验哈希与正本来源。
 
 ## 世界羊皮纸表现图
 
@@ -44,10 +44,10 @@ v5以西式手写主标配中文注释，保持山川与田野连续，通过教
 
 ![已知世界羊皮纸地图](世界_羊皮纸地图_v1.png)
 
-图中保留帝国东北的东境、中部矮人王国的帝国成员身份、维利亚西南的独立木精灵王国及两条南行通道。圣座位于矮人王国以北的帝国领地，高等精灵帝国表现沿海与农业平原。绘图新增的聚落、农田、岛岸笔触与山林细节用于景观表现；精确方位、道路及距离仍由[空间底稿v3](世界地图_受控底稿_v3/README.md)与世界地理正本维护。[世界绑定清单](world_map_manifest.json)分别登记空间底稿和表现图；[局部校正提示词](../../novel_assistant/reports/imagegen/世界图局部校正_20260929_prompt.md)记录维利亚、圣座和平原修正。
+图中保留帝国东北的东境、中部矮人王国的帝国成员身份、维利亚西南的独立木精灵王国及两条南行通道。圣座位于矮人王国以北的帝国领地，高等精灵帝国表现沿海与农业平原。绘图新增的聚落、农田、岛岸笔触与山林细节用于景观表现；精确方位、道路及距离仍由[空间底稿v3](世界地图_受控底稿_v3/README.md)与世界地理正本维护。[世界绑定清单](world_map_manifest.json)分别登记空间底稿和表现图。
 
 ## 世界地图重构状态（2026-09-29）
 
 世界地图与东境地区地图分别维护。[世界演化v1](世界演化_重构提案_v1/README.md)为已撤回的历史试稿，比例、精灵划分、南方半岛布局及其新地名和演化均未获采用。[世界地图受控底稿v2](世界地图_受控底稿_v2/README.md)保留为前一版空间提案。
 
-当前采用[世界地图受控底稿v3](世界地图_受控底稿_v3/README.md)，包含政治图、地形图、维利亚与南方通道详图，以及相应的可编辑分层SVG。本版重画海岸与中部山地，将木精灵王国放在维利亚西南，并区分帝国内的矮人王国和独立矮人山国。空间关系已同步至[世界地理](../../novel_assistant/knowledge_base/wiki/locations/world_geography.md)、[政治形成史](../../novel_assistant/knowledge_base/wiki/events/imperial_continuity_and_states.md)与[世界政治格局](../../novel_assistant/knowledge_base/wiki/world/mechanisms/world_political_order.md)。工作标签的正式命名、精确封界及未定历史继续设计。东境v5延续已有地方行程，世界羊皮纸图作为同套景观表现另行登记。
+当前采用[世界地图受控底稿v3](世界地图_受控底稿_v3/README.md)，包含政治图、地形图、维利亚与南方通道详图，以及相应的可编辑分层SVG。本版重画海岸与中部山地，将木精灵王国放在维利亚西南，并区分帝国内的矮人王国和独立矮人山国。空间关系已同步至[世界地理](../../wiki/locations/world_geography.md)、[政治形成史](../../wiki/events/imperial_continuity_and_states.md)与[世界政治格局](../../wiki/world/mechanisms/world_political_order.md)。工作标签的正式命名、精确封界及未定历史继续设计。东境v5延续已有地方行程，世界羊皮纸图作为同套景观表现另行登记。

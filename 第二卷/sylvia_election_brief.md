@@ -83,8 +83,8 @@
 ## 后续接手时的材料与状态
 
 1. 本文：已确认的创作目标、基调、人物作用及保留的场面依据。
-2. [学生公会与公共生活](../novel_assistant/knowledge_base/wiki/institutions/vilia_student_guild.md)：已同步的制度与公共思想生活正本。
-3. [维利亚大学](../novel_assistant/knowledge_base/wiki/institutions/vilia_university.md)、[西尔维娅](../novel_assistant/knowledge_base/wiki/characters/sylvia.md)、[尤利安](../novel_assistant/knowledge_base/wiki/characters/ryan.md)：背景、人物与知识边界。
+2. [学生公会与公共生活](../wiki/institutions/vilia_student_guild.md)：已同步的制度与公共思想生活正本。
+3. [维利亚大学](../wiki/institutions/vilia_university.md)、[西尔维娅](../wiki/characters/sylvia.md)、[尤利安](../wiki/characters/ryan.md)：背景、人物与知识边界。
 4. [情节与事件详案](情节与事件详案.md)及[大纲](大纲.md)：另外两条已展开主线、入学与生活背景；竞选线尚没有获认可的连续情节。
 
 现行制度已经允许各院正式学生加入公会，会员参与推举，并在共同条件下任职。后续剧情不能重新设置“下院能投票却不能当选”或“西尔维娅首次让下院获得发言资格”的门槛。具体选任细则仍须与正本相容。
@@ -95,4 +95,4 @@
 
 西尔维娅九岁丧兄后接受继承人训练，已有家政、法理和军务素养，缺少侍从服役生活形成的同龄伙伴网络。她有学院朋友与声誉，仍在学习怎样形成自己的合作关系。第一卷主动争取尤利安的动机进入本卷，但不把竞选和共同信念全部解释为替东境招募人手。
 
-公会事务、公开辩论与竞选中的合作可以使她实际取得新的同伴，也容许对方有不同意见和未来。她先被理想感召、主动提出行动的既定方向保留，不能改成只有积累足够支持才敢参选。具体触发、主张与场面沿本卷现有未定状态继续创作。家庭与教育以[人物正本](../novel_assistant/knowledge_base/wiki/characters/sylvia.md)为准。
+公会事务、公开辩论与竞选中的合作可以使她实际取得新的同伴，也容许对方有不同意见和未来。她先被理想感召、主动提出行动的既定方向保留，不能改成只有积累足够支持才敢参选。具体触发、主张与场面沿本卷现有未定状态继续创作。家庭与教育以[人物正本](../wiki/characters/sylvia.md)为准。

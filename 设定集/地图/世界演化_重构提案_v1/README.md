@@ -1,6 +1,6 @@
 # 诸国与古老疆域
 
-已撤回的世界地图试稿，2026-09-29。作者指出尺度、东境比例、精灵国家划分及半岛政治布局的问题，后续改为先讨论政治再制图。图内疆域、新地名及河冠、东湾等历史均未获采用。采用内容见[世界政治格局](../../../novel_assistant/knowledge_base/wiki/world/mechanisms/world_political_order.md)和[政治形成史](../../../novel_assistant/knowledge_base/wiki/events/imperial_continuity_and_states.md)。
+已撤回的世界地图试稿，2026-09-29。作者指出尺度、东境比例、精灵国家划分及半岛政治布局的问题，后续改为先讨论政治再制图。图内疆域、新地名及河冠、东湾等历史均未获采用。采用内容见[世界政治格局](../../../wiki/world/mechanisms/world_political_order.md)和[政治形成史](../../../wiki/events/imperial_continuity_and_states.md)。
 
 - [六期演化图集](世界演化图集.html)：在同一幅地理底图上切换时期，点击地图查看原尺寸。
 - [六期并列图](世界演化_六期并列.png)：从山川基础到小说当代的整体对照。

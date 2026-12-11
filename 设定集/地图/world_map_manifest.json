@@ -7,12 +7,12 @@
   "current_version": "v3",
   "current_asset": "设定集/地图/世界地图_受控底稿_v3/世界政治底稿_v3.png",
   "authoritative_sources": [
-    "novel_assistant/knowledge_base/wiki/locations/world_geography.md",
-    "novel_assistant/knowledge_base/wiki/world/mechanisms/world_political_order.md",
-    "novel_assistant/knowledge_base/wiki/factions/dwarven_realms.md",
-    "novel_assistant/knowledge_base/wiki/factions/elven_polities.md",
-    "novel_assistant/knowledge_base/wiki/factions/southern_states.md",
-    "novel_assistant/knowledge_base/wiki/locations/eastern_geography.md"
+    "wiki/locations/world_geography.md",
+    "wiki/world/mechanisms/world_political_order.md",
+    "wiki/factions/dwarven_realms.md",
+    "wiki/factions/elven_polities.md",
+    "wiki/factions/southern_states.md",
+    "wiki/locations/eastern_geography.md"
   ],
   "assets": [
     {

@@ -1,6 +1,6 @@
 # 世界地图受控底稿 v3
 
-绘制与确认日期：2026-09-29。状态：**当前采用的世界空间底稿**。作者确认本版并授权同步，海陆格局、主要国家相对位置、矮人王国的帝国成员身份与维利亚周边通道已写入[世界地理正本](../../../novel_assistant/knowledge_base/wiki/locations/world_geography.md)。精确封界、未命名地点及具体历史条约继续细化。
+绘制与确认日期：2026-09-29。状态：**当前采用的世界空间底稿**。作者确认本版并授权同步，海陆格局、主要国家相对位置、矮人王国的帝国成员身份与维利亚周边通道已写入[世界地理正本](../../../wiki/locations/world_geography.md)。精确封界、未命名地点及具体历史条约继续细化。
 
 ## 图稿
 
@@ -25,11 +25,11 @@ SVG按海岸陆地、国家归属、山林水系、海岸线、道路、文字�
 
 东境保持北临海、西倚山地、东及东南接草原的格局，并保留十字堡、诺尔哈芬、晨星堡、醇谷的既有相对位置。工作坐标单位为公里，本版线段行程约为：十字堡至诺尔哈芬201.5公里，十字堡至晨星堡87公里，晨星堡至醇谷145.2公里。
 
-东境在本版帝国着色范围中约占5.9%；这是本张底稿的绘图比例。实际地理、正式地名与行程以[东境自然地理正本](../../../novel_assistant/knowledge_base/wiki/locations/eastern_geography.md)为准，东境羊皮纸图已更新为v5，白河与白河伯国标注同步更新。
+东境在本版帝国着色范围中约占5.9%；这是本张底稿的绘图比例。实际地理、正式地名与行程以[东境自然地理正本](../../../wiki/locations/eastern_geography.md)为准，东境羊皮纸图已更新为v5，白河与白河伯国标注同步更新。
 
 ## 依据与维护
 
-政治关系的文本依据为[政治形成史](../../../novel_assistant/knowledge_base/wiki/events/imperial_continuity_and_states.md)、[世界政治格局](../../../novel_assistant/knowledge_base/wiki/world/mechanisms/world_political_order.md)及[维利亚大学](../../../novel_assistant/knowledge_base/wiki/institutions/vilia_university.md)。本版已同步到这些正本及矮人、精灵、南方诸国等相关条目；后续绘图从[世界地理正本](../../../novel_assistant/knowledge_base/wiki/locations/world_geography.md)进入。[文件绑定清单](../world_map_manifest.json)记录采用范围、来源与图稿校验信息。
+政治关系的文本依据为[政治形成史](../../../wiki/events/imperial_continuity_and_states.md)、[世界政治格局](../../../wiki/world/mechanisms/world_political_order.md)及[维利亚大学](../../../wiki/institutions/vilia_university.md)。本版已同步到这些正本及矮人、精灵、南方诸国等相关条目；后续绘图从[世界地理正本](../../../wiki/locations/world_geography.md)进入。[文件绑定清单](../world_map_manifest.json)记录采用范围、来源与图稿校验信息。
 
 [map_data.json](map_data.json)保存海岸、山系、河流、区域、聚落和道路坐标；[build_map.py](build_map.py)维护本版生成逻辑，复用v2的基础绘图功能。导出的SVG是可独立编辑的文件。
 

@@ -1,6 +1,6 @@
 # 《西幻史诗》设定集
 
-本目录的以下四个分册由 `novel_assistant/knowledge_base/wiki/` 自动生成，内容互不重复：
+本目录的以下四个分册由 `wiki/` 自动生成，内容互不重复：
 
 1. `01_人物.md`：人物与人物群体。
 2. `02_世界规则与物件.md`：世界机制、实践、术语与物件。
@@ -15,22 +15,22 @@
 
 ## 地图
 
-[地图入口](地图/README.md)提供按作者授权更新的[东境羊皮纸地图 v5](地图/东境_羊皮纸地图_v5.png)，以及可切换领地、教区和沿革的[关系示意图](地图/东境_领地教区与沿革示意.html)。地图作为独立图稿维护，由[东境地理正本](../novel_assistant/knowledge_base/wiki/locations/eastern_geography.md)登记采用版本；分册导出不会覆盖图稿。
+[地图入口](地图/README.md)提供按作者授权更新的[东境羊皮纸地图 v5](地图/东境_羊皮纸地图_v5.png)，以及可切换领地、教区和沿革的[关系示意图](地图/东境_领地教区与沿革示意.html)。地图作为独立图稿维护，由[东境地理正本](../wiki/locations/eastern_geography.md)登记采用版本；分册导出不会覆盖图稿。
 
-世界地图采用[受控底稿v3](地图/世界地图_受控底稿_v3/README.md)，包含世界政治图、地形图、维利亚与南方通道详图及可编辑SVG；采用范围与空间正本见[已知世界地理与地图](../novel_assistant/knowledge_base/wiki/locations/world_geography.md)。
+世界地图采用[受控底稿v3](地图/世界地图_受控底稿_v3/README.md)，包含世界政治图、地形图、维利亚与南方通道详图及可编辑SVG；采用范围与空间正本见[已知世界地理与地图](../wiki/locations/world_geography.md)。
 
 世界图另有[羊皮纸表现版](地图/世界_羊皮纸地图_v1.png)与[可编辑空间底稿v3](地图/世界地图_受控底稿_v3/README.md)，均从地图入口查看。
 
-正式同步 Wiki 后运行 `rebuild_all.py`，会同时更新知识索引与这四个分册。需要单独导出时运行：
+正式同步 Wiki 后运行统一导出命令更新这四个分册：
 
 ```bash
-python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-all
+python3 tools/novel.py export
 ```
 
 只检查是否与当前 Wiki 一致，不改动文件：
 
 ```bash
-python3 novel_assistant/tools/novel_assistant/wiki_projection.py export-all --check
+python3 tools/novel.py check --export
 ```
 
 内容未变时保留文件及原生成日期；遇到未覆盖的新分类或无效页面会报错，避免静默漏项。定期维护也使用同一检查和导出入口，仅更新已获授权维护的阅读版，不自动确认剧情或更改地图。

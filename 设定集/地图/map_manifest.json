@@ -6,10 +6,10 @@
   "current_version": "v5",
   "current_asset": "设定集/地图/东境_羊皮纸地图_v5.png",
   "authoritative_sources": [
-    "novel_assistant/knowledge_base/wiki/locations/eastern_geography.md",
-    "novel_assistant/knowledge_base/wiki/locations/kreuzburg_bishopric.md",
-    "novel_assistant/knowledge_base/wiki/locations/saint_amand_abbey.md",
-    "novel_assistant/knowledge_base/wiki/locations/kreuzburg.md"
+    "wiki/locations/eastern_geography.md",
+    "wiki/locations/kreuzburg_bishopric.md",
+    "wiki/locations/saint_amand_abbey.md",
+    "wiki/locations/kreuzburg.md"
   ],
   "generation_record": "novel_assistant/reports/imagegen/地图更新重绘_20260929_prompt.md",
   "companion_diagram": {

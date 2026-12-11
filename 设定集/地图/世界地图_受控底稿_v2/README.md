@@ -15,7 +15,7 @@ SVG 的海陆、政治、山林、水系、海岸、联系路线、标签和图�
 
 ## 已有依据与本次空间选择
 
-政治依据见[政治形成史](../../../novel_assistant/knowledge_base/wiki/events/imperial_continuity_and_states.md)、[世界政治格局](../../../novel_assistant/knowledge_base/wiki/world/mechanisms/world_political_order.md)、[精灵国家](../../../novel_assistant/knowledge_base/wiki/factions/elven_polities.md)及[东境地理](../../../novel_assistant/knowledge_base/wiki/locations/eastern_geography.md)。
+政治依据见[政治形成史](../../../wiki/events/imperial_continuity_and_states.md)、[世界政治格局](../../../wiki/world/mechanisms/world_political_order.md)、[精灵国家](../../../wiki/factions/elven_polities.md)及[东境地理](../../../wiki/locations/eastern_geography.md)。
 
 本轮采用下列位置提案：
 
