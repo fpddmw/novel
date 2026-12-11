@@ -78,10 +78,6 @@
     "authorization": "作者白河及白河伯国恢复并地图更新重绘授权:2026-09-29",
     "based_on_spatial_version": "v3",
     "sha256": "75fb45f89f9177cbbc9a291fb2fffb34e256d7b9882ed416586636510fe24cf4",
-    "generation_records": [
-      "novel_assistant/reports/imagegen/地图更新重绘_20260929_prompt.md",
-      "novel_assistant/reports/imagegen/世界图局部校正_20260929_prompt.md"
-    ],
     "interpretation": {
       "working_translation_labels": true,
       "landscape_detail": "illustrative",

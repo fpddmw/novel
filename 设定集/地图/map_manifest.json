@@ -11,7 +11,6 @@
     "wiki/locations/saint_amand_abbey.md",
     "wiki/locations/kreuzburg.md"
   ],
-  "generation_record": "novel_assistant/reports/imagegen/地图更新重绘_20260929_prompt.md",
   "companion_diagram": {
     "path": "设定集/地图/东境_领地教区与沿革示意.html",
     "role": "schematic_reference",
@@ -71,9 +70,5 @@
   "last_author_approved_version": "v4",
   "previous_approval_on": "2026-09-26",
   "updated_on": "2026-09-29",
-  "spatial_context": "设定集/地图/world_map_manifest.json",
-  "generation_records": [
-    "novel_assistant/reports/imagegen/地图更新重绘_20260929_prompt.md",
-    "novel_assistant/reports/imagegen/东境标签校正_20260929_prompt.md"
-  ]
+  "spatial_context": "设定集/地图/world_map_manifest.json"
 }

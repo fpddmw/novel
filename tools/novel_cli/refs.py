@@ -65,7 +65,6 @@ def rename_id(
 
     changed_files: list[str] = []
     id_line_re = re.compile(rf"^(id:\s*){re.escape(old_id)}(\s*)$", re.MULTILINE)
-    wl_re = re.compile(rf"\[\[{re.escape(old_id)}(?=[#|\]] )?|\[\[{re.escape(old_id)}(?=[#|\]])")
     link_token_re = re.compile(rf"(?<=[,\[\s]){re.escape(old_id)}(?=[,\]\s])")
 
     for path in store.iter_active_markdown_files(root=root):
