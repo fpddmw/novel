@@ -4,43 +4,10 @@ title: 魔法技术史与反工业革命
 kind: mechanism
 status: stable
 scope: worldbuilding
-aliases:
-  - 魔法技术史
-  - 魔法工业化
-  - 魔法工业革命
-  - 反工业革命
-  - 魔法文明
-  - 魔法基础设施
-  - 魔法技术
-  - 上层现代性
-  - 私人奇迹
-  - 公共基础设施
-  - 通用动力
-tags:
-  - magic
-  - technology_history
-  - industrialization
-  - infrastructure
-  - noble_life
-  - urban_life
-  - modern_magic
-links:
-  - world_magic_arms_and_martial_power
-  - world_public_magic_and_mages
-  - loc_vilia
-  - world_authorities_and_chaos
-  - world_market_town_and_manor_lordship
-  - world_eastern_mage_ecology
-  - world_geographical_knowledge_and_maritime_expansion
-  - faction_imperial_high_nobility
-  - world_magical_paradigms
-  - 作者对话确认及同步授权:2026-09-21
-  - 作者对话确认:2026-07-07
-  - 作者对话确认:2026-09-02
-  - 作者对话确认:2026-09-06
-  - 作者对话确认:2026-09-14
+aliases: [魔法技术史, 魔法工业化, 魔法工业革命, 反工业革命, 魔法文明, 魔法基础设施, 魔法技术, 上层现代性, 私人奇迹, 公共基础设施, 通用动力]
+tags: [magic, technology_history, industrialization, infrastructure, noble_life, urban_life, modern_magic]
+links: [world_magic_arms_and_martial_power, world_public_magic_and_mages, loc_vilia, world_authorities_and_chaos, world_market_town_and_manor_lordship, world_eastern_mage_ecology, world_geographical_knowledge_and_maritime_expansion, faction_imperial_high_nobility, world_magical_paradigms]
 updated: 2026-09-21
-aliases: [魔法技术史, 魔法工业化, 魔法工业革命, 反工业革命, 魔法文明, 上层现代性, 私人奇迹, 魔法基础设施]
 ---
 
 # 魔法技术史与反工业革命

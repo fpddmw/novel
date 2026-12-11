@@ -1,42 +1,16 @@
-# Python/runtime caches
+# Python & local CLI cache
 __pycache__/
 *.py[cod]
 .pytest_cache/
-
-# Local virtual environments
 .venv/
 venv/
+.cache/
 
-# OS/editor noise
+# OS & editor noise
 .DS_Store
 Thumbs.db
 *.textClipping
 
-# Generated context packs
-novel_assistant/context_packs/generated/
-
-# Rebuildable retrieval caches and vector stores
-novel_assistant/retrieval/index/
-novel_assistant/retrieval/vector_index/
-
-# Runtime reports, logs, ledgers, and temporary audits.
-# Keep report documentation and reusable templates only.
-novel_assistant/reports/**
-!novel_assistant/reports/
-!novel_assistant/reports/README.md
-!novel_assistant/reports/**/
-!novel_assistant/reports/**/README.md
-!novel_assistant/reports/reference_workbench/source_notes.template.json
-
-# Wiki projections and generated reading references
-第一卷/generated_*.md
-设定相关/generated_*.md
-
-# Claude Code local settings
-.claude/settings.local.json
-
-# Local-only scratch and historical backups.
-# 同步备份保留在本机用于回溯，不进版本库；迁移表是路径重整的中间产物。
+# Local scratch & tool overrides
 tmp/
-归档/同步备份/
-归档/路径迁移表_*.json
+.claude/settings.local.json
