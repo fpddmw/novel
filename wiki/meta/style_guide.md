@@ -5,12 +5,14 @@ kind: guide
 status: reference
 scope: methodology
 status_note: 精炼行文与审修原则；只立方向与标尺，不设具体桥段禁令。
-links: [meta_creative_preferences, meta_worldbuilding_preferences, meta_author_preferences]
-updated: 2026-12-12
+links: [meta_creative_preferences, meta_worldbuilding_preferences, meta_author_preferences, meta_prose_samples]
+updated: 2026-12-14
 ---
 # 文风指南
 
 用于正文起草、扩写与语言审修。剧情与人物原则见[创作偏好](creative_preferences.md)，世界与人物事实查对应 Wiki。
+
+**先读一段文字。** 起草、扩写、语言审修时，从[文风选本](prose_samples.md)挑一处与眼下阅读兴味相近的原文，连上下文读。如写心意难明，可读[成默与雅典娜](excerpts/thought.md#牵手)；若想让人享受一场闲谈，试读[年夜饭前的电话](excerpts/everyday.md#到家了)。带着读到的兴味回到眼前的人和事，用本书自己的口吻写。没有相宜的例子就放下选本。下面的概括可供回看，别让它们替作者选好句式、情绪和收尾。
 
 一句话：**好文字来自投入与冒险，不来自避错；在恰当的位置用恰当的语言风格。**
 

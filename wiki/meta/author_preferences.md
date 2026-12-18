@@ -5,8 +5,8 @@ kind: author_preference
 status: stable
 scope: methodology
 aliases: [作者偏好, 创作偏好入口, 写作偏好]
-links: [meta_creative_preferences, meta_worldbuilding_preferences, meta_agent_memory_policy, meta_style_guide]
-updated: 2026-12-11
+links: [meta_creative_preferences, meta_worldbuilding_preferences, meta_agent_memory_policy, meta_style_guide, meta_prose_samples]
+updated: 2026-12-14
 ---
 # 作者偏好入口
 
@@ -30,7 +30,7 @@ updated: 2026-12-11
 
 | 当前工作 | 读什么 |
 |---|---|
-| 正文起草、扩写、语言润色与审修 | [文风指南](style_guide.md)；涉及剧情节奏再读创作偏好 |
+| 正文起草、扩写、语言润色与审修 | [文风指南](style_guide.md)与[文风选本](prose_samples.md)中相宜的原文，涉及剧情节奏再读创作偏好 |
 | 剧情讨论、大纲、章节规划、叙事性细纲与审阅 | [创作偏好](creative_preferences.md) |
 | 设计或重构人物、社会、历史、制度、魔法与机制 | [设定设计偏好](worldbuilding_preferences.md) 及对应 Wiki 正本 |
 | 既有人物的行动与连续性 | 对应人物页、当前卷工作稿与必要正文 |
