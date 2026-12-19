@@ -5,14 +5,12 @@ kind: author_preference
 status: stable
 scope: methodology
 aliases: [世界观设计偏好, 人物设定偏好, 设定审美]
-links: [meta_author_preferences, meta_creative_preferences, meta_style_guide]
-updated: 2026-12-11
+links: [meta_agent_memory_policy]
+updated: 2026-12-18
 ---
 # 设定设计偏好
 
 用于新增、重构或审阅人物、历史、社会、制度与能力机制。本页维护设计取向，具体世界事实与规则在各自 Wiki 正本里维护。
-
-所有设定遵循[有限认识与具体创作](creative_preferences.md#根本原则有限认识与具体创作)。
 
 ## 让设定既硬朗，又让人手痒想写
 

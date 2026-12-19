@@ -5,12 +5,12 @@ kind: guide
 status: reference
 scope: project
 aliases: [Wiki, 知识库Wiki, Markdown正本]
-links: [meta_author_preferences, meta_creative_preferences, meta_worldbuilding_preferences, meta_agent_memory_policy, meta_style_guide]
-updated: 2026-12-11
+links: [meta_worldbuilding_preferences, meta_agent_memory_policy]
+updated: 2026-12-18
 ---
 # Wiki 知识库说明
 
-`wiki/` 是《西幻史诗》长期设定、人物档案、世界规则与创作偏好的**唯一活动正本**（不再维护双写 JSON 兼容卡）。
+`wiki/` 是《西幻史诗》长期设定、人物档案、世界规则与维护规则的**唯一活动正本**（不再维护双写 JSON 兼容卡）。
 
 - 当前全书总纲见 [新版大纲.md](../新版大纲.md)，当前卷状态见 [第一卷工作区](../第一卷/README.md) 与 [第二卷工作区](../第二卷/README.md)。
 - 派生阅读分册在 [设定集/](../设定集/README.md)，通过 `python3 tools/novel.py export` 自动生成，勿手工编辑分册。
@@ -27,7 +27,7 @@ updated: 2026-12-11
 - `world/mechanisms/`：世界规则、魔法物理、权柄机制、经济物流与公共实践。
 - `world/objects/`：药剂、遗物、器物、文书与秘藏物件。
 - `world/life_order/`：历法、教区登记、村镇法庭与基层生活秩序参考。
-- `meta/`：创作偏好、设定设计偏好、文风指南与记忆同步规则（不创造世界正典事实）。
+- `meta/`：设定设计偏好与记忆同步规则（不创造世界正典事实）。文风偏好与选本已于 2026-12-18 迁入 `归档/2026-12-18_文风偏好与旧章节/`。
 
 ## 页面状态与 Frontmatter 约定
 
@@ -38,7 +38,7 @@ updated: 2026-12-11
 | `stable` | 作者确认的稳定设定或人物基线（强边界；导出进 `设定集/`） |
 | `current_draft` | 当前活动正文直接确立的连续性事实（导出进 `设定集/`） |
 | `outline_draft` / `planned` | 已采用但尚未落成正文的卷级规划（导出进 `设定集/` 并标明规划态） |
-| `reference` | 创作偏好、文风指南与历史机制参考（`methodology` 不导出至设定集） |
+| `reference` | 维护规则、设定设计参考与历史机制参考（`methodology` 不导出至设定集） |
 | `pending_confirmation` / `observing` / `deprecated` | 待确认候选、观察项或已废条目（**不导出**至 `设定集/`） |
 
 修改设定后运行 `python3 tools/novel.py export && python3 tools/novel.py check --export` 验证零断链、零别名冲突与导出同步。
