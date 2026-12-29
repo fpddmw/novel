@@ -1,0 +1,19 @@
+# Python & local CLI cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.cache/
+
+# Legacy untracked empty cache dirs from other branches
+设定集/
+
+# OS & editor noise
+.DS_Store
+Thumbs.db
+*.textClipping
+
+# Local scratch & tool overrides
+tmp/
+.claude/settings.local.json
